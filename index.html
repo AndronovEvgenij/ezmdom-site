@@ -1990,6 +1990,542 @@
       }
     }
   </style>
+  <style id="ezm-v1128-header-email-css">
+    /* =====================================================================
+       МОДУЛЬ 16 (v11.28): ПЛАШКА ЭЛЕКТРОННОЙ ПОЧТЫ В ШАПКЕ САЙТА
+       (РЯДОМ С +7 (920) 069-91-11, MAX И @EZMDOM • ПК/МОБ РАЗДЕЛЬНО)
+       ===================================================================== */
+    #ezmHeaderEmailPill,
+    #ezmHeaderEmailPill * {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      box-sizing: border-box !important;
+    }
+
+    #ezmHeaderEmailPill {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      border-radius: 9999px !important;
+      background: linear-gradient(135deg, rgba(168, 82, 46, 0.45) 0%, rgba(122, 54, 28, 0.55) 100%) !important;
+      border: 1px solid rgba(235, 169, 133, 0.72) !important;
+      box-shadow: 0 4px 14px rgba(154, 78, 46, 0.25) !important;
+      color: #FFF5EE !important;
+      -webkit-text-fill-color: #FFF5EE !important;
+      text-decoration: none !important;
+      font-weight: 800 !important;
+      line-height: 1 !important;
+      white-space: nowrap !important;
+      vertical-align: middle !important;
+      flex-shrink: 0 !important;
+      transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease !important;
+    }
+
+    #ezmHeaderEmailPill:hover {
+      filter: brightness(1.14) !important;
+      border-color: #F2BE54 !important;
+      transform: translateY(-1px) !important;
+    }
+
+    #ezmHeaderEmailPill svg {
+      flex-shrink: 0 !important;
+      display: block !important;
+      stroke: #FFD7BD !important;
+    }
+
+    #ezmHeaderEmailPill span {
+      color: #FFF5EE !important;
+      -webkit-text-fill-color: #FFF5EE !important;
+    }
+
+    /* ТОЛЬКО ПК (>= 769px) */
+    @media (min-width: 769px) {
+      #ezmHeaderEmailPill {
+        gap: 6px !important;
+        padding: 8px 13px !important;
+        font-size: 12px !important;
+      }
+      #ezmHeaderEmailPill svg {
+        width: 14px !important;
+        height: 14px !important;
+      }
+      .ezm-v1128-contact-row {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+      }
+    }
+
+    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
+    @media (max-width: 768px) {
+      #ezmHeaderEmailPill {
+        gap: 5px !important;
+        padding: 7px 11px !important;
+        font-size: 11px !important;
+        max-width: 100% !important;
+      }
+      #ezmHeaderEmailPill svg {
+        width: 13px !important;
+        height: 13px !important;
+      }
+      .ezm-v1128-contact-row {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 6px !important;
+      }
+    }
+  </style>
+  <style id="ezm-v1129-codeword-analytics-css">
+    /* =====================================================================
+       МОДУЛЬ 17 (v11.29): ПЛАШКА КОДОВОГО СЛОВА «ЕЗМДОМ» НА ГЛАВНОЙ
+       + ПАНЕЛЬ АНАЛИТИКИ ВИЗИТОВ/КЛИКОВ И ГЕНЕРАТОР ССЫЛОК В ЛК РУКОВОДИТЕЛЯ
+       (ПК И ТЕЛЕФОН СТРОГО РАЗДЕЛЬНО + ЗАЩИТА ОТ ТЁМНОЙ ТЕМЫ БРАУЗЕРОВ)
+       ===================================================================== */
+    #ezmCodewordBanner,
+    #ezmCodewordBanner *,
+    #ezmDirectorAnalyticsPanel,
+    #ezmDirectorAnalyticsPanel * {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      box-sizing: border-box !important;
+    }
+
+    /* ---------- ПЛАШКА КОДОВОГО СЛОВА НА ГЛАВНОЙ ---------- */
+    #ezmCodewordBanner {
+      position: relative !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin-top: 12px !important;
+      margin-bottom: 10px !important;
+      border-radius: 18px !important;
+      border: 1.5px solid #D9A74A !important;
+      background: linear-gradient(135deg, #FFFBF2 0%, #FBF2DE 100%) !important;
+      box-shadow: 0 8px 24px rgba(154, 78, 46, 0.14) !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      overflow: hidden !important;
+      text-align: left !important;
+    }
+    #ezmCodewordBanner .ezm-cw-top {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 12px !important;
+    }
+    #ezmCodewordBanner .ezm-cw-eyebrow {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 3px 9px !important;
+      border-radius: 9999px !important;
+      background: #181614 !important;
+      color: #F2BE54 !important;
+      -webkit-text-fill-color: #F2BE54 !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.06em !important;
+      text-transform: uppercase !important;
+    }
+    #ezmCodewordBanner .ezm-cw-title {
+      font-weight: 900 !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      line-height: 1.25 !important;
+    }
+    #ezmCodewordBanner .ezm-cw-desc {
+      color: #463B2D !important;
+      -webkit-text-fill-color: #463B2D !important;
+      line-height: 1.4 !important;
+    }
+    #ezmCodewordBanner .ezm-cw-code-box {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      background: #181614 !important;
+      border: 1.5px solid #D9825B !important;
+      border-radius: 14px !important;
+      padding: 6px 8px 6px 14px !important;
+      flex-shrink: 0 !important;
+    }
+    #ezmCodewordBanner .ezm-cw-code-val {
+      font-weight: 900 !important;
+      letter-spacing: 0.12em !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+      white-space: nowrap !important;
+    }
+    #ezmCodewordBanner .ezm-cw-copy-btn {
+      border: none !important;
+      border-radius: 10px !important;
+      background: linear-gradient(135deg, #D95B26 0%, #9A4E2E 100%) !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+      white-space: nowrap !important;
+      transition: transform 0.14s ease, filter 0.14s ease !important;
+    }
+    #ezmCodewordBanner .ezm-cw-copy-btn:hover {
+      filter: brightness(1.08) !important;
+      transform: translateY(-1px) !important;
+    }
+    #ezmCodewordBanner .ezm-cw-copy-btn.is-copied {
+      background: linear-gradient(135deg, #15803D 0%, #166534 100%) !important;
+    }
+    #ezmCodewordBanner .ezm-cw-perks {
+      display: grid !important;
+      gap: 8px !important;
+      margin-top: 11px !important;
+    }
+    #ezmCodewordBanner .ezm-cw-perk {
+      background: #FFFFFF !important;
+      border: 1px solid #E6D3B1 !important;
+      border-radius: 12px !important;
+      padding: 8px 10px !important;
+      color: #2E261C !important;
+      -webkit-text-fill-color: #2E261C !important;
+      line-height: 1.35 !important;
+    }
+    #ezmCodewordBanner .ezm-cw-perk b {
+      color: #8E3E19 !important;
+      -webkit-text-fill-color: #8E3E19 !important;
+      display: block !important;
+      margin-bottom: 2px !important;
+    }
+    #ezmCodewordBanner .ezm-cw-foot {
+      margin-top: 9px !important;
+      padding-top: 8px !important;
+      border-top: 1px dashed #DFC79A !important;
+      color: #6B573C !important;
+      -webkit-text-fill-color: #6B573C !important;
+      font-weight: 600 !important;
+      line-height: 1.35 !important;
+    }
+
+    /* ---------- ПАНЕЛЬ АНАЛИТИКИ В КАБИНЕТЕ РУКОВОДИТЕЛЯ ---------- */
+    #ezmDirectorAnalyticsPanel {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 16px 0 !important;
+      border-radius: 22px !important;
+      border: 1.5px solid #DED3C3 !important;
+      background: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      box-shadow: 0 12px 30px rgba(24, 22, 20, 0.08) !important;
+      overflow: hidden !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-head {
+      background: linear-gradient(135deg, #181614 0%, #2B2521 62%, #6E341A 100%) !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 12px !important;
+      flex-wrap: wrap !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-head * {
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-badge {
+      display: inline-block !important;
+      padding: 2px 8px !important;
+      border-radius: 9999px !important;
+      background: rgba(242, 190, 84, 0.18) !important;
+      border: 1px solid rgba(242, 190, 84, 0.45) !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.06em !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-btn {
+      border: 1px solid rgba(255, 255, 255, 0.24) !important;
+      background: rgba(255, 255, 255, 0.12) !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      border-radius: 10px !important;
+      padding: 6px 12px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+      transition: background 0.15s ease !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-btn:hover {
+      background: rgba(255, 255, 255, 0.22) !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-body {
+      background: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpis {
+      display: grid !important;
+      gap: 10px !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi {
+      background: #FAF7F2 !important;
+      border: 1px solid #E5DDD0 !important;
+      border-radius: 14px !important;
+      padding: 11px 13px !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-lbl {
+      font-size: 10.5px !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      color: #6B655E !important;
+      -webkit-text-fill-color: #6B655E !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-val {
+      font-size: 22px !important;
+      font-weight: 900 !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      margin-top: 2px !important;
+      font-variant-numeric: tabular-nums !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-sub {
+      font-size: 11px !important;
+      color: #7A3F26 !important;
+      -webkit-text-fill-color: #7A3F26 !important;
+      font-weight: 700 !important;
+      margin-top: 2px !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-linkgen {
+      background: #FBF4E4 !important;
+      border: 1.5px solid #E2C278 !important;
+      border-radius: 16px !important;
+      padding: 12px 14px !important;
+      margin-top: 12px !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-input,
+    #ezmDirectorAnalyticsPanel .ezm-an-select {
+      background: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      border: 1.5px solid #D4B475 !important;
+      border-radius: 10px !important;
+      padding: 7px 10px !important;
+      font-size: 12px !important;
+      font-weight: 700 !important;
+      outline: none !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-copy-url {
+      border: none !important;
+      border-radius: 10px !important;
+      background: #181614 !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+      padding: 8px 13px !important;
+      font-size: 12px !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+      white-space: nowrap !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-tabs {
+      display: flex !important;
+      gap: 6px !important;
+      flex-wrap: wrap !important;
+      margin-top: 14px !important;
+      margin-bottom: 10px !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-tab {
+      border: 1.5px solid #DDD2C1 !important;
+      background: #FAF7F2 !important;
+      color: #3A3530 !important;
+      -webkit-text-fill-color: #3A3530 !important;
+      border-radius: 11px !important;
+      padding: 7px 12px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-tab.is-active {
+      background: #181614 !important;
+      border-color: #181614 !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-table-wrap {
+      width: 100% !important;
+      overflow-x: auto !important;
+      border: 1px solid #E5DDD0 !important;
+      border-radius: 14px !important;
+    }
+    #ezmDirectorAnalyticsPanel table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+      font-size: 11.5px !important;
+    }
+    #ezmDirectorAnalyticsPanel th {
+      background: #F4EFE8 !important;
+      color: #5A544D !important;
+      -webkit-text-fill-color: #5A544D !important;
+      text-align: left !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      padding: 8px 10px !important;
+      white-space: nowrap !important;
+    }
+    #ezmDirectorAnalyticsPanel td {
+      padding: 8px 10px !important;
+      border-top: 1px solid #EFE9DF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      vertical-align: top !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-row {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 4px !important;
+      padding: 8px 10px !important;
+      border-radius: 12px !important;
+      background: #FAF7F2 !important;
+      border: 1px solid #EBE3D5 !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-track {
+      width: 100% !important;
+      height: 8px !important;
+      border-radius: 9999px !important;
+      background: #E8DFD1 !important;
+      overflow: hidden !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-fill {
+      height: 100% !important;
+      border-radius: 9999px !important;
+      background: linear-gradient(90deg, #9A4E2E 0%, #D9825B 100%) !important;
+    }
+    #ezmDirectorAnalyticsPanel .ezm-an-ignore-row {
+      margin-top: 12px !important;
+      padding-top: 10px !important;
+      border-top: 1px solid #EFE9DF !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 10px !important;
+      flex-wrap: wrap !important;
+      font-size: 11px !important;
+      color: #5A544D !important;
+      -webkit-text-fill-color: #5A544D !important;
+    }
+
+    /* ТОЛЬКО ПК (>= 769px) */
+    @media (min-width: 769px) {
+      #ezmCodewordBanner {
+        padding: 15px 18px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-title {
+        font-size: 15.5px !important;
+        margin-top: 5px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-desc {
+        font-size: 12px !important;
+        margin-top: 3px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-code-val {
+        font-size: 17px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-copy-btn {
+        padding: 7px 12px !important;
+        font-size: 11.5px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-perks {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      }
+      #ezmCodewordBanner .ezm-cw-perk {
+        font-size: 11.5px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-foot {
+        font-size: 11px !important;
+      }
+
+      #ezmDirectorAnalyticsPanel .ezm-an-head {
+        padding: 14px 18px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-body {
+        padding: 16px 18px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpis {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-gen-row {
+        display: grid !important;
+        grid-template-columns: 1.2fr 1fr auto !important;
+        gap: 8px !important;
+        align-items: center !important;
+      }
+    }
+
+    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
+    @media (max-width: 768px) {
+      #ezmCodewordBanner {
+        padding: 13px 13px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-top {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 9px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-title {
+        font-size: 14px !important;
+        margin-top: 5px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-desc {
+        font-size: 11.5px !important;
+        margin-top: 3px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-code-box {
+        width: 100% !important;
+        justify-content: space-between !important;
+        padding: 6px 8px 6px 12px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-code-val {
+        font-size: 15.5px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-copy-btn {
+        padding: 7px 11px !important;
+        font-size: 11px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-perks {
+        grid-template-columns: 1fr !important;
+      }
+      #ezmCodewordBanner .ezm-cw-perk {
+        font-size: 11px !important;
+      }
+      #ezmCodewordBanner .ezm-cw-foot {
+        font-size: 10.5px !important;
+      }
+
+      #ezmDirectorAnalyticsPanel .ezm-an-head {
+        padding: 12px 14px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-body {
+        padding: 12px 14px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpi-val {
+        font-size: 19px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-gen-row {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+      }
+      #ezmDirectorAnalyticsPanel .ezm-an-input,
+      #ezmDirectorAnalyticsPanel .ezm-an-select,
+      #ezmDirectorAnalyticsPanel .ezm-an-copy-url {
+        width: 100% !important;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -12173,6 +12709,879 @@
         applyAll();
         if (typeof MutationObserver !== 'undefined') {
           obs = new MutationObserver(() => scheduleApply(90));
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+      } else {
+        boot();
+      }
+    })();
+  </script>
+
+  <script id="ezm-v1128-header-email-js">
+    /* ezm-v1128-header-email */
+    (function () {
+      const EMAIL_ADDR = "pro@evgenij-andronov.ru";
+      let busy = false;
+      let obs = null;
+      let timer = null;
+
+      function isExcluded(el) {
+        if (!el) return true;
+        return Boolean(el.closest('footer, #priceModal, [role="dialog"], #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel'));
+      }
+
+      function pickHeaderContactAnchor() {
+        const selectors = [
+          'a[href*="t.me/EZMDOM" i]',
+          'a[href*="t.me/" i]',
+          'a[href*="max.ru" i]',
+          'a[href^="tel:" i]'
+        ];
+
+        for (let i = 0; i < selectors.length; i++) {
+          const all = Array.from(document.querySelectorAll(selectors[i]))
+            .filter(a => !isExcluded(a));
+          if (!all.length) continue;
+
+          const inHeader = all.filter(a => a.closest('header'));
+          const pool = inHeader.length ? inHeader : all;
+          const visible = pool.filter(a => a.offsetParent !== null);
+          const list = visible.length ? visible : pool;
+
+          list.sort((a, b) => {
+            const ta = a.getBoundingClientRect ? a.getBoundingClientRect().top : 0;
+            const tb = b.getBoundingClientRect ? b.getBoundingClientRect().top : 0;
+            return ta - tb;
+          });
+          return list[0];
+        }
+        return null;
+      }
+
+      function buildEmailPill() {
+        const a = document.createElement('a');
+        a.id = 'ezmHeaderEmailPill';
+        a.href = 'mailto:' + EMAIL_ADDR;
+        a.title = 'Написать на почту: ' + EMAIL_ADDR;
+        a.setAttribute('aria-label', 'Электронная почта ' + EMAIL_ADDR);
+        a.innerHTML =
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+            '<rect x="2" y="4" width="20" height="16" rx="3"></rect>' +
+            '<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>' +
+          '</svg>' +
+          '<span></span>';
+        const span = a.querySelector('span');
+        if (span) span.textContent = EMAIL_ADDR;
+        return a;
+      }
+
+      function injectHeaderEmail() {
+        if (busy || !EMAIL_ADDR) return;
+        busy = true;
+        if (obs) obs.disconnect();
+
+        try {
+          const existing = document.getElementById('ezmHeaderEmailPill');
+          if (existing) {
+            const span = existing.querySelector('span');
+            if (existing.getAttribute('href') !== 'mailto:' + EMAIL_ADDR) {
+              existing.setAttribute('href', 'mailto:' + EMAIL_ADDR);
+              existing.setAttribute('title', 'Написать на почту: ' + EMAIL_ADDR);
+              if (span) span.textContent = EMAIL_ADDR;
+            }
+            return;
+          }
+
+          let anchor = pickHeaderContactAnchor();
+          if (!anchor || !anchor.parentElement) return;
+
+          let row = anchor.parentElement;
+          if (
+            row.querySelectorAll('a, button').length < 2 &&
+            row.parentElement &&
+            row.parentElement.querySelectorAll('a, button').length >= 2
+          ) {
+            anchor = row;
+            row = anchor.parentElement;
+          }
+
+          const existingMail = Array.from(row.querySelectorAll('a[href^="mailto:" i]'))
+            .some(el => String(el.getAttribute('href') || '').toLowerCase().includes(EMAIL_ADDR.toLowerCase()));
+          if (existingMail) return;
+
+          row.classList.add('ezm-v1128-contact-row');
+          anchor.insertAdjacentElement('afterend', buildEmailPill());
+        } catch (err) {
+          console.error('[ezm-v1128]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleInject(ms) {
+        clearTimeout(timer);
+        timer = setTimeout(injectHeaderEmail, ms == null ? 80 : ms);
+      }
+
+      function boot() {
+        injectHeaderEmail();
+        setTimeout(injectHeaderEmail, 350);
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(() => scheduleInject(90));
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+      } else {
+        boot();
+      }
+    })();
+  </script>
+
+  <script id="ezm-v1129-codeword-analytics-js">
+    /* ezm-v1129-codeword-analytics */
+    (function () {
+      const CODEWORD = "ЕЗМДОМ";
+      const VID_KEY = 'ezm_v1129_vid';
+      const REF_KEY = 'ezm_v1129_ref';
+      const VISIT_KEY = 'ezm_v1129_visit_sent';
+      const IGNORE_KEY = 'ezm_v1129_ignore_self';
+      const API_CACHE_KEY = 'ezm_v1129_api_url';
+
+      const directorState = {
+        active: false,
+        token: '',
+        stats: null,
+        tab: 'refs',
+        collapsed: false,
+        loading: false,
+        genName: '',
+        genTarget: 'home'
+      };
+
+      let discoveredApiUrl = '';
+      let lastEventSig = '';
+      let lastEventTs = 0;
+      let busyDom = false;
+      let obs = null;
+      let domTimer = null;
+
+      function escHtml(v) {
+        return String(v == null ? '' : v)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function discoverApiUrl() {
+        if (discoveredApiUrl) return discoveredApiUrl;
+        try {
+          const saved = localStorage.getItem(API_CACHE_KEY);
+          if (saved && saved.includes('script.google.com/macros/s/')) {
+            discoveredApiUrl = saved;
+            return discoveredApiUrl;
+          }
+        } catch (e) {}
+
+        try {
+          const scripts = Array.from(document.querySelectorAll('script'));
+          const re = /https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec/;
+          for (let i = 0; i < scripts.length; i++) {
+            const txt = scripts[i].textContent || '';
+            const m = txt.match(re);
+            if (m && m[0]) {
+              discoveredApiUrl = m[0];
+              try { localStorage.setItem(API_CACHE_KEY, discoveredApiUrl); } catch (e2) {}
+              return discoveredApiUrl;
+            }
+          }
+        } catch (e) {}
+        return '';
+      }
+
+      function getVisitorId() {
+        try {
+          let v = localStorage.getItem(VID_KEY);
+          if (!v) {
+            v = 'g_' + Math.random().toString(36).slice(2, 8);
+            localStorage.setItem(VID_KEY, v);
+          }
+          return v;
+        } catch (e) {
+          return 'g_sess';
+        }
+      }
+
+      function getDeviceLabel() {
+        const ua = navigator.userAgent || '';
+        const isMob = window.innerWidth <= 768 || /Android|iPhone|iPad|Mobile/i.test(ua);
+        return isMob ? 'Телефон' : 'ПК';
+      }
+
+      function getRefAndSource() {
+        const params = new URLSearchParams(window.location.search || '');
+        const urlRef = (params.get('ref') || params.get('utm_source') || params.get('from') || '').trim();
+        let ref = '';
+        if (urlRef) {
+          ref = urlRef.slice(0, 60);
+          try { sessionStorage.setItem(REF_KEY, ref); } catch (e) {}
+        } else {
+          try { ref = sessionStorage.getItem(REF_KEY) || ''; } catch (e) {}
+        }
+
+        let source = 'прямой';
+        try {
+          if (document.referrer) {
+            const u = new URL(document.referrer);
+            const host = (u.hostname || '').replace(/^www\./, '');
+            if (host && host !== window.location.hostname) {
+              source = host;
+            }
+          }
+        } catch (e) {}
+
+        if (!ref) {
+          if (source.includes('yandex')) ref = 'яндекс';
+          else if (source.includes('google')) ref = 'google';
+          else if (source.includes('t.me') || source.includes('telegram')) ref = 'telegram';
+          else if (source.includes('vk.com')) ref = 'vk';
+          else ref = 'прямой';
+        }
+
+        return { ref: ref, source: source, hasUrlRef: Boolean(urlRef) };
+      }
+
+      function isSelfIgnored() {
+        try { return localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) { return false; }
+      }
+
+      function isStaffScreenVisible() {
+        if (directorState.active) return true;
+        const p = new URLSearchParams(window.location.search || '');
+        if (p.get('staff') === '1') return true;
+        const staffCandidates = Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet'));
+        return staffCandidates.some(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
+      }
+
+      function sendTrack(eventName, details, useBeacon) {
+        try {
+          if (!eventName || isSelfIgnored() || isStaffScreenVisible()) return;
+          const apiUrl = discoverApiUrl();
+          if (!apiUrl) return;
+
+          const sig = eventName + '|' + (details || '');
+          const now = Date.now();
+          if (sig === lastEventSig && (now - lastEventTs) < 1500) return;
+          lastEventSig = sig;
+          lastEventTs = now;
+
+          const rs = getRefAndSource();
+          const payload = JSON.stringify({
+            action: 'trackEvent',
+            visitorId: getVisitorId(),
+            ref: rs.ref,
+            device: getDeviceLabel(),
+            event: eventName,
+            details: String(details || '').slice(0, 140),
+            source: rs.source
+          });
+
+          if (useBeacon && typeof navigator.sendBeacon === 'function') {
+            const blob = new Blob([payload], { type: 'text/plain;charset=utf-8' });
+            const ok = navigator.sendBeacon(apiUrl, blob);
+            if (ok) return;
+          }
+
+          fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: payload,
+            keepalive: true
+          }).catch(() => {});
+        } catch (err) {}
+      }
+
+      function trackInitialVisit() {
+        if (isSelfIgnored() || isStaffScreenVisible()) return;
+        const rs = getRefAndSource();
+        const params = new URLSearchParams(window.location.search || '');
+        const priceParam = params.get('price');
+        let detail = 'Главная страница';
+        if (priceParam === 'timber') detail = 'Прямой вход: Прайс ИЖС';
+        else if (priceParam === 'stairs') detail = 'Прямой вход: Прайс Лестницы';
+        else if (params.get('inn')) detail = 'Персональная ссылка клиента';
+
+        const visitSig = rs.ref + '|' + detail;
+        try {
+          if (sessionStorage.getItem(VISIT_KEY) === visitSig) return;
+          sessionStorage.setItem(VISIT_KEY, visitSig);
+        } catch (e) {}
+
+        sendTrack('Заход на сайт', detail, false);
+      }
+
+      /* ---------- ПЕРЕХВАТ FETCH ДЛЯ ЛК РУКОВОДИТЕЛЯ И ПОПЫТОК ВХОДА КЛИЕНТА ---------- */
+      if (typeof window.fetch === 'function' && !window.__ezmV1129FetchHooked) {
+        window.__ezmV1129FetchHooked = true;
+        const origFetch = window.fetch;
+        window.fetch = function (resource, init) {
+          let reqUrl = '';
+          try {
+            reqUrl = typeof resource === 'string' ? resource : (resource && resource.url ? resource.url : '');
+          } catch (e) {}
+
+          let reqAction = '';
+          let reqToken = '';
+          let reqInn = '';
+          try {
+            if (reqUrl && reqUrl.includes('script.google.com/macros/s/')) {
+              discoveredApiUrl = reqUrl;
+              try { localStorage.setItem(API_CACHE_KEY, reqUrl); } catch (e2) {}
+              if (init && typeof init.body === 'string') {
+                const parsed = JSON.parse(init.body);
+                reqAction = String(parsed.action || '');
+                reqToken = String(parsed.token || '');
+                reqInn = String(parsed.inn || '');
+              }
+            }
+          } catch (e) {}
+
+          if (reqAction === 'clientLookup' && reqInn) {
+            sendTrack('Попытка входа клиента', 'ИНН: ' + reqInn.replace(/\D+/g, ''), false);
+          }
+          if (reqAction === 'staffLogout') {
+            directorState.active = false;
+            directorState.token = '';
+            directorState.stats = null;
+            removeDirectorPanel();
+          }
+
+          const p = origFetch.apply(this, arguments);
+          if (reqAction && reqAction !== 'trackEvent' && reqAction !== 'getSiteStats') {
+            try {
+              p.then(resp => {
+                if (!resp || !resp.ok || typeof resp.clone !== 'function') return;
+                resp.clone().json().then(data => {
+                  if (!data || !data.ok) return;
+                  if (data.user && data.user.role === 'director') {
+                    directorState.active = true;
+                    if (data.token) directorState.token = String(data.token);
+                    else if (reqToken) directorState.token = reqToken;
+                    if (data.siteStats !== undefined) {
+                      directorState.stats = data.siteStats;
+                    }
+                    scheduleDomSync(100);
+                  } else if (data.user && data.user.role && data.user.role !== 'director') {
+                    directorState.active = false;
+                    directorState.token = '';
+                    removeDirectorPanel();
+                  }
+                }).catch(() => {});
+              }).catch(() => {});
+            } catch (e) {}
+          }
+          return p;
+        };
+      }
+
+      /* ---------- ОТСЛЕЖИВАНИЕ КЛИКОВ ПО КНОПКАМ САЙТА ---------- */
+      document.addEventListener('click', (e) => {
+        const target = e.target && e.target.closest ? e.target : null;
+        if (!target) return;
+        if (target.closest('#ezmDirectorAnalyticsPanel')) return;
+        if (isSelfIgnored() || isStaffScreenVisible()) return;
+
+        const priceBtn = target.closest('[data-open-price], [data-switch-price]');
+        if (priceBtn) {
+          const val = String(priceBtn.getAttribute('data-open-price') || priceBtn.getAttribute('data-switch-price') || '').toLowerCase();
+          const txt = (priceBtn.textContent || '').toLowerCase();
+          const isStairs = val.includes('stair') || txt.includes('лестниц') || txt.includes('клеен');
+          sendTrack(isStairs ? 'Открыл прайс: Лестницы' : 'Открыл прайс: Пиломатериалы', '', false);
+          return;
+        }
+
+        if (target.closest('#btnDownloadPrice')) {
+          sendTrack('Скачал прайс PDF', '', false);
+          return;
+        }
+
+        const link = target.closest('a[href]');
+        if (link) {
+          const href = String(link.getAttribute('href') || '').toLowerCase();
+          if (href.startsWith('tel:')) {
+            sendTrack('Клик: Телефон', link.textContent.trim().slice(0, 40), true);
+            return;
+          }
+          if (href.includes('t.me')) {
+            sendTrack('Клик: Telegram @EZMDOM', href, true);
+            return;
+          }
+          if (href.includes('max.ru')) {
+            sendTrack('Клик: MAX', href, true);
+            return;
+          }
+          if (href.startsWith('mailto:')) {
+            sendTrack('Клик: Почта', href.replace('mailto:', ''), true);
+            return;
+          }
+          if (link.id === 'ezmHomeGalleryBanner' || href.includes('tsarderevo.com')) {
+            sendTrack('Клик: Фотогалерея / Царь-Дерево', href, true);
+            return;
+          }
+        }
+
+        const btn = target.closest('button');
+        if (btn) {
+          const idLow = String(btn.id || '').toLowerCase();
+          const txtLow = (btn.textContent || '').toLowerCase();
+          if (idLow.includes('calc') || txtLow.includes('калькулятор') || txtLow.includes('посчитать заказ')) {
+            sendTrack('Открыл калькулятор', btn.textContent.trim().slice(0, 50), false);
+          }
+        }
+      }, true);
+
+      /* ---------- КОПИРОВАНИЕ В БУФЕР БЕЗ ALERT ---------- */
+      function copyTextSafe(text, onDone) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(() => {
+            if (onDone) onDone();
+          }).catch(() => fallbackCopy(text, onDone));
+        } else {
+          fallbackCopy(text, onDone);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          if (onDone) onDone();
+        } catch (e) {}
+      }
+
+      /* ---------- ПЛАШКА КОДОВОГО СЛОВА «ЕЗМДОМ» НА ГЛАВНОЙ ---------- */
+      function isInsideProtectedArea(el) {
+        if (!el) return true;
+        if (el.closest('#priceModal, [role="dialog"], footer, #ezmClientCalcModal, #newOrderModal, #ezmDirectorAnalyticsPanel')) {
+          return true;
+        }
+        let cur = el;
+        while (cur && cur !== document.body) {
+          const cid = String(cur.id || '').toLowerCase();
+          if (cid && /(clientview|clientdash|clientportal|staffview|staffdash|staffpanel|admin|modal|cabinet)/.test(cid) && !/(landing|public|home|login|auth|entry)/.test(cid)) {
+            return true;
+          }
+          const txt = cur.children && cur.children.length <= 12 ? (cur.textContent || '') : '';
+          if (txt && (txt.includes('БЫСТРЫЕ ДЕЙСТВИЯ КЛИЕНТА') || txt.includes('Реестр заказов') || txt.includes('Общая сетка загрузки цеха'))) {
+            return true;
+          }
+          cur = cur.parentElement;
+        }
+        return false;
+      }
+
+      function buildCodewordBanner() {
+        const box = document.createElement('div');
+        box.id = 'ezmCodewordBanner';
+        box.innerHTML =
+          '<div class="ezm-cw-top">' +
+            '<div style="min-width:0;flex:1 1 auto;">' +
+              '<div class="ezm-cw-eyebrow"><span>🔑</span><span>Приоритетное сопровождение заказа • 0 ₽</span></div>' +
+              '<div class="ezm-cw-title">Кодовое слово «' + escHtml(CODEWORD) + '» — бесплатный контроль вашего заказа</div>' +
+              '<div class="ezm-cw-desc">При обращении к нам или напрямую на производство <b>ООО «ЦАРЬ-ДЕРЕВО»</b> (г. Шарья) обязательно назовите кодовое слово <b>«' + escHtml(CODEWORD) + '»</b> — оно бесплатно закрепляет за вами:</div>' +
+            '</div>' +
+            '<div class="ezm-cw-code-box">' +
+              '<span class="ezm-cw-code-val">' + escHtml(CODEWORD) + '</span>' +
+              '<button type="button" class="ezm-cw-copy-btn" data-ezm-copy-cw="1">📋 Скопировать</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="ezm-cw-perks">' +
+            '<div class="ezm-cw-perk"><b>1. Личный кабинет заказчика</b>Онлайн-календарь цеха: видно сушку Nardi и строжку Weinig по дням.</div>' +
+            '<div class="ezm-cw-perk"><b>2. Фото ОТК и влагомера</b>Реальные фото партии и замеры влажности до закрытия тента фуры.</div>' +
+            '<div class="ezm-cw-perk"><b>3. Приоритетная еврофура</b>Подбор транспорта (бок/верх/зад) и сборка сложной комплектации в 1 машину.</div>' +
+          '</div>' +
+          '<div class="ezm-cw-foot">Без кодового слова заказы на производстве обрабатываются в общей очереди без доступа в онлайн-кабинет и фотоотчёта ОТК перед погрузкой.</div>';
+
+        const copyBtn = box.querySelector('[data-ezm-copy-cw]');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', () => {
+            copyTextSafe(CODEWORD, () => {
+              copyBtn.classList.add('is-copied');
+              copyBtn.textContent = '✓ Скопировано!';
+              sendTrack('Скопировал код ' + CODEWORD, 'Плашка на главной', false);
+              setTimeout(() => {
+                copyBtn.classList.remove('is-copied');
+                copyBtn.textContent = '📋 Скопировать';
+              }, 2400);
+            });
+          });
+        }
+        return box;
+      }
+
+      function injectCodewordBanner() {
+        if (document.getElementById('ezmCodewordBanner')) return;
+
+        const galleryBanner = document.getElementById('ezmHomeGalleryBanner');
+        if (galleryBanner && galleryBanner.parentElement && !isInsideProtectedArea(galleryBanner)) {
+          galleryBanner.insertAdjacentElement('afterend', buildCodewordBanner());
+          return;
+        }
+
+        const priceBtns = Array.from(document.querySelectorAll('[data-open-price]'))
+          .filter(btn => !isInsideProtectedArea(btn));
+        if (priceBtns.length > 0) {
+          let anchor = priceBtns[0].parentElement;
+          if (anchor && anchor.querySelectorAll('[data-open-price]').length < 2 &&
+              anchor.parentElement && anchor.parentElement.querySelectorAll('[data-open-price]').length >= 2) {
+            anchor = anchor.parentElement;
+          }
+          if (anchor && anchor.parentElement) {
+            anchor.insertAdjacentElement('afterend', buildCodewordBanner());
+          }
+        }
+      }
+
+      /* ---------- ГЕНЕРАТОР ИМЕННЫХ ССЫЛОК ДЛЯ РАССЫЛОК (?ref=...) ---------- */
+      function slugifyRef(raw) {
+        const map = {
+          а:'a', б:'b', в:'v', г:'g', д:'d', е:'e', ё:'e', ж:'zh', з:'z', и:'i', й:'y',
+          к:'k', л:'l', м:'m', н:'n', о:'o', п:'p', р:'r', с:'s', т:'t', у:'u', ф:'f',
+          х:'h', ц:'ts', ч:'ch', ш:'sh', щ:'sch', ъ:'', ы:'y', ь:'', э:'e', ю:'yu', я:'ya'
+        };
+        return String(raw || '')
+          .trim()
+          .toLowerCase()
+          .split('')
+          .map(ch => map[ch] !== undefined ? map[ch] : ch)
+          .join('')
+          .replace(/[^a-z0-9_-]+/g, '_')
+          .replace(/^_+|_+$/g, '')
+          .slice(0, 40);
+      }
+
+      function buildOutreachUrl(nameRaw, target) {
+        const slug = slugifyRef(nameRaw) || 'klient';
+        const base = 'https://езмдом.рф/';
+        if (target === 'timber') return base + '?price=timber&ref=' + slug;
+        if (target === 'stairs') return base + '?price=stairs&ref=' + slug;
+        return base + '?ref=' + slug;
+      }
+
+      /* ---------- ПАНЕЛЬ АНАЛИТИКИ В КАБИНЕТЕ РУКОВОДИТЕЛЯ ---------- */
+      function removeDirectorPanel() {
+        const el = document.getElementById('ezmDirectorAnalyticsPanel');
+        if (el) el.remove();
+      }
+
+      function findDirectorMountAnchor() {
+        const headings = Array.from(document.querySelectorAll('h1, h2, h3, h4, div'));
+        const schedTitle = headings.find(el => {
+          if (el.children.length > 2) return false;
+          if (el.offsetParent === null) return false;
+          const t = (el.textContent || '').trim();
+          return t.includes('Общая сетка загрузки цеха') || t.includes('Журнал входов') || t.includes('Сотрудники и права');
+        });
+        if (schedTitle) {
+          const card = schedTitle.closest('section, .rounded-3xl, .rounded-2xl') || schedTitle.parentElement;
+          if (card && card.parentElement && card.offsetParent !== null) {
+            return { node: card, pos: 'beforebegin' };
+          }
+        }
+        const staffWrap = Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet'))
+          .find(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
+        if (staffWrap) {
+          return { node: staffWrap, pos: 'beforeend' };
+        }
+        return null;
+      }
+
+      function refreshDirectorStats() {
+        const apiUrl = discoverApiUrl();
+        if (!apiUrl || !directorState.token || directorState.loading) return;
+        directorState.loading = true;
+        renderDirectorPanelContent();
+
+        fetch(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'getSiteStats', token: directorState.token })
+        })
+          .then(r => r.json())
+          .then(data => {
+            if (data && data.ok && data.siteStats) {
+              directorState.stats = data.siteStats;
+            }
+          })
+          .catch(() => {})
+          .finally(() => {
+            directorState.loading = false;
+            renderDirectorPanelContent();
+          });
+      }
+
+      function renderDirectorPanelContent() {
+        const panel = document.getElementById('ezmDirectorAnalyticsPanel');
+        if (!panel) return;
+        const st = directorState.stats;
+        const genUrl = buildOutreachUrl(directorState.genName, directorState.genTarget);
+
+        let bodyInner = '';
+        if (!st) {
+          bodyInner =
+            '<div style="padding:12px 14px;border-radius:14px;background:#FFF7E6;border:1.5px solid #E2C278;font-size:12px;line-height:1.45;">' +
+              '<b>Подключите обновлённый серверный скрипт (v10.5):</b> вставьте новый <code>Code_AppsScript_v10.js</code> в вашу Google Таблицу и сделайте «Новое развёртывание» — сразу после этого здесь появятся все визиты, клики и статистика по рассылкам из листа <b>SiteStats</b>.' +
+            '</div>';
+        } else {
+          // 4 KPI-карточки
+          bodyInner +=
+            '<div class="ezm-an-kpis">' +
+              '<div class="ezm-an-kpi">' +
+                '<div class="ezm-an-kpi-lbl">Визитов сегодня (' + escHtml(st.mskToday || '') + ')</div>' +
+                '<div class="ezm-an-kpi-val">' + (st.todayVisits || 0) + '</div>' +
+                '<div class="ezm-an-kpi-sub">Уникальных: ' + (st.todayUnique || 0) + '</div>' +
+              '</div>' +
+              '<div class="ezm-an-kpi">' +
+                '<div class="ezm-an-kpi-lbl">Визитов всего</div>' +
+                '<div class="ezm-an-kpi-val">' + (st.totalVisits || 0) + '</div>' +
+                '<div class="ezm-an-kpi-sub">Уникальных гостей: ' + (st.uniqueVisitors || 0) + '</div>' +
+              '</div>' +
+              '<div class="ezm-an-kpi">' +
+                '<div class="ezm-an-kpi-lbl">Кликов по кнопкам</div>' +
+                '<div class="ezm-an-kpi-val">' + (st.totalClicks || 0) + '</div>' +
+                '<div class="ezm-an-kpi-sub">Сегодня кликов: ' + (st.todayClicks || 0) + '</div>' +
+              '</div>' +
+              '<div class="ezm-an-kpi">' +
+                '<div class="ezm-an-kpi-lbl">Контакты и код «' + escHtml(CODEWORD) + '»</div>' +
+                '<div class="ezm-an-kpi-val">' + ((st.contactClicks || 0) + (st.codewordCopies || 0)) + '</div>' +
+                '<div class="ezm-an-kpi-sub">Контакты: ' + (st.contactClicks || 0) + ' • Код: ' + (st.codewordCopies || 0) + '</div>' +
+              '</div>' +
+            '</div>';
+
+          // Генератор именных ссылок ?ref=...
+          bodyInner +=
+            '<div class="ezm-an-linkgen">' +
+              '<div style="font-size:11.5px;font-weight:900;margin-bottom:7px;">🔗 Генератор именной ссылки для рассылки (чтобы видеть, кто именно зашёл)</div>' +
+              '<div class="ezm-an-gen-row">' +
+                '<input type="text" class="ezm-an-input" id="ezmAnGenName" value="' + escHtml(directorState.genName) + '" placeholder="Кому шлёте (напр.: СтройДом или ТГ Каркасники)" />' +
+                '<select class="ezm-an-select" id="ezmAnGenTarget">' +
+                  '<option value="home"' + (directorState.genTarget === 'home' ? ' selected' : '') + '>Главная (езмдом.рф)</option>' +
+                  '<option value="timber"' + (directorState.genTarget === 'timber' ? ' selected' : '') + '>Прайс ИЖС (?price=timber)</option>' +
+                  '<option value="stairs"' + (directorState.genTarget === 'stairs' ? ' selected' : '') + '>Прайс Лестницы (?price=stairs)</option>' +
+                '</select>' +
+                '<button type="button" class="ezm-an-copy-url" id="ezmAnCopyUrl">📋 Скопировать ссылку</button>' +
+              '</div>' +
+              '<div style="margin-top:7px;font-size:11px;font-weight:700;word-break:break-all;color:#7A3F26;-webkit-text-fill-color:#7A3F26;" id="ezmAnGenPreview">' + escHtml(genUrl) + '</div>' +
+            '</div>';
+
+          // Вкладки
+          bodyInner +=
+            '<div class="ezm-an-tabs">' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'refs' ? ' is-active' : '') + '" data-an-tab="refs">📣 По рассылкам (?ref) (' + (st.byRef ? st.byRef.length : 0) + ')</button>' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'events' ? ' is-active' : '') + '" data-an-tab="events">🖱 Кликабельность кнопок</button>' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'recent' ? ' is-active' : '') + '" data-an-tab="recent">🕒 Лента событий (40)</button>' +
+            '</div>';
+
+          if (directorState.tab === 'refs') {
+            const refs = Array.isArray(st.byRef) ? st.byRef : [];
+            if (!refs.length) {
+              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Пока нет зафиксированных заходов. Откройте сайт по тестовой ссылке с <code>?ref=test</code> (с другого устройства или сняв галочку внизу) и нажмите «Обновить».</div>';
+            } else {
+              bodyInner +=
+                '<div class="ezm-an-table-wrap"><table><thead><tr>' +
+                  '<th>Метка (?ref)</th><th>Визиты</th><th>Уник.</th><th>Клики</th><th>Что нажимали</th><th>Последний визит (МСК)</th>' +
+                '</tr></thead><tbody>' +
+                refs.map(r =>
+                  '<tr>' +
+                    '<td><b>' + escHtml(r.ref) + '</b></td>' +
+                    '<td><b>' + (r.visits || 0) + '</b></td>' +
+                    '<td>' + (r.unique || 0) + '</td>' +
+                    '<td><b>' + (r.clicks || 0) + '</b></td>' +
+                    '<td>' + escHtml(r.topActions || '—') + '</td>' +
+                    '<td style="white-space:nowrap;">' + escHtml(r.lastTime || '') + '</td>' +
+                  '</tr>'
+                ).join('') +
+                '</tbody></table></div>';
+            }
+          } else if (directorState.tab === 'events') {
+            const evs = Array.isArray(st.byEvent) ? st.byEvent : [];
+            if (!evs.length) {
+              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Кликов по кнопкам пока не было.</div>';
+            } else {
+              const maxVal = Math.max(1, evs[0].count || 1);
+              bodyInner += '<div style="display:flex;flex-direction:column;gap:7px;">' +
+                evs.map(ev => {
+                  const pct = Math.max(6, Math.round((ev.count / maxVal) * 100));
+                  return '<div class="ezm-an-bar-row">' +
+                    '<div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;">' +
+                      '<span>' + escHtml(ev.name) + '</span>' +
+                      '<span>' + ev.count + '</span>' +
+                    '</div>' +
+                    '<div class="ezm-an-bar-track"><div class="ezm-an-bar-fill" style="width:' + pct + '%;"></div></div>' +
+                  '</div>';
+                }).join('') +
+              '</div>';
+            }
+          } else {
+            const rec = Array.isArray(st.recent) ? st.recent : [];
+            if (!rec.length) {
+              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Событий пока нет.</div>';
+            } else {
+              bodyInner +=
+                '<div class="ezm-an-table-wrap"><table><thead><tr>' +
+                  '<th>Время (МСК)</th><th>Метка (?ref)</th><th>Устр.</th><th>Действие</th><th>Детали / Источник</th>' +
+                '</tr></thead><tbody>' +
+                rec.map(item =>
+                  '<tr>' +
+                    '<td style="white-space:nowrap;">' + escHtml(item.time) + '</td>' +
+                    '<td><b>' + escHtml(item.ref) + '</b></td>' +
+                    '<td>' + escHtml(item.device) + '</td>' +
+                    '<td><b>' + escHtml(item.event) + '</b></td>' +
+                    '<td>' + escHtml([item.details, item.source && item.source !== 'прямой' ? ('из ' + item.source) : ''].filter(Boolean).join(' • ') || '—') + '</td>' +
+                  '</tr>'
+                ).join('') +
+                '</tbody></table></div>';
+            }
+          }
+        }
+
+        // Нижняя строка управления (исключить собственное устройство)
+        bodyInner +=
+          '<div class="ezm-an-ignore-row">' +
+            '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;">' +
+              '<input type="checkbox" id="ezmAnIgnoreSelf"' + (isSelfIgnored() ? ' checked' : '') + ' style="width:15px;height:15px;accent-color:#9A4E2E;cursor:pointer;" />' +
+              '<span>Не считать мои собственные заходы и клики с этого устройства</span>' +
+            '</label>' +
+            '<span>Полный архив: Google Таблица → лист <b>SiteStats</b></span>' +
+          '</div>';
+
+        panel.innerHTML =
+          '<div class="ezm-an-head">' +
+            '<div>' +
+              '<span class="ezm-an-badge">Только для руководителя • Google Таблица SiteStats</span>' +
+              '<div style="font-size:15px;font-weight:900;margin-top:3px;">📊 Аналитика посещаемости и рассылок (езмдом.рф)</div>' +
+            '</div>' +
+            '<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">' +
+              '<button type="button" class="ezm-an-btn" id="ezmAnRefreshBtn">' + (directorState.loading ? '⏳ Обновляем...' : '↻ Обновить') + '</button>' +
+              '<button type="button" class="ezm-an-btn" id="ezmAnToggleBtn">' + (directorState.collapsed ? 'Развернуть ▼' : 'Свернуть ▲') + '</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="ezm-an-body" style="' + (directorState.collapsed ? 'display:none;' : '') + '">' + bodyInner + '</div>';
+
+        // Слушатели внутри панели
+        const refBtn = panel.querySelector('#ezmAnRefreshBtn');
+        if (refBtn) refBtn.addEventListener('click', refreshDirectorStats);
+
+        const togBtn = panel.querySelector('#ezmAnToggleBtn');
+        if (togBtn) {
+          togBtn.addEventListener('click', () => {
+            directorState.collapsed = !directorState.collapsed;
+            renderDirectorPanelContent();
+          });
+        }
+
+        panel.querySelectorAll('[data-an-tab]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            directorState.tab = btn.getAttribute('data-an-tab') || 'refs';
+            renderDirectorPanelContent();
+          });
+        });
+
+        const nameInp = panel.querySelector('#ezmAnGenName');
+        const targSel = panel.querySelector('#ezmAnGenTarget');
+        const prevEl = panel.querySelector('#ezmAnGenPreview');
+        const copyUrlBtn = panel.querySelector('#ezmAnCopyUrl');
+
+        if (nameInp) {
+          nameInp.addEventListener('input', () => {
+            directorState.genName = nameInp.value;
+            if (prevEl) prevEl.textContent = buildOutreachUrl(directorState.genName, directorState.genTarget);
+          });
+        }
+        if (targSel) {
+          targSel.addEventListener('change', () => {
+            directorState.genTarget = targSel.value;
+            if (prevEl) prevEl.textContent = buildOutreachUrl(directorState.genName, directorState.genTarget);
+          });
+        }
+        if (copyUrlBtn) {
+          copyUrlBtn.addEventListener('click', () => {
+            const urlToCopy = buildOutreachUrl(directorState.genName, directorState.genTarget);
+            copyTextSafe(urlToCopy, () => {
+              copyUrlBtn.textContent = '✓ Ссылка скопирована!';
+              setTimeout(() => { copyUrlBtn.textContent = '📋 Скопировать ссылку'; }, 2200);
+            });
+          });
+        }
+
+        const ignChk = panel.querySelector('#ezmAnIgnoreSelf');
+        if (ignChk) {
+          ignChk.addEventListener('change', () => {
+            try {
+              if (ignChk.checked) localStorage.setItem(IGNORE_KEY, '1');
+              else localStorage.removeItem(IGNORE_KEY);
+            } catch (e) {}
+          });
+        }
+      }
+
+      function syncDirectorPanel() {
+        if (!directorState.active) {
+          removeDirectorPanel();
+          return;
+        }
+        const anchor = findDirectorMountAnchor();
+        if (!anchor) return;
+        let panel = document.getElementById('ezmDirectorAnalyticsPanel');
+        if (!panel) {
+          panel = document.createElement('section');
+          panel.id = 'ezmDirectorAnalyticsPanel';
+          anchor.node.insertAdjacentElement(anchor.pos, panel);
+          renderDirectorPanelContent();
+        }
+      }
+
+      function syncDomAll() {
+        if (busyDom) return;
+        busyDom = true;
+        if (obs) obs.disconnect();
+        try {
+          injectCodewordBanner();
+          syncDirectorPanel();
+        } catch (err) {
+          console.error('[ezm-v1129]', err);
+        } finally {
+          busyDom = false;
+          if (obs) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleDomSync(ms) {
+        clearTimeout(domTimer);
+        domTimer = setTimeout(syncDomAll, ms == null ? 100 : ms);
+      }
+
+      function boot() {
+        discoverApiUrl();
+        syncDomAll();
+        setTimeout(trackInitialVisit, 700);
+        if (typeof MutationObserver !== 'undefined') {
+          obs = new MutationObserver(() => scheduleDomSync(110));
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
