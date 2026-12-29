@@ -2485,8 +2485,8 @@
     }
     @media print { #ezmForestVideoBg { display: none !important; } }
   </style>
-  <style id="ezm-v1137-mobile-overflow-css">
-    /* ezm-v1137-mobile-overflow-fix (only mobile <= 768px, desktop untouched) */
+    <style id="ezm-v1138-mobile-overflow-css">
+    /* ezm-v1138-mobile-fix (strictly <= 768px, desktop untouched) */
     @media (max-width: 768px) {
       html, body {
         width: 100% !important;
@@ -2501,32 +2501,114 @@
         min-width: 0 !important;
         box-sizing: border-box !important;
       }
-      main > *,
-      #staffView > *, #staffPanel > *, #staffDash > *, #staffCabinet > *,
-      #clientView > *, #clientDash > *, #clientPortal > * {
-        max-width: 100% !important;
-        min-width: 0 !important;
-      }
       main section, main .rounded-3xl, main .rounded-2xl {
         max-width: 100% !important;
         min-width: 0 !important;
         box-sizing: border-box !important;
       }
-      .ezm-v1137-card-clamp {
+
+      /* 1. Календарная сетка цеха и отгрузки (заказ): строгие 7 колонок ПН-ВС в ширину экрана iPhone */
+      main .ezm-v1138-cal-weekdays,
+      #staffView .ezm-v1138-cal-weekdays,
+      #clientView .ezm-v1138-cal-weekdays,
+      .ezm-v1138-cal-weekdays {
+        display: grid !important;
+        grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+        gap: 3px !important;
         width: 100% !important;
         max-width: 100% !important;
         min-width: 0 !important;
-        overflow-x: hidden !important;
-        box-sizing: border-box !important;
+        margin-bottom: 4px !important;
       }
-      .ezm-v1137-scroll-box {
-        display: block !important;
+      .ezm-v1138-cal-weekdays > * {
+        width: auto !important;
+        min-width: 0 !important;
+        text-align: center !important;
+        font-size: 10px !important;
+        font-weight: 800 !important;
+        padding: 3px 1px !important;
+        line-height: 1.2 !important;
+      }
+
+      main .ezm-v1138-cal-days,
+      #staffView .ezm-v1138-cal-days,
+      #clientView .ezm-v1138-cal-days,
+      .ezm-v1138-cal-days {
+        display: grid !important;
+        grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+        gap: 3px !important;
         width: 100% !important;
         max-width: 100% !important;
         min-width: 0 !important;
+      }
+      .ezm-v1138-cal-days > * {
+        width: auto !important;
+        min-width: 0 !important;
+        min-height: 46px !important;
+        padding: 3px 2px !important;
+        border-radius: 8px !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+      }
+      .ezm-v1138-cal-days > * > div:first-child {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 1px !important;
+        min-width: 0 !important;
+      }
+      .ezm-v1138-cal-days > * * {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        font-size: 9px !important;
+        line-height: 1.15 !important;
+      }
+
+      /* 2. Общая сетка загрузки цеха (с названиями компаний): 7 колонок во внутреннем горизонтальном скролле */
+      .ezm-v1138-gcal-wrap {
+        width: 100% !important;
+        max-width: 100% !important;
         overflow-x: auto !important;
         -webkit-overflow-scrolling: touch !important;
-        box-sizing: border-box !important;
+      }
+      .ezm-v1138-gcal-weekdays,
+      .ezm-v1138-gcal-days {
+        display: grid !important;
+        grid-template-columns: repeat(7, minmax(74px, 1fr)) !important;
+        gap: 4px !important;
+        min-width: 540px !important;
+      }
+
+      /* 3. Таблицы (кроме модалки прайсов): плавный внутренний скролл без слома display */
+      .ezm-v1138-tbl-scroll {
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+      }
+
+      /* 4. Карточки «Документы договора и фото ОТК»: название на всю ширину, кнопки аккуратно строкой ниже */
+      .ezm-v1138-doc-top {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .ezm-v1138-doc-top > * {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+      }
+      .ezm-v1138-doc-btns {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 6px !important;
+      }
+      .ezm-v1138-doc-btns > a,
+      .ezm-v1138-doc-btns > button {
+        white-space: nowrap !important;
+        font-size: 11px !important;
       }
     }
   </style>
@@ -13607,83 +13689,113 @@
     })();
   </script>
 
-  <script id="ezm-v1137-mobile-overflow-js">
-    /* ezm-v1137-mobile-overflow-fix */
+  
+  <script id="ezm-v1138-mobile-overflow-js">
+    /* ezm-v1138-mobile-fix */
     (function () {
       let busy = false, obs = null, timer = null;
 
-      function fixMobileOverflow() {
+      function isWeekdayRow(el) {
+        if (!el || el.children.length !== 7) return false;
+        const first = (el.children[0].textContent || '').trim().toUpperCase();
+        const last = (el.children[6].textContent || '').trim().toUpperCase();
+        return first === 'ПН' && last === 'ВС';
+      }
+
+      function looksLikeDaysGrid(el) {
+        if (!el || el.children.length < 28 || el.children.length > 42) return false;
+        const txt = (el.textContent || '');
+        return txt.includes('1') && txt.includes('15') && txt.includes('28');
+      }
+
+      function fixMobileLayout() {
         if (busy || !document.body) return;
         if (window.innerWidth > 768) return;
         busy = true;
         if (obs) obs.disconnect();
         try {
-          const vw = document.documentElement.clientWidth || window.innerWidth || 390;
-
-          // 1. Все широкие таблицы вне модалки прайсов запираем во внутренний скролл
+          // 1. Таблицы вне модалки прайсов и панели аналитики
           document.querySelectorAll('table').forEach(tbl => {
             if (tbl.closest('#priceModal, #ezmDirectorAnalyticsPanel')) return;
-            const parent = tbl.parentElement;
-            if (parent && parent.tagName !== 'BODY' && parent.tagName !== 'MAIN') {
-              parent.classList.add('ezm-v1137-scroll-box');
+            const p = tbl.parentElement;
+            if (p && p.tagName !== 'BODY' && p.tagName !== 'MAIN') {
+              p.classList.add('ezm-v1138-tbl-scroll');
             }
           });
 
-          // 2. Карточка «Календарная сетка цеха и отгрузки» и «Общая сетка загрузки цеха»
+          // 2. Календарные сетки (в карточке заказа и в общей сетке цеха)
           const calHeadings = Array.from(document.querySelectorAll('h1, h2, h3, h4, div')).filter(el => {
             if (el.children.length > 3 || el.offsetParent === null) return false;
             const t = (el.textContent || '').trim();
             return (
               t.includes('Календарная сетка цеха') ||
               t.includes('Общая сетка загрузки цеха')
-            ) && t.length < 90;
+            ) && t.length < 95;
           });
 
           calHeadings.forEach(h => {
-            const card = h.closest('section, .rounded-3xl, .rounded-2xl');
+            const isGlobal = (h.textContent || '').includes('Общая сетка загрузки цеха');
+            const card = h.closest('section, .rounded-3xl, .rounded-2xl') || h.parentElement;
             if (!card) return;
-            card.classList.add('ezm-v1137-card-clamp');
 
-            // Ищем внутри карточки широкую сетку (7-колоночный календарь / полосу)
-            Array.from(card.querySelectorAll('div, table')).forEach(child => {
-              if (child === h || child.contains(h)) return;
-              const rect = child.getBoundingClientRect ? child.getBoundingClientRect() : null;
-              if (child.scrollWidth > vw - 12 || (rect && rect.width > vw - 12)) {
-                const holder = child.parentElement && child.parentElement !== card ? child.parentElement : child;
-                if (holder && holder !== card) {
-                  holder.classList.add('ezm-v1137-scroll-box');
-                } else {
-                  child.classList.add('ezm-v1137-scroll-box');
-                }
+            const allDivs = Array.from(card.querySelectorAll('div'));
+            const wdRow = allDivs.find(isWeekdayRow);
+            let daysGrid = (wdRow && wdRow.nextElementSibling && looksLikeDaysGrid(wdRow.nextElementSibling))
+              ? wdRow.nextElementSibling
+              : allDivs.find(looksLikeDaysGrid);
+
+            if (wdRow) {
+              wdRow.classList.add(isGlobal ? 'ezm-v1138-gcal-weekdays' : 'ezm-v1138-cal-weekdays');
+            }
+            if (daysGrid) {
+              daysGrid.classList.add(isGlobal ? 'ezm-v1138-gcal-days' : 'ezm-v1138-cal-days');
+              if (isGlobal && daysGrid.parentElement && daysGrid.parentElement !== card) {
+                daysGrid.parentElement.classList.add('ezm-v1138-gcal-wrap');
+              }
+            }
+          });
+
+          // 3. Блок «Документы договора и фото ОТК»: раскладываем заголовок и кнопки на 2 строки
+          const docHeadings = Array.from(document.querySelectorAll('h1, h2, h3, h4, div')).filter(el => {
+            if (el.children.length > 3 || el.offsetParent === null) return false;
+            const t = (el.textContent || '').trim();
+            return t.includes('Документы договора') && t.length < 85;
+          });
+
+          docHeadings.forEach(h => {
+            const card = h.closest('section, .rounded-3xl, .rounded-2xl') || h.parentElement;
+            if (!card) return;
+            Array.from(card.querySelectorAll('div')).forEach(row => {
+              if (row === card || row.contains(h)) return;
+              if (row.children.length !== 2) return;
+              if (row.querySelector('input, textarea, select')) return;
+              const left = row.children[0];
+              const right = row.children[1];
+              if (!left || !right) return;
+              const rightInteractive = right.querySelectorAll('a, button').length;
+              const leftInteractive = left.querySelectorAll('a, button').length;
+              if (rightInteractive >= 1 && leftInteractive === 0 && (left.textContent || '').trim().length >= 3) {
+                row.classList.add('ezm-v1138-doc-top');
+                right.classList.add('ezm-v1138-doc-btns');
               }
             });
           });
-
-          // 3. Страховка: любой видимый блок в main/кабинете, который шире экрана
-          const containers = document.querySelectorAll('main > div, main section, #staffView section, #clientView section');
-          containers.forEach(el => {
-            if (el.offsetParent === null || el.closest('#priceModal')) return;
-            const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
-            if (rect && rect.width > vw + 2) {
-              el.classList.add('ezm-v1137-card-clamp');
-            }
-          });
         } catch (err) {
-          console.error('[ezm-v1137]', err);
+          console.error('[ezm-v1138]', err);
         } finally {
           busy = false;
           if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
         }
       }
 
-      function scheduleFix(ms) { clearTimeout(timer); timer = setTimeout(fixMobileOverflow, ms == null ? 90 : ms); }
+      function scheduleFix(ms) { clearTimeout(timer); timer = setTimeout(fixMobileLayout, ms == null ? 90 : ms); }
       function boot() {
-        fixMobileOverflow();
-        setTimeout(fixMobileOverflow, 350);
-        setTimeout(fixMobileOverflow, 1000);
+        fixMobileLayout();
+        setTimeout(fixMobileLayout, 300);
+        setTimeout(fixMobileLayout, 900);
         window.addEventListener('resize', () => scheduleFix(120));
         if (typeof MutationObserver !== 'undefined' && document.body) {
-          obs = new MutationObserver(() => scheduleFix(120));
+          obs = new MutationObserver(() => scheduleFix(110));
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
