@@ -2526,10 +2526,10 @@
       }
     }
   </style>
-  <style id="ezm-v1130-forest-bg-css">
+    <style id="ezm-v1131-forest-bg-css">
     /* =====================================================================
-       МОДУЛЬ 18 (v11.30): ЖИВОЙ ВИДЕОФОН «ЛЕС В ТУМАНЕ» (РОЛИК № 3)
-       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ ПЕРЕКРЫТИЯ UI
+       МОДУЛЬ 18 (v11.31): ЖИВОЙ 2K / FULL HD ВИДЕОФОН ХВОЙНОГО ЛЕСА С ДРОНА
+       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ МЫЛА И ЗУМА
        ===================================================================== */
     html {
       background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
@@ -2556,11 +2556,11 @@
       overflow: hidden !important;
       pointer-events: none !important;
       opacity: 0 !important;
-      transition: opacity 0.65s ease !important;
+      transition: opacity 0.6s ease !important;
       background: #101713 !important;
     }
 
-    body.ezm-v1130-bg-visible #ezmForestVideoBg {
+    body.ezm-v1131-bg-visible #ezmForestVideoBg {
       opacity: 1 !important;
     }
 
@@ -2570,20 +2570,22 @@
       width: 100% !important;
       height: 100% !important;
       object-fit: cover !important;
+      object-position: center center !important;
       display: block !important;
-      filter: saturate(0.80) contrast(1.12) brightness(0.84) !important;
+      transform: none !important;
+      filter: saturate(1.08) contrast(1.06) brightness(1.0) !important;
     }
 
     #ezmForestVideoOverlay {
       position: absolute !important;
       inset: 0 !important;
       pointer-events: none !important;
-      background: linear-gradient(180deg, rgba(11, 18, 14, 0.58) 0%, rgba(11, 18, 14, 0.44) 48%, rgba(11, 18, 14, 0.66) 100%) !important;
+      background: linear-gradient(180deg, rgba(11, 18, 14, 0.50) 0%, rgba(11, 18, 14, 0.36) 48%, rgba(11, 18, 14, 0.58) 100%) !important;
     }
 
-    /* Когда видео активно на главной — мягко приоткрываем тёмную шапку, чтобы сквозь неё дышал туманный лес */
-    body.ezm-v1130-bg-visible header {
-      background: rgba(20, 19, 17, 0.56) !important;
+    /* Когда видео активно на главной — мягко приоткрываем тёмную шапку, чтобы сквозь неё дышал хвойный лес */
+    body.ezm-v1131-bg-visible header {
+      background: rgba(18, 17, 15, 0.54) !important;
       backdrop-filter: blur(6px) !important;
       -webkit-backdrop-filter: blur(6px) !important;
       border-bottom-color: rgba(255, 255, 255, 0.12) !important;
@@ -2595,9 +2597,6 @@
         width: 100vw !important;
         height: 100vh !important;
       }
-      #ezmForestVideoEl {
-        transform: scale(1.03) !important;
-      }
     }
 
     /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
@@ -2607,11 +2606,8 @@
         height: 100vh !important;
         height: 100dvh !important;
       }
-      #ezmForestVideoEl {
-        transform: scale(1.01) !important;
-      }
-      body.ezm-v1130-bg-visible header {
-        background: rgba(20, 19, 17, 0.64) !important;
+      body.ezm-v1131-bg-visible header {
+        background: rgba(18, 17, 15, 0.62) !important;
       }
     }
 
@@ -13690,14 +13686,17 @@
     })();
   </script>
 
-  <script id="ezm-v1130-forest-bg-js">
-    /* ezm-v1130-forest-bg */
+  
+  <script id="ezm-v1131-forest-bg-js">
+    /* ezm-v1131-forest-bg */
     (function () {
-      const BG_CONFIG = {"clip":3,"grade":"cinema","dim":44,"speed":0.75};
+      const BG_CONFIG = {"clipKey":"c1","label":"№ 1 — Тайга в тумане (2K 60fps)","primaryUrl":"https://videos.pexels.com/video-files/28903386/12510974_2560_1440_60fps.mp4","fallbackUrl":"https://assets.mixkit.co/videos/2714/2714-1080.mp4","fallback720Url":"https://assets.mixkit.co/videos/2714/2714-720.mp4","grade":"natural","dim":36,"speed":0.8};
       const SOURCES = [
-        './forest.mp4',
-        'https://assets.mixkit.co/videos/5040/5040-720.mp4'
-      ];
+        './forest_hd.mp4?v=1131',
+        BG_CONFIG.primaryUrl,
+        BG_CONFIG.fallbackUrl,
+        BG_CONFIG.fallback720Url
+      ].filter(Boolean);
 
       let videoEl = null;
       let bgWrap = null;
@@ -13732,11 +13731,12 @@
       function syncVisibility() {
         if (!videoEl || !document.body) return;
         const show = shouldShowForestBg();
-        document.body.classList.toggle('ezm-v1130-bg-visible', show);
+        document.body.classList.toggle('ezm-v1131-bg-visible', show);
         if (show) {
           if (!isReducedMotion() && videoEl.paused) {
-            videoEl.playbackRate = BG_CONFIG.speed || 0.75;
-            videoEl.play().catch(() => {});
+            videoEl.playbackRate = BG_CONFIG.speed || 0.8;
+            const p = videoEl.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
           }
         } else {
           if (!videoEl.paused) {
@@ -13754,7 +13754,7 @@
         if (!videoEl) return;
         if (srcIdx >= SOURCES.length) {
           isReady = false;
-          if (document.body) document.body.classList.remove('ezm-v1130-bg-visible');
+          if (document.body) document.body.classList.remove('ezm-v1131-bg-visible');
           return;
         }
         const url = SOURCES[srcIdx++];
@@ -13780,6 +13780,7 @@
         videoEl.setAttribute('playsinline', '');
         videoEl.setAttribute('webkit-playsinline', '');
         videoEl.setAttribute('preload', 'auto');
+        videoEl.setAttribute('referrerpolicy', 'no-referrer');
 
         const overlay = document.createElement('div');
         overlay.id = 'ezmForestVideoOverlay';
@@ -13790,7 +13791,7 @@
 
         videoEl.addEventListener('loadeddata', () => {
           isReady = true;
-          videoEl.playbackRate = BG_CONFIG.speed || 0.75;
+          videoEl.playbackRate = BG_CONFIG.speed || 0.8;
           syncVisibility();
         });
 
@@ -13802,8 +13803,9 @@
         /* На iOS в режиме экономии энергии видео запускается при первом касании экрана */
         const unlockMobilePlay = () => {
           if (videoEl && isReady && shouldShowForestBg() && videoEl.paused && !isReducedMotion()) {
-            videoEl.playbackRate = BG_CONFIG.speed || 0.75;
-            videoEl.play().catch(() => {});
+            videoEl.playbackRate = BG_CONFIG.speed || 0.8;
+            const p = videoEl.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
           }
         };
         document.addEventListener('touchstart', unlockMobilePlay, { passive: true, once: true });
