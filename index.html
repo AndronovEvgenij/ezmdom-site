@@ -7,8 +7,7 @@
   <meta name="description" content="Клиентский портал и личный кабинет ЕЗМДОМ × ООО «ЦАРЬ-ДЕРЕВО»: отслеживание готовности заказа пиломатериалов ИЖС и лестничных элементов, актуальные прайс-листы, счета PDF и фотоотчёты ОТК." />
   <meta name="theme-color" content="#181614" />
   <link rel="icon" type="image/png" sizes="120x120" href="/favicon.png" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="apple-touch-icon" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/favicon.png" />
   <link rel="canonical" href="https://езмдом.рф/" />
 <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
@@ -2077,478 +2076,141 @@
     }
   </style>
   <style id="ezm-v1129-codeword-analytics-css">
-    /* =====================================================================
-       МОДУЛЬ 17 (v11.29): ПЛАШКА КОДОВОГО СЛОВА «ЕЗМДОМ» НА ГЛАВНОЙ
-       + ПАНЕЛЬ АНАЛИТИКИ ВИЗИТОВ/КЛИКОВ И ГЕНЕРАТОР ССЫЛОК В ЛК РУКОВОДИТЕЛЯ
-       (ПК И ТЕЛЕФОН СТРОГО РАЗДЕЛЬНО + ЗАЩИТА ОТ ТЁМНОЙ ТЕМЫ БРАУЗЕРОВ)
-       ===================================================================== */
-    #ezmCodewordBanner,
-    #ezmCodewordBanner *,
-    #ezmDirectorAnalyticsPanel,
-    #ezmDirectorAnalyticsPanel * {
-      forced-color-adjust: none !important;
-      color-scheme: light only !important;
-      box-sizing: border-box !important;
+    /* ezm-v1135-cw-clean-css */
+    #ezmCodewordBanner, #ezmCodewordBanner *, #ezmDirectorAnalyticsPanel, #ezmDirectorAnalyticsPanel * {
+      forced-color-adjust: none !important; color-scheme: light only !important; box-sizing: border-box !important;
     }
-
-    /* ---------- ПЛАШКА КОДОВОГО СЛОВА НА ГЛАВНОЙ ---------- */
     #ezmCodewordBanner {
-      position: relative !important;
-      width: 100% !important;
-      max-width: 100% !important;
-      margin-top: 12px !important;
-      margin-bottom: 10px !important;
-      border-radius: 18px !important;
-      border: 1.5px solid #D9A74A !important;
-      background: linear-gradient(135deg, #FFFBF2 0%, #FBF2DE 100%) !important;
-      box-shadow: 0 8px 24px rgba(154, 78, 46, 0.14) !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      overflow: hidden !important;
-      text-align: left !important;
+      position: relative !important; width: 100% !important; max-width: 100% !important;
+      margin-top: 12px !important; margin-bottom: 10px !important; border-radius: 18px !important;
+      border: 1.5px solid #D9A74A !important; background: linear-gradient(135deg, #FFFBF2 0%, #FBF2DE 100%) !important;
+      box-shadow: 0 8px 24px rgba(154, 78, 46, 0.14) !important; color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important; overflow: hidden !important; text-align: left !important;
     }
-    #ezmCodewordBanner .ezm-cw-top {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-    }
+    #ezmCodewordBanner .ezm-cw-top { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; }
     #ezmCodewordBanner .ezm-cw-eyebrow {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      padding: 3px 9px !important;
-      border-radius: 9999px !important;
-      background: #181614 !important;
-      color: #F2BE54 !important;
-      -webkit-text-fill-color: #F2BE54 !important;
-      font-size: 10px !important;
-      font-weight: 800 !important;
-      letter-spacing: 0.06em !important;
-      text-transform: uppercase !important;
+      display: inline-flex !important; align-items: center !important; gap: 6px !important; padding: 3px 9px !important;
+      border-radius: 9999px !important; background: #181614 !important; color: #F2BE54 !important;
+      -webkit-text-fill-color: #F2BE54 !important; font-size: 10px !important; font-weight: 800 !important; letter-spacing: 0.06em !important; text-transform: uppercase !important;
     }
-    #ezmCodewordBanner .ezm-cw-title {
-      font-weight: 900 !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      line-height: 1.25 !important;
-    }
-    #ezmCodewordBanner .ezm-cw-desc {
-      color: #463B2D !important;
-      -webkit-text-fill-color: #463B2D !important;
-      line-height: 1.4 !important;
-    }
+    #ezmCodewordBanner .ezm-cw-title { font-weight: 900 !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; line-height: 1.25 !important; }
+    #ezmCodewordBanner .ezm-cw-desc { color: #463B2D !important; -webkit-text-fill-color: #463B2D !important; line-height: 1.4 !important; }
     #ezmCodewordBanner .ezm-cw-code-box {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 8px !important;
-      background: #181614 !important;
-      border: 1.5px solid #D9825B !important;
-      border-radius: 14px !important;
-      padding: 6px 8px 6px 14px !important;
-      flex-shrink: 0 !important;
+      display: inline-flex !important; align-items: center !important; gap: 8px !important; background: #181614 !important;
+      border: 1.5px solid #D9825B !important; border-radius: 14px !important; padding: 6px 8px 6px 14px !important; flex-shrink: 0 !important;
     }
-    #ezmCodewordBanner .ezm-cw-code-val {
-      font-weight: 900 !important;
-      letter-spacing: 0.12em !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-      white-space: nowrap !important;
-    }
+    #ezmCodewordBanner .ezm-cw-code-val { font-weight: 900 !important; letter-spacing: 0.12em !important; color: #FCE29C !important; -webkit-text-fill-color: #FCE29C !important; white-space: nowrap !important; }
     #ezmCodewordBanner .ezm-cw-copy-btn {
-      border: none !important;
-      border-radius: 10px !important;
-      background: linear-gradient(135deg, #D95B26 0%, #9A4E2E 100%) !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-      font-weight: 800 !important;
-      cursor: pointer !important;
-      white-space: nowrap !important;
+      border: none !important; border-radius: 10px !important; background: linear-gradient(135deg, #D95B26 0%, #9A4E2E 100%) !important;
+      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; font-weight: 800 !important; cursor: pointer !important; white-space: nowrap !important;
       transition: transform 0.14s ease, filter 0.14s ease !important;
     }
-    #ezmCodewordBanner .ezm-cw-copy-btn:hover {
-      filter: brightness(1.08) !important;
-      transform: translateY(-1px) !important;
-    }
-    #ezmCodewordBanner .ezm-cw-copy-btn.is-copied {
-      background: linear-gradient(135deg, #15803D 0%, #166534 100%) !important;
-    }
-    #ezmCodewordBanner .ezm-cw-perks {
-      display: grid !important;
-      gap: 8px !important;
-      margin-top: 11px !important;
-    }
-    #ezmCodewordBanner .ezm-cw-perk {
-      background: #FFFFFF !important;
-      border: 1px solid #E6D3B1 !important;
-      border-radius: 12px !important;
-      padding: 8px 10px !important;
-      color: #2E261C !important;
-      -webkit-text-fill-color: #2E261C !important;
-      line-height: 1.35 !important;
-    }
-    #ezmCodewordBanner .ezm-cw-perk b {
-      color: #8E3E19 !important;
-      -webkit-text-fill-color: #8E3E19 !important;
-      display: block !important;
-      margin-bottom: 2px !important;
-    }
-    #ezmCodewordBanner .ezm-cw-foot {
-      margin-top: 9px !important;
-      padding-top: 8px !important;
-      border-top: 1px dashed #DFC79A !important;
-      color: #6B573C !important;
-      -webkit-text-fill-color: #6B573C !important;
-      font-weight: 600 !important;
-      line-height: 1.35 !important;
-    }
+    #ezmCodewordBanner .ezm-cw-copy-btn:hover { filter: brightness(1.08) !important; transform: translateY(-1px) !important; }
+    #ezmCodewordBanner .ezm-cw-copy-btn.is-copied { background: linear-gradient(135deg, #15803D 0%, #166534 100%) !important; }
+    #ezmCodewordBanner .ezm-cw-perks { display: grid !important; gap: 8px !important; margin-top: 11px !important; }
+    #ezmCodewordBanner .ezm-cw-perk { background: #FFFFFF !important; border: 1px solid #E6D3B1 !important; border-radius: 12px !important; padding: 9px 11px !important; color: #2E261C !important; -webkit-text-fill-color: #2E261C !important; line-height: 1.38 !important; }
+    #ezmCodewordBanner .ezm-cw-perk b { color: #8E3E19 !important; -webkit-text-fill-color: #8E3E19 !important; display: block !important; margin-bottom: 3px !important; }
+    #ezmCodewordBanner .ezm-cw-foot { margin-top: 9px !important; padding-top: 8px !important; border-top: 1px dashed #DFC79A !important; color: #6B573C !important; -webkit-text-fill-color: #6B573C !important; font-weight: 600 !important; line-height: 1.35 !important; }
 
-    /* ---------- ПАНЕЛЬ АНАЛИТИКИ В КАБИНЕТЕ РУКОВОДИТЕЛЯ ---------- */
     #ezmDirectorAnalyticsPanel {
-      width: 100% !important;
-      max-width: 100% !important;
-      margin: 16px 0 !important;
-      border-radius: 22px !important;
-      border: 1.5px solid #DED3C3 !important;
-      background: #FFFFFF !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      box-shadow: 0 12px 30px rgba(24, 22, 20, 0.08) !important;
-      overflow: hidden !important;
+      width: 100% !important; max-width: 100% !important; margin: 16px 0 !important; border-radius: 22px !important;
+      border: 1.5px solid #DED3C3 !important; background: #FFFFFF !important; color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important; box-shadow: 0 12px 30px rgba(24, 22, 20, 0.08) !important; overflow: hidden !important;
     }
     #ezmDirectorAnalyticsPanel .ezm-an-head {
-      background: linear-gradient(135deg, #181614 0%, #2B2521 62%, #6E341A 100%) !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-      flex-wrap: wrap !important;
+      background: linear-gradient(135deg, #181614 0%, #2B2521 62%, #6E341A 100%) !important; color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; flex-wrap: wrap !important;
     }
-    #ezmDirectorAnalyticsPanel .ezm-an-head * {
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-    }
+    #ezmDirectorAnalyticsPanel .ezm-an-head * { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
     #ezmDirectorAnalyticsPanel .ezm-an-badge {
-      display: inline-block !important;
-      padding: 2px 8px !important;
-      border-radius: 9999px !important;
-      background: rgba(242, 190, 84, 0.18) !important;
-      border: 1px solid rgba(242, 190, 84, 0.45) !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-      font-size: 10px !important;
-      font-weight: 800 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.06em !important;
+      display: inline-block !important; padding: 2px 8px !important; border-radius: 9999px !important;
+      background: rgba(242, 190, 84, 0.18) !important; border: 1px solid rgba(242, 190, 84, 0.45) !important;
+      color: #FCE29C !important; -webkit-text-fill-color: #FCE29C !important; font-size: 10px !important; font-weight: 800 !important; text-transform: uppercase !important; letter-spacing: 0.06em !important;
     }
     #ezmDirectorAnalyticsPanel .ezm-an-btn {
-      border: 1px solid rgba(255, 255, 255, 0.24) !important;
-      background: rgba(255, 255, 255, 0.12) !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-      border-radius: 10px !important;
-      padding: 6px 12px !important;
-      font-size: 11.5px !important;
-      font-weight: 800 !important;
-      cursor: pointer !important;
-      transition: background 0.15s ease !important;
+      border: 1px solid rgba(255, 255, 255, 0.24) !important; background: rgba(255, 255, 255, 0.12) !important;
+      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; border-radius: 10px !important;
+      padding: 6px 12px !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
     }
-    #ezmDirectorAnalyticsPanel .ezm-an-btn:hover {
-      background: rgba(255, 255, 255, 0.22) !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-body {
-      background: #FFFFFF !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-kpis {
-      display: grid !important;
-      gap: 10px !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-kpi {
-      background: #FAF7F2 !important;
-      border: 1px solid #E5DDD0 !important;
-      border-radius: 14px !important;
-      padding: 11px 13px !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-kpi-lbl {
-      font-size: 10.5px !important;
-      font-weight: 800 !important;
-      text-transform: uppercase !important;
-      color: #6B655E !important;
-      -webkit-text-fill-color: #6B655E !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-kpi-val {
-      font-size: 22px !important;
-      font-weight: 900 !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      margin-top: 2px !important;
-      font-variant-numeric: tabular-nums !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-kpi-sub {
-      font-size: 11px !important;
-      color: #7A3F26 !important;
-      -webkit-text-fill-color: #7A3F26 !important;
-      font-weight: 700 !important;
-      margin-top: 2px !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-linkgen {
-      background: #FBF4E4 !important;
-      border: 1.5px solid #E2C278 !important;
-      border-radius: 16px !important;
-      padding: 12px 14px !important;
-      margin-top: 12px !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-input,
-    #ezmDirectorAnalyticsPanel .ezm-an-select {
-      background: #FFFFFF !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      border: 1.5px solid #D4B475 !important;
-      border-radius: 10px !important;
-      padding: 7px 10px !important;
-      font-size: 12px !important;
-      font-weight: 700 !important;
-      outline: none !important;
+    #ezmDirectorAnalyticsPanel .ezm-an-body { background: #FFFFFF !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpis { display: grid !important; gap: 10px !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi { background: #FAF7F2 !important; border: 1px solid #E5DDD0 !important; border-radius: 14px !important; padding: 11px 13px !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-lbl { font-size: 10.5px !important; font-weight: 800 !important; text-transform: uppercase !important; color: #6B655E !important; -webkit-text-fill-color: #6B655E !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-val { font-size: 22px !important; font-weight: 900 !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; margin-top: 2px !important; font-variant-numeric: tabular-nums !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-kpi-sub { font-size: 11px !important; color: #7A3F26 !important; -webkit-text-fill-color: #7A3F26 !important; font-weight: 700 !important; margin-top: 2px !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-linkgen { background: #FBF4E4 !important; border: 1.5px solid #E2C278 !important; border-radius: 16px !important; padding: 12px 14px !important; margin-top: 12px !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-input, #ezmDirectorAnalyticsPanel .ezm-an-select {
+      background: #FFFFFF !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important;
+      border: 1.5px solid #D4B475 !important; border-radius: 10px !important; padding: 7px 10px !important; font-size: 12px !important; font-weight: 700 !important; outline: none !important;
     }
     #ezmDirectorAnalyticsPanel .ezm-an-copy-url {
-      border: none !important;
-      border-radius: 10px !important;
-      background: #181614 !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-      padding: 8px 13px !important;
-      font-size: 12px !important;
-      font-weight: 800 !important;
-      cursor: pointer !important;
-      white-space: nowrap !important;
+      border: none !important; border-radius: 10px !important; background: #181614 !important;
+      color: #FCE29C !important; -webkit-text-fill-color: #FCE29C !important; padding: 8px 13px !important; font-size: 12px !important; font-weight: 800 !important; cursor: pointer !important; white-space: nowrap !important;
     }
-    #ezmDirectorAnalyticsPanel .ezm-an-tabs {
-      display: flex !important;
-      gap: 6px !important;
-      flex-wrap: wrap !important;
-      margin-top: 14px !important;
-      margin-bottom: 10px !important;
-    }
+    #ezmDirectorAnalyticsPanel .ezm-an-tabs { display: flex !important; gap: 6px !important; flex-wrap: wrap !important; margin-top: 14px !important; margin-bottom: 10px !important; }
     #ezmDirectorAnalyticsPanel .ezm-an-tab {
-      border: 1.5px solid #DDD2C1 !important;
-      background: #FAF7F2 !important;
-      color: #3A3530 !important;
-      -webkit-text-fill-color: #3A3530 !important;
-      border-radius: 11px !important;
-      padding: 7px 12px !important;
-      font-size: 11.5px !important;
-      font-weight: 800 !important;
-      cursor: pointer !important;
+      border: 1.5px solid #DDD2C1 !important; background: #FAF7F2 !important; color: #3A3530 !important;
+      -webkit-text-fill-color: #3A3530 !important; border-radius: 11px !important; padding: 7px 12px !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
     }
-    #ezmDirectorAnalyticsPanel .ezm-an-tab.is-active {
-      background: #181614 !important;
-      border-color: #181614 !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-table-wrap {
-      width: 100% !important;
-      overflow-x: auto !important;
-      border: 1px solid #E5DDD0 !important;
-      border-radius: 14px !important;
-    }
-    #ezmDirectorAnalyticsPanel table {
-      width: 100% !important;
-      border-collapse: collapse !important;
-      font-size: 11.5px !important;
-    }
-    #ezmDirectorAnalyticsPanel th {
-      background: #F4EFE8 !important;
-      color: #5A544D !important;
-      -webkit-text-fill-color: #5A544D !important;
-      text-align: left !important;
-      font-size: 10px !important;
-      font-weight: 800 !important;
-      text-transform: uppercase !important;
-      padding: 8px 10px !important;
-      white-space: nowrap !important;
-    }
-    #ezmDirectorAnalyticsPanel td {
-      padding: 8px 10px !important;
-      border-top: 1px solid #EFE9DF !important;
-      color: #1F1D1A !important;
-      -webkit-text-fill-color: #1F1D1A !important;
-      vertical-align: top !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-bar-row {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 4px !important;
-      padding: 8px 10px !important;
-      border-radius: 12px !important;
-      background: #FAF7F2 !important;
-      border: 1px solid #EBE3D5 !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-bar-track {
-      width: 100% !important;
-      height: 8px !important;
-      border-radius: 9999px !important;
-      background: #E8DFD1 !important;
-      overflow: hidden !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-bar-fill {
-      height: 100% !important;
-      border-radius: 9999px !important;
-      background: linear-gradient(90deg, #9A4E2E 0%, #D9825B 100%) !important;
-    }
-    #ezmDirectorAnalyticsPanel .ezm-an-ignore-row {
-      margin-top: 12px !important;
-      padding-top: 10px !important;
-      border-top: 1px solid #EFE9DF !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 10px !important;
-      flex-wrap: wrap !important;
-      font-size: 11px !important;
-      color: #5A544D !important;
-      -webkit-text-fill-color: #5A544D !important;
-    }
+    #ezmDirectorAnalyticsPanel .ezm-an-tab.is-active { background: #181614 !important; border-color: #181614 !important; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-table-wrap { width: 100% !important; overflow-x: auto !important; border: 1px solid #E5DDD0 !important; border-radius: 14px !important; }
+    #ezmDirectorAnalyticsPanel table { width: 100% !important; border-collapse: collapse !important; font-size: 11.5px !important; }
+    #ezmDirectorAnalyticsPanel th { background: #F4EFE8 !important; color: #5A544D !important; -webkit-text-fill-color: #5A544D !important; text-align: left !important; font-size: 10px !important; font-weight: 800 !important; text-transform: uppercase !important; padding: 8px 10px !important; white-space: nowrap !important; }
+    #ezmDirectorAnalyticsPanel td { padding: 8px 10px !important; border-top: 1px solid #EFE9DF !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; vertical-align: top !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-row { display: flex !important; flex-direction: column !important; gap: 4px !important; padding: 8px 10px !important; border-radius: 12px !important; background: #FAF7F2 !important; border: 1px solid #EBE3D5 !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-track { width: 100% !important; height: 8px !important; border-radius: 9999px !important; background: #E8DFD1 !important; overflow: hidden !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-bar-fill { height: 100% !important; border-radius: 9999px !important; background: linear-gradient(90deg, #9A4E2E 0%, #D9825B 100%) !important; }
+    #ezmDirectorAnalyticsPanel .ezm-an-ignore-row { margin-top: 12px !important; padding-top: 10px !important; border-top: 1px solid #EFE9DF !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 10px !important; flex-wrap: wrap !important; font-size: 11px !important; color: #5A544D !important; -webkit-text-fill-color: #5A544D !important; }
 
-    /* ТОЛЬКО ПК (>= 769px) */
     @media (min-width: 769px) {
-      #ezmCodewordBanner {
-        padding: 15px 18px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-title {
-        font-size: 15.5px !important;
-        margin-top: 5px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-desc {
-        font-size: 12px !important;
-        margin-top: 3px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-code-val {
-        font-size: 17px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-copy-btn {
-        padding: 7px 12px !important;
-        font-size: 11.5px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-perks {
-        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      }
-      #ezmCodewordBanner .ezm-cw-perk {
-        font-size: 11.5px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-foot {
-        font-size: 11px !important;
-      }
-
-      #ezmDirectorAnalyticsPanel .ezm-an-head {
-        padding: 14px 18px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-body {
-        padding: 16px 18px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-kpis {
-        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-gen-row {
-        display: grid !important;
-        grid-template-columns: 1.2fr 1fr auto !important;
-        gap: 8px !important;
-        align-items: center !important;
-      }
+      #ezmCodewordBanner { padding: 15px 18px !important; }
+      #ezmCodewordBanner .ezm-cw-title { font-size: 15.5px !important; margin-top: 5px !important; }
+      #ezmCodewordBanner .ezm-cw-desc { font-size: 12px !important; margin-top: 3px !important; }
+      #ezmCodewordBanner .ezm-cw-code-val { font-size: 17px !important; }
+      #ezmCodewordBanner .ezm-cw-copy-btn { padding: 7px 12px !important; font-size: 11.5px !important; }
+      #ezmCodewordBanner .ezm-cw-perks { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      #ezmCodewordBanner .ezm-cw-perk { font-size: 11.5px !important; }
+      #ezmCodewordBanner .ezm-cw-foot { font-size: 11px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-head { padding: 14px 18px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-body { padding: 16px 18px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-gen-row { display: grid !important; grid-template-columns: 1.2fr 1fr auto !important; gap: 8px !important; align-items: center !important; }
     }
 
-    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
     @media (max-width: 768px) {
-      #ezmCodewordBanner {
-        padding: 13px 13px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-top {
-        flex-direction: column !important;
-        align-items: stretch !important;
-        gap: 9px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-title {
-        font-size: 14px !important;
-        margin-top: 5px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-desc {
-        font-size: 11.5px !important;
-        margin-top: 3px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-code-box {
-        width: 100% !important;
-        justify-content: space-between !important;
-        padding: 6px 8px 6px 12px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-code-val {
-        font-size: 15.5px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-copy-btn {
-        padding: 7px 11px !important;
-        font-size: 11px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-perks {
-        grid-template-columns: 1fr !important;
-      }
-      #ezmCodewordBanner .ezm-cw-perk {
-        font-size: 11px !important;
-      }
-      #ezmCodewordBanner .ezm-cw-foot {
-        font-size: 10.5px !important;
-      }
-
-      #ezmDirectorAnalyticsPanel .ezm-an-head {
-        padding: 12px 14px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-body {
-        padding: 12px 14px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-kpis {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 8px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-kpi-val {
-        font-size: 19px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-gen-row {
-        display: flex !important;
-        flex-direction: column !important;
-        gap: 8px !important;
-      }
-      #ezmDirectorAnalyticsPanel .ezm-an-input,
-      #ezmDirectorAnalyticsPanel .ezm-an-select,
-      #ezmDirectorAnalyticsPanel .ezm-an-copy-url {
-        width: 100% !important;
-      }
+      #ezmCodewordBanner { padding: 13px 13px !important; }
+      #ezmCodewordBanner .ezm-cw-top { flex-direction: column !important; align-items: stretch !important; gap: 9px !important; }
+      #ezmCodewordBanner .ezm-cw-title { font-size: 14px !important; margin-top: 5px !important; }
+      #ezmCodewordBanner .ezm-cw-desc { font-size: 11.5px !important; margin-top: 3px !important; }
+      #ezmCodewordBanner .ezm-cw-code-box { width: 100% !important; justify-content: space-between !important; padding: 6px 8px 6px 12px !important; }
+      #ezmCodewordBanner .ezm-cw-code-val { font-size: 15.5px !important; }
+      #ezmCodewordBanner .ezm-cw-copy-btn { padding: 7px 11px !important; font-size: 11px !important; }
+      #ezmCodewordBanner .ezm-cw-perks { grid-template-columns: 1fr !important; }
+      #ezmCodewordBanner .ezm-cw-perk { font-size: 11px !important; }
+      #ezmCodewordBanner .ezm-cw-foot { font-size: 10.5px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-head { padding: 12px 14px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-body { padding: 12px 14px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-kpi-val { font-size: 19px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-gen-row { display: flex !important; flex-direction: column !important; gap: 8px !important; }
+      #ezmDirectorAnalyticsPanel .ezm-an-input, #ezmDirectorAnalyticsPanel .ezm-an-select, #ezmDirectorAnalyticsPanel .ezm-an-copy-url { width: 100% !important; }
     }
   </style>
-      <style id="ezm-v1132-forest-bg-css">
-    /* =====================================================================
-       МОДУЛЬ 18 (v11.32): ЖИВОЙ ВИДЕОФОН ХВОЙНОГО ЛЕСА С ДРОНА
-       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ МЫЛА И ЗАВИСАНИЙ
-       ===================================================================== */
+  <style id="ezm-v1133-forest-bg-css">
     html {
       background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
       background-attachment: fixed !important;
     }
-
     body {
       position: relative !important;
       z-index: 0 !important;
       background: transparent !important;
     }
-
-    #ezmForestVideoBg,
-    #ezmForestVideoBg * {
+    #ezmForestVideoBg, #ezmForestVideoBg * {
       forced-color-adjust: none !important;
       color-scheme: light only !important;
       box-sizing: border-box !important;
     }
-
     #ezmForestVideoBg {
       position: fixed !important;
       inset: 0 !important;
@@ -2559,11 +2221,7 @@
       transition: opacity 0.6s ease !important;
       background: #101713 !important;
     }
-
-    body.ezm-v1132-bg-visible #ezmForestVideoBg {
-      opacity: 1 !important;
-    }
-
+    body.ezm-v1133-bg-visible #ezmForestVideoBg { opacity: 1 !important; }
     #ezmForestVideoEl {
       position: absolute !important;
       inset: 0 !important;
@@ -2575,47 +2233,256 @@
       transform: none !important;
       filter: saturate(1.08) contrast(1.06) brightness(1.0) !important;
     }
-
     #ezmForestVideoOverlay {
       position: absolute !important;
       inset: 0 !important;
       pointer-events: none !important;
-      background: linear-gradient(180deg, rgba(11, 18, 14, 0.50) 0%, rgba(11, 18, 14, 0.36) 48%, rgba(11, 18, 14, 0.58) 100%) !important;
+      background: linear-gradient(180deg, rgba(11, 18, 14, 0.52) 0%, rgba(11, 18, 14, 0.38) 48%, rgba(11, 18, 14, 0.60) 100%) !important;
     }
-
-    /* Когда видео активно на главной — мягко приоткрываем тёмную шапку, чтобы сквозь неё дышал хвойный лес */
-    body.ezm-v1132-bg-visible header {
-      background: rgba(18, 17, 15, 0.54) !important;
+    body.ezm-v1133-bg-visible header {
+      background: rgba(18, 17, 15, 0.62) !important;
       backdrop-filter: blur(6px) !important;
       -webkit-backdrop-filter: blur(6px) !important;
-      border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.14) !important;
     }
-
-    /* ТОЛЬКО ПК (>= 769px) */
     @media (min-width: 769px) {
-      #ezmForestVideoBg {
-        width: 100vw !important;
-        height: 100vh !important;
-      }
+      #ezmForestVideoBg { width: 100vw !important; height: 100vh !important; }
     }
-
-    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
     @media (max-width: 768px) {
-      #ezmForestVideoBg {
-        width: 100% !important;
-        height: 100vh !important;
-        height: 100dvh !important;
-      }
-      body.ezm-v1132-bg-visible header {
-        background: rgba(18, 17, 15, 0.62) !important;
-      }
+      #ezmForestVideoBg { width: 100% !important; height: 100vh !important; height: 100dvh !important; }
+      body.ezm-v1133-bg-visible header { background: rgba(18, 17, 15, 0.72) !important; }
+    }
+    @media print { #ezmForestVideoBg { display: none !important; } }
+  </style>
+  <style id="ezm-v1133-brand-hero-css">
+    /* ezm-v1136-brand-truecolor */
+    .ezm-v1133-brand-hero,
+    .ezm-v1133-brand-hero *,
+    .ezm-v1133-partner-compact,
+    .ezm-v1133-partner-compact * {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      box-sizing: border-box !important;
     }
 
-    /* При печати и генерации PDF видеофон полностью скрываем */
-    @media print {
-      #ezmForestVideoBg {
-        display: none !important;
-      }
+    .ezm-v1133-brand-hero {
+      position: relative !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      border-radius: 22px !important;
+      max-width: 100% !important;
+      text-align: left !important;
+      transition: transform 0.18s ease, box-shadow 0.18s ease !important;
+    }
+
+    .ezm-v1133-brand-hero:hover {
+      transform: translateY(-1px) !important;
+    }
+
+    .ezm-v1133-brand-hero.ezm-v1133-st-copper_gold {
+      background: linear-gradient(135deg, rgba(46, 28, 19, 0.96) 0%, rgba(132, 57, 26, 0.88) 54%, rgba(34, 22, 16, 0.97) 100%) !important;
+      border: 2px solid #F2BE54 !important;
+      box-shadow: 0 12px 34px rgba(180, 85, 41, 0.42), 0 0 0 1px rgba(255, 232, 179, 0.22) inset !important;
+    }
+    .ezm-v1133-st-copper_gold .ezm-v1133-word-ezm { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    .ezm-v1133-st-copper_gold .ezm-v1133-word-dom { color: #F7A072 !important; -webkit-text-fill-color: #F7A072 !important; }
+    .ezm-v1133-st-copper_gold .ezm-v1133-brand-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45) !important; }
+    .ezm-v1133-st-copper_gold .ezm-v1133-brand-slogan { color: #FCE7CE !important; -webkit-text-fill-color: #FCE7CE !important; }
+    .ezm-v1133-st-copper_gold .ezm-v1133-brand-sub {
+      background: rgba(20, 17, 15, 0.72) !important;
+      border: 1px solid rgba(242, 190, 84, 0.62) !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+    }
+    .ezm-v1133-st-copper_gold .ezm-v1133-tm { color: #F2BE54 !important; -webkit-text-fill-color: #F2BE54 !important; }
+
+    .ezm-v1133-brand-hero.ezm-v1133-st-dark_gold {
+      background: linear-gradient(135deg, #1E1B18 0%, #2E2822 55%, #171513 100%) !important;
+      border: 2px solid #F2BE54 !important;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58), 0 0 24px rgba(242, 190, 84, 0.24) !important;
+    }
+    .ezm-v1133-st-dark_gold .ezm-v1133-word-ezm { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    .ezm-v1133-st-dark_gold .ezm-v1133-word-dom { color: #E6936B !important; -webkit-text-fill-color: #E6936B !important; }
+    .ezm-v1133-st-dark_gold .ezm-v1133-brand-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    .ezm-v1133-st-dark_gold .ezm-v1133-brand-slogan { color: #E5D6C5 !important; -webkit-text-fill-color: #E5D6C5 !important; }
+    .ezm-v1133-st-dark_gold .ezm-v1133-brand-sub {
+      background: rgba(242, 190, 84, 0.14) !important;
+      border: 1px solid rgba(242, 190, 84, 0.55) !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+    }
+    .ezm-v1133-st-dark_gold .ezm-v1133-tm { color: #F2BE54 !important; -webkit-text-fill-color: #F2BE54 !important; }
+
+    .ezm-v1133-brand-hero.ezm-v1133-st-light_badge {
+      background: linear-gradient(135deg, #FFFDF9 0%, #FBF2E1 100%) !important;
+      border: 2px solid #D9825B !important;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 0 26px rgba(242, 190, 84, 0.36) !important;
+    }
+    .ezm-v1133-st-light_badge .ezm-v1133-word-ezm { color: #181614 !important; -webkit-text-fill-color: #181614 !important; }
+    .ezm-v1133-st-light_badge .ezm-v1133-word-dom { color: #B3471E !important; -webkit-text-fill-color: #B3471E !important; }
+    .ezm-v1133-st-light_badge .ezm-v1133-brand-title { color: #181614 !important; -webkit-text-fill-color: #181614 !important; text-shadow: none !important; }
+    .ezm-v1133-st-light_badge .ezm-v1133-brand-slogan { color: #5C4634 !important; -webkit-text-fill-color: #5C4634 !important; }
+    .ezm-v1133-st-light_badge .ezm-v1133-brand-sub {
+      background: #181614 !important;
+      border: 1px solid #B3471E !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+    }
+    .ezm-v1133-st-light_badge .ezm-v1133-tm { color: #9A4E2E !important; -webkit-text-fill-color: #9A4E2E !important; }
+
+    .ezm-v1133-logo-wrap {
+      flex-shrink: 0 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow: hidden !important;
+      border-radius: 15px !important;
+      border: 2px solid #F2BE54 !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42), 0 0 18px rgba(230, 147, 107, 0.4) !important;
+      padding: 0 !important;
+      background: #424242 !important;
+    }
+    .ezm-v1133-logo-icon {
+      display: block !important;
+      flex-shrink: 0 !important;
+      border-radius: 13px !important;
+      object-fit: cover !important;
+      filter: none !important;
+    }
+    .ezm-v1133-brand-hero > .ezm-v1133-logo-icon {
+      border: 2px solid #F2BE54 !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42), 0 0 18px rgba(230, 147, 107, 0.4) !important;
+    }
+
+    .ezm-v1133-brand-textcol {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      justify-content: center !important;
+      min-width: 0 !important;
+    }
+    .ezm-v1133-brand-title {
+      font-weight: 900 !important;
+      line-height: 1 !important;
+      letter-spacing: 0.04em !important;
+      white-space: nowrap !important;
+    }
+    .ezm-v1133-tm {
+      font-weight: 800 !important;
+      vertical-align: super !important;
+      margin-left: 2px !important;
+    }
+    .ezm-v1133-brand-slogan {
+      font-weight: 700 !important;
+      line-height: 1.2 !important;
+      margin-top: 4px !important;
+    }
+    .ezm-v1133-brand-sub {
+      display: inline-block !important;
+      border-radius: 9999px !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.08em !important;
+      text-transform: uppercase !important;
+      line-height: 1.15 !important;
+      white-space: nowrap !important;
+      max-width: 100% !important;
+      overflow: hidden !important;
+      text-overflow: ellipsis !important;
+    }
+
+    .ezm-v1133-partner-compact {
+      background: rgba(255, 255, 255, 0.05) !important;
+      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      box-shadow: none !important;
+      opacity: 0.88 !important;
+      border-radius: 9999px !important;
+      transition: opacity 0.16s ease !important;
+    }
+    .ezm-v1133-partner-compact:hover { opacity: 1 !important; }
+    .ezm-v1133-partner-arrow {
+      opacity: 0.55 !important;
+      margin-top: -2px !important;
+      margin-bottom: -2px !important;
+      transform: scale(0.78) !important;
+    }
+
+    @media (min-width: 769px) {
+      .ezm-v1133-brand-hero.ezm-v1133-sz-flagship { gap: 16px !important; padding: 14px 28px 14px 18px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-logo-wrap, .ezm-v1133-sz-flagship .ezm-v1133-logo-icon { width: 68px !important; height: 68px !important; min-width: 68px !important; min-height: 68px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-title { font-size: 34px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-tm { font-size: 13px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-slogan { font-size: 13.5px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-sub { margin-top: 6px !important; padding: 3px 10px !important; font-size: 10px !important; }
+
+      .ezm-v1133-brand-hero.ezm-v1133-sz-large { gap: 13px !important; padding: 11px 22px 11px 14px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-logo-wrap, .ezm-v1133-sz-large .ezm-v1133-logo-icon { width: 56px !important; height: 56px !important; min-width: 56px !important; min-height: 56px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-title { font-size: 27px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-tm { font-size: 11px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-slogan { font-size: 12px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-sub { margin-top: 5px !important; padding: 2.5px 9px !important; font-size: 9.5px !important; }
+
+      .ezm-v1133-partner-compact { padding: 5px 14px !important; gap: 8px !important; }
+      .ezm-v1133-partner-compact .ezm-v1133-partner-icon:not(.ezm-v1136-tsar-banner) { width: 24px !important; height: 24px !important; min-width: 24px !important; min-height: 24px !important; }
+      .ezm-v1133-partner-compact * { font-size: 11px !important; line-height: 1.2 !important; }
+    }
+
+    @media (max-width: 768px) {
+      .ezm-v1133-brand-hero.ezm-v1133-sz-flagship { gap: 12px !important; padding: 11px 16px 11px 12px !important; border-radius: 18px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-logo-wrap, .ezm-v1133-sz-flagship .ezm-v1133-logo-icon { width: 54px !important; height: 54px !important; min-width: 54px !important; min-height: 54px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-title { font-size: 25px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-tm { font-size: 10px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-slogan { font-size: 11.5px !important; }
+      .ezm-v1133-sz-flagship .ezm-v1133-brand-sub { margin-top: 5px !important; padding: 2px 8px !important; font-size: 8.5px !important; }
+
+      .ezm-v1133-brand-hero.ezm-v1133-sz-large { gap: 10px !important; padding: 9px 14px 9px 11px !important; border-radius: 16px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-logo-wrap, .ezm-v1133-sz-large .ezm-v1133-logo-icon { width: 46px !important; height: 46px !important; min-width: 46px !important; min-height: 46px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-title { font-size: 22px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-tm { font-size: 9.5px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-slogan { font-size: 11px !important; }
+      .ezm-v1133-sz-large .ezm-v1133-brand-sub { margin-top: 4px !important; padding: 2px 7px !important; font-size: 8px !important; }
+
+      .ezm-v1133-partner-compact { padding: 4px 11px !important; gap: 6px !important; }
+      .ezm-v1133-partner-compact .ezm-v1133-partner-icon:not(.ezm-v1136-tsar-banner) { width: 20px !important; height: 20px !important; min-width: 20px !important; min-height: 20px !important; }
+      .ezm-v1133-partner-compact * { font-size: 10px !important; line-height: 1.15 !important; }
+    }
+  </style>
+  <style id="ezm-v1136-real-logos-css">
+    /* ezm-v1136-real-logos */
+    .ezm-v1136-real-logo {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      filter: none !important;
+      display: block !important;
+      flex-shrink: 0 !important;
+      user-select: none !important;
+      -webkit-user-drag: none !important;
+    }
+    .ezm-v1136-ezm-img {
+      object-fit: cover !important;
+      background: #424242 !important;
+    }
+    .ezm-v1136-tsar-emblem {
+      object-fit: contain !important;
+      background: transparent !important;
+      border-radius: 9999px !important;
+    }
+    .ezm-v1136-tsar-banner {
+      object-fit: contain !important;
+      background: #FFFFFF !important;
+      border-radius: 7px !important;
+      padding: 2px 6px !important;
+      width: auto !important;
+      border: 1px solid rgba(212, 149, 50, 0.65) !important;
+    }
+    @media (min-width: 769px) {
+      .ezm-v1136-tsar-emblem { width: 26px !important; height: 26px !important; min-width: 26px !important; min-height: 26px !important; }
+      .ezm-v1133-partner-compact .ezm-v1136-tsar-emblem { width: 24px !important; height: 24px !important; min-width: 24px !important; min-height: 24px !important; }
+      .ezm-v1136-tsar-banner { height: 26px !important; max-width: 148px !important; }
+    }
+    @media (max-width: 768px) {
+      .ezm-v1136-tsar-emblem { width: 22px !important; height: 22px !important; min-width: 22px !important; min-height: 22px !important; }
+      .ezm-v1133-partner-compact .ezm-v1136-tsar-emblem { width: 20px !important; height: 20px !important; min-width: 20px !important; min-height: 20px !important; }
+      .ezm-v1136-tsar-banner { height: 22px !important; max-width: 124px !important; }
     }
   </style>
 </head>
@@ -12938,225 +12805,89 @@
   </script>
 
   <script id="ezm-v1129-codeword-analytics-js">
-    /* ezm-v1129-codeword-analytics */
+    /* ezm-v1129-codeword-analytics | ezm-v1135-cw-clean */
     (function () {
       const CODEWORD = "ЕЗМДОМ";
-      const VID_KEY = 'ezm_v1129_vid';
-      const REF_KEY = 'ezm_v1129_ref';
-      const VISIT_KEY = 'ezm_v1129_visit_sent';
-      const IGNORE_KEY = 'ezm_v1129_ignore_self';
-      const API_CACHE_KEY = 'ezm_v1129_api_url';
+      const VID_KEY = 'ezm_v1129_vid', REF_KEY = 'ezm_v1129_ref', VISIT_KEY = 'ezm_v1129_visit_sent', IGNORE_KEY = 'ezm_v1129_ignore_self', API_CACHE_KEY = 'ezm_v1129_api_url';
+      const directorState = { active: false, token: '', stats: null, tab: 'refs', collapsed: false, loading: false, genName: '', genTarget: 'home' };
+      let discoveredApiUrl = '', lastEventSig = '', lastEventTs = 0, busyDom = false, obs = null, domTimer = null;
 
-      const directorState = {
-        active: false,
-        token: '',
-        stats: null,
-        tab: 'refs',
-        collapsed: false,
-        loading: false,
-        genName: '',
-        genTarget: 'home'
-      };
-
-      let discoveredApiUrl = '';
-      let lastEventSig = '';
-      let lastEventTs = 0;
-      let busyDom = false;
-      let obs = null;
-      let domTimer = null;
-
-      function escHtml(v) {
-        return String(v == null ? '' : v)
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;')
-          .replace(/'/g, '&#39;');
-      }
-
+      function escHtml(v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
       function discoverApiUrl() {
         if (discoveredApiUrl) return discoveredApiUrl;
-        try {
-          const saved = localStorage.getItem(API_CACHE_KEY);
-          if (saved && saved.includes('script.google.com/macros/s/')) {
-            discoveredApiUrl = saved;
-            return discoveredApiUrl;
-          }
-        } catch (e) {}
-
+        try { const saved = localStorage.getItem(API_CACHE_KEY); if (saved && saved.includes('script.google.com/macros/s/')) { discoveredApiUrl = saved; return discoveredApiUrl; } } catch (e) {}
         try {
           const scripts = Array.from(document.querySelectorAll('script'));
           const re = /https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec/;
           for (let i = 0; i < scripts.length; i++) {
-            const txt = scripts[i].textContent || '';
-            const m = txt.match(re);
-            if (m && m[0]) {
-              discoveredApiUrl = m[0];
-              try { localStorage.setItem(API_CACHE_KEY, discoveredApiUrl); } catch (e2) {}
-              return discoveredApiUrl;
-            }
+            const m = (scripts[i].textContent || '').match(re);
+            if (m && m[0]) { discoveredApiUrl = m[0]; try { localStorage.setItem(API_CACHE_KEY, discoveredApiUrl); } catch (e2) {} return discoveredApiUrl; }
           }
         } catch (e) {}
         return '';
       }
-
       function getVisitorId() {
-        try {
-          let v = localStorage.getItem(VID_KEY);
-          if (!v) {
-            v = 'g_' + Math.random().toString(36).slice(2, 8);
-            localStorage.setItem(VID_KEY, v);
-          }
-          return v;
-        } catch (e) {
-          return 'g_sess';
-        }
+        try { let v = localStorage.getItem(VID_KEY); if (!v) { v = 'g_' + Math.random().toString(36).slice(2, 8); localStorage.setItem(VID_KEY, v); } return v; } catch (e) { return 'g_sess'; }
       }
-
-      function getDeviceLabel() {
-        const ua = navigator.userAgent || '';
-        const isMob = window.innerWidth <= 768 || /Android|iPhone|iPad|Mobile/i.test(ua);
-        return isMob ? 'Телефон' : 'ПК';
-      }
-
+      function getDeviceLabel() { return (window.innerWidth <= 768 || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent || '')) ? 'Телефон' : 'ПК'; }
       function getRefAndSource() {
         const params = new URLSearchParams(window.location.search || '');
         const urlRef = (params.get('ref') || params.get('utm_source') || params.get('from') || '').trim();
         let ref = '';
-        if (urlRef) {
-          ref = urlRef.slice(0, 60);
-          try { sessionStorage.setItem(REF_KEY, ref); } catch (e) {}
-        } else {
-          try { ref = sessionStorage.getItem(REF_KEY) || ''; } catch (e) {}
-        }
-
+        if (urlRef) { ref = urlRef.slice(0, 60); try { sessionStorage.setItem(REF_KEY, ref); } catch (e) {} }
+        else { try { ref = sessionStorage.getItem(REF_KEY) || ''; } catch (e) {} }
         let source = 'прямой';
-        try {
-          if (document.referrer) {
-            const u = new URL(document.referrer);
-            const host = (u.hostname || '').replace(/^www\./, '');
-            if (host && host !== window.location.hostname) {
-              source = host;
-            }
-          }
-        } catch (e) {}
-
+        try { if (document.referrer) { const host = (new URL(document.referrer).hostname || '').replace(/^www\./, ''); if (host && host !== window.location.hostname) source = host; } } catch (e) {}
         if (!ref) {
-          if (source.includes('yandex')) ref = 'яндекс';
-          else if (source.includes('google')) ref = 'google';
-          else if (source.includes('t.me') || source.includes('telegram')) ref = 'telegram';
-          else if (source.includes('vk.com')) ref = 'vk';
-          else ref = 'прямой';
+          if (source.includes('yandex')) ref = 'яндекс'; else if (source.includes('google')) ref = 'google';
+          else if (source.includes('t.me') || source.includes('telegram')) ref = 'telegram'; else if (source.includes('vk.com')) ref = 'vk'; else ref = 'прямой';
         }
-
         return { ref: ref, source: source, hasUrlRef: Boolean(urlRef) };
       }
-
-      function isSelfIgnored() {
-        try { return localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) { return false; }
-      }
-
+      function isSelfIgnored() { try { return localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) { return false; } }
       function isStaffScreenVisible() {
         if (directorState.active) return true;
-        const p = new URLSearchParams(window.location.search || '');
-        if (p.get('staff') === '1') return true;
-        const staffCandidates = Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet'));
-        return staffCandidates.some(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
+        if ((new URLSearchParams(window.location.search || '')).get('staff') === '1') return true;
+        return Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet')).some(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
       }
-
       function sendTrack(eventName, details, useBeacon) {
         try {
           if (!eventName || isSelfIgnored() || isStaffScreenVisible()) return;
-          const apiUrl = discoverApiUrl();
-          if (!apiUrl) return;
-
-          const sig = eventName + '|' + (details || '');
-          const now = Date.now();
+          const apiUrl = discoverApiUrl(); if (!apiUrl) return;
+          const sig = eventName + '|' + (details || ''), now = Date.now();
           if (sig === lastEventSig && (now - lastEventTs) < 1500) return;
-          lastEventSig = sig;
-          lastEventTs = now;
-
+          lastEventSig = sig; lastEventTs = now;
           const rs = getRefAndSource();
-          const payload = JSON.stringify({
-            action: 'trackEvent',
-            visitorId: getVisitorId(),
-            ref: rs.ref,
-            device: getDeviceLabel(),
-            event: eventName,
-            details: String(details || '').slice(0, 140),
-            source: rs.source
-          });
-
-          if (useBeacon && typeof navigator.sendBeacon === 'function') {
-            const blob = new Blob([payload], { type: 'text/plain;charset=utf-8' });
-            const ok = navigator.sendBeacon(apiUrl, blob);
-            if (ok) return;
-          }
-
-          fetch(apiUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: payload,
-            keepalive: true
-          }).catch(() => {});
+          const payload = JSON.stringify({ action: 'trackEvent', visitorId: getVisitorId(), ref: rs.ref, device: getDeviceLabel(), event: eventName, details: String(details || '').slice(0, 140), source: rs.source });
+          if (useBeacon && typeof navigator.sendBeacon === 'function' && navigator.sendBeacon(apiUrl, new Blob([payload], { type: 'text/plain;charset=utf-8' }))) return;
+          fetch(apiUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: payload, keepalive: true }).catch(() => {});
         } catch (err) {}
       }
-
       function trackInitialVisit() {
         if (isSelfIgnored() || isStaffScreenVisible()) return;
-        const rs = getRefAndSource();
-        const params = new URLSearchParams(window.location.search || '');
-        const priceParam = params.get('price');
+        const rs = getRefAndSource(), params = new URLSearchParams(window.location.search || ''), priceParam = params.get('price');
         let detail = 'Главная страница';
         if (priceParam === 'timber') detail = 'Прямой вход: Прайс ИЖС';
         else if (priceParam === 'stairs') detail = 'Прямой вход: Прайс Лестницы';
         else if (params.get('inn')) detail = 'Персональная ссылка клиента';
-
         const visitSig = rs.ref + '|' + detail;
-        try {
-          if (sessionStorage.getItem(VISIT_KEY) === visitSig) return;
-          sessionStorage.setItem(VISIT_KEY, visitSig);
-        } catch (e) {}
-
+        try { if (sessionStorage.getItem(VISIT_KEY) === visitSig) return; sessionStorage.setItem(VISIT_KEY, visitSig); } catch (e) {}
         sendTrack('Заход на сайт', detail, false);
       }
-
-      /* ---------- ПЕРЕХВАТ FETCH ДЛЯ ЛК РУКОВОДИТЕЛЯ И ПОПЫТОК ВХОДА КЛИЕНТА ---------- */
       if (typeof window.fetch === 'function' && !window.__ezmV1129FetchHooked) {
         window.__ezmV1129FetchHooked = true;
         const origFetch = window.fetch;
         window.fetch = function (resource, init) {
-          let reqUrl = '';
-          try {
-            reqUrl = typeof resource === 'string' ? resource : (resource && resource.url ? resource.url : '');
-          } catch (e) {}
-
-          let reqAction = '';
-          let reqToken = '';
-          let reqInn = '';
+          let reqUrl = '', reqAction = '', reqToken = '', reqInn = '';
+          try { reqUrl = typeof resource === 'string' ? resource : (resource && resource.url ? resource.url : ''); } catch (e) {}
           try {
             if (reqUrl && reqUrl.includes('script.google.com/macros/s/')) {
-              discoveredApiUrl = reqUrl;
-              try { localStorage.setItem(API_CACHE_KEY, reqUrl); } catch (e2) {}
-              if (init && typeof init.body === 'string') {
-                const parsed = JSON.parse(init.body);
-                reqAction = String(parsed.action || '');
-                reqToken = String(parsed.token || '');
-                reqInn = String(parsed.inn || '');
-              }
+              discoveredApiUrl = reqUrl; try { localStorage.setItem(API_CACHE_KEY, reqUrl); } catch (e2) {}
+              if (init && typeof init.body === 'string') { const parsed = JSON.parse(init.body); reqAction = String(parsed.action || ''); reqToken = String(parsed.token || ''); reqInn = String(parsed.inn || ''); }
             }
           } catch (e) {}
-
-          if (reqAction === 'clientLookup' && reqInn) {
-            sendTrack('Попытка входа клиента', 'ИНН: ' + reqInn.replace(/\D+/g, ''), false);
-          }
-          if (reqAction === 'staffLogout') {
-            directorState.active = false;
-            directorState.token = '';
-            directorState.stats = null;
-            removeDirectorPanel();
-          }
-
+          if (reqAction === 'clientLookup' && reqInn) sendTrack('Попытка входа клиента', 'ИНН: ' + reqInn.replace(/\D+/g, ''), false);
+          if (reqAction === 'staffLogout') { directorState.active = false; directorState.token = ''; directorState.stats = null; removeDirectorPanel(); }
           const p = origFetch.apply(this, arguments);
           if (reqAction && reqAction !== 'trackEvent' && reqAction !== 'getSiteStats') {
             try {
@@ -13166,16 +12897,11 @@
                   if (!data || !data.ok) return;
                   if (data.user && data.user.role === 'director') {
                     directorState.active = true;
-                    if (data.token) directorState.token = String(data.token);
-                    else if (reqToken) directorState.token = reqToken;
-                    if (data.siteStats !== undefined) {
-                      directorState.stats = data.siteStats;
-                    }
+                    if (data.token) directorState.token = String(data.token); else if (reqToken) directorState.token = reqToken;
+                    if (data.siteStats !== undefined) directorState.stats = data.siteStats;
                     scheduleDomSync(100);
                   } else if (data.user && data.user.role && data.user.role !== 'director') {
-                    directorState.active = false;
-                    directorState.token = '';
-                    removeDirectorPanel();
+                    directorState.active = false; directorState.token = ''; removeDirectorPanel();
                   }
                 }).catch(() => {});
               }).catch(() => {});
@@ -13184,537 +12910,283 @@
           return p;
         };
       }
-
-      /* ---------- ОТСЛЕЖИВАНИЕ КЛИКОВ ПО КНОПКАМ САЙТА ---------- */
       document.addEventListener('click', (e) => {
         const target = e.target && e.target.closest ? e.target : null;
-        if (!target) return;
-        if (target.closest('#ezmDirectorAnalyticsPanel')) return;
-        if (isSelfIgnored() || isStaffScreenVisible()) return;
-
+        if (!target || target.closest('#ezmDirectorAnalyticsPanel') || isSelfIgnored() || isStaffScreenVisible()) return;
         const priceBtn = target.closest('[data-open-price], [data-switch-price]');
         if (priceBtn) {
           const val = String(priceBtn.getAttribute('data-open-price') || priceBtn.getAttribute('data-switch-price') || '').toLowerCase();
           const txt = (priceBtn.textContent || '').toLowerCase();
-          const isStairs = val.includes('stair') || txt.includes('лестниц') || txt.includes('клеен');
-          sendTrack(isStairs ? 'Открыл прайс: Лестницы' : 'Открыл прайс: Пиломатериалы', '', false);
+          sendTrack((val.includes('stair') || txt.includes('лестниц') || txt.includes('клеен')) ? 'Открыл прайс: Лестницы' : 'Открыл прайс: Пиломатериалы', '', false);
           return;
         }
-
-        if (target.closest('#btnDownloadPrice')) {
-          sendTrack('Скачал прайс PDF', '', false);
-          return;
-        }
-
+        if (target.closest('#btnDownloadPrice')) { sendTrack('Скачал прайс PDF', '', false); return; }
         const link = target.closest('a[href]');
         if (link) {
           const href = String(link.getAttribute('href') || '').toLowerCase();
-          if (href.startsWith('tel:')) {
-            sendTrack('Клик: Телефон', link.textContent.trim().slice(0, 40), true);
-            return;
-          }
-          if (href.includes('t.me')) {
-            sendTrack('Клик: Telegram @EZMDOM', href, true);
-            return;
-          }
-          if (href.includes('max.ru')) {
-            sendTrack('Клик: MAX', href, true);
-            return;
-          }
-          if (href.startsWith('mailto:')) {
-            sendTrack('Клик: Почта', href.replace('mailto:', ''), true);
-            return;
-          }
-          if (link.id === 'ezmHomeGalleryBanner' || href.includes('tsarderevo.com')) {
-            sendTrack('Клик: Фотогалерея / Царь-Дерево', href, true);
-            return;
-          }
+          if (href.startsWith('tel:')) { sendTrack('Клик: Телефон', link.textContent.trim().slice(0, 40), true); return; }
+          if (href.includes('t.me')) { sendTrack('Клик: Telegram @EZMDOM', href, true); return; }
+          if (href.includes('max.ru')) { sendTrack('Клик: MAX', href, true); return; }
+          if (href.startsWith('mailto:')) { sendTrack('Клик: Почта', href.replace('mailto:', ''), true); return; }
+          if (link.id === 'ezmHomeGalleryBanner' || href.includes('tsarderevo.com')) { sendTrack('Клик: Фотогалерея / Царь-Дерево', href, true); return; }
         }
-
         const btn = target.closest('button');
         if (btn) {
-          const idLow = String(btn.id || '').toLowerCase();
-          const txtLow = (btn.textContent || '').toLowerCase();
-          if (idLow.includes('calc') || txtLow.includes('калькулятор') || txtLow.includes('посчитать заказ')) {
-            sendTrack('Открыл калькулятор', btn.textContent.trim().slice(0, 50), false);
-          }
+          const idLow = String(btn.id || '').toLowerCase(), txtLow = (btn.textContent || '').toLowerCase();
+          if (idLow.includes('calc') || txtLow.includes('калькулятор') || txtLow.includes('посчитать заказ')) sendTrack('Открыл калькулятор', btn.textContent.trim().slice(0, 50), false);
         }
       }, true);
-
-      /* ---------- КОПИРОВАНИЕ В БУФЕР БЕЗ ALERT ---------- */
       function copyTextSafe(text, onDone) {
-        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-          navigator.clipboard.writeText(text).then(() => {
-            if (onDone) onDone();
-          }).catch(() => fallbackCopy(text, onDone));
-        } else {
-          fallbackCopy(text, onDone);
-        }
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') navigator.clipboard.writeText(text).then(() => { if (onDone) onDone(); }).catch(() => fallbackCopy(text, onDone));
+        else fallbackCopy(text, onDone);
       }
-
-      function fallbackCopy(text, onDone) {
-        try {
-          const ta = document.createElement('textarea');
-          ta.value = text;
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          document.execCommand('copy');
-          ta.remove();
-          if (onDone) onDone();
-        } catch (e) {}
-      }
-
-      /* ---------- ПЛАШКА КОДОВОГО СЛОВА «ЕЗМДОМ» НА ГЛАВНОЙ ---------- */
+      function fallbackCopy(text, onDone) { try { const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); if (onDone) onDone(); } catch (e) {} }
       function isInsideProtectedArea(el) {
-        if (!el) return true;
-        if (el.closest('#priceModal, [role="dialog"], footer, #ezmClientCalcModal, #newOrderModal, #ezmDirectorAnalyticsPanel')) {
-          return true;
-        }
+        if (!el || el.closest('#priceModal, [role="dialog"], footer, #ezmClientCalcModal, #newOrderModal, #ezmDirectorAnalyticsPanel')) return true;
         let cur = el;
         while (cur && cur !== document.body) {
           const cid = String(cur.id || '').toLowerCase();
-          if (cid && /(clientview|clientdash|clientportal|staffview|staffdash|staffpanel|admin|modal|cabinet)/.test(cid) && !/(landing|public|home|login|auth|entry)/.test(cid)) {
-            return true;
-          }
+          if (cid && /(clientview|clientdash|clientportal|staffview|staffdash|staffpanel|admin|modal|cabinet)/.test(cid) && !/(landing|public|home|login|auth|entry)/.test(cid)) return true;
           const txt = cur.children && cur.children.length <= 12 ? (cur.textContent || '') : '';
-          if (txt && (txt.includes('БЫСТРЫЕ ДЕЙСТВИЯ КЛИЕНТА') || txt.includes('Реестр заказов') || txt.includes('Общая сетка загрузки цеха'))) {
-            return true;
-          }
+          if (txt && (txt.includes('БЫСТРЫЕ ДЕЙСТВИЯ КЛИЕНТА') || txt.includes('Реестр заказов') || txt.includes('Общая сетка загрузки цеха'))) return true;
           cur = cur.parentElement;
         }
         return false;
       }
-
       function buildCodewordBanner() {
         const box = document.createElement('div');
         box.id = 'ezmCodewordBanner';
         box.innerHTML =
-          '<div class="ezm-cw-top">' +
-            '<div style="min-width:0;flex:1 1 auto;">' +
-              '<div class="ezm-cw-eyebrow"><span>🔑</span><span>Приоритетное сопровождение заказа • 0 ₽</span></div>' +
-              '<div class="ezm-cw-title">Кодовое слово «' + escHtml(CODEWORD) + '» — бесплатный контроль вашего заказа</div>' +
-              '<div class="ezm-cw-desc">При обращении к нам или напрямую на производство <b>ООО «ЦАРЬ-ДЕРЕВО»</b> (г. Шарья) обязательно назовите кодовое слово <b>«' + escHtml(CODEWORD) + '»</b> — оно бесплатно закрепляет за вами:</div>' +
-            '</div>' +
-            '<div class="ezm-cw-code-box">' +
-              '<span class="ezm-cw-code-val">' + escHtml(CODEWORD) + '</span>' +
-              '<button type="button" class="ezm-cw-copy-btn" data-ezm-copy-cw="1">📋 Скопировать</button>' +
-            '</div>' +
-          '</div>' +
+          '<div class="ezm-cw-top"><div style="min-width:0;flex:1 1 auto;"><div class="ezm-cw-eyebrow"><span>🔑</span><span>Приоритетное сопровождение заказа • 0 ₽</span></div>' +
+          '<div class="ezm-cw-title">Кодовое слово «' + escHtml(CODEWORD) + '» — бесплатный контроль вашего заказа</div>' +
+          '<div class="ezm-cw-desc">При обращении к нам или напрямую на производство <b>ООО «ЦАРЬ-ДЕРЕВО»</b> (г. Шарья) обязательно назовите кодовое слово <b>«' + escHtml(CODEWORD) + '»</b> — оно бесплатно закрепляет за вами:</div></div>' +
+          '<div class="ezm-cw-code-box"><span class="ezm-cw-code-val">' + escHtml(CODEWORD) + '</span><button type="button" class="ezm-cw-copy-btn" data-ezm-copy-cw="1">📋 Скопировать</button></div></div>' +
           '<div class="ezm-cw-perks">' +
-            '<div class="ezm-cw-perk"><b>1. Личный кабинет заказчика</b>Онлайн-календарь цеха: видно сушку Nardi и строжку Weinig по дням.</div>' +
-            '<div class="ezm-cw-perk"><b>2. Фото ОТК и влагомера</b>Реальные фото партии и замеры влажности до закрытия тента фуры.</div>' +
-            '<div class="ezm-cw-perk"><b>3. Приоритетная еврофура</b>Подбор транспорта (бок/верх/зад) и сборка сложной комплектации в 1 машину.</div>' +
+            '<div class="ezm-cw-perk"><b>1. Личный кабинет заказчика</b>Онлайн-календарь цеха: видно сушку Nardi и строжку Weinig по дням. Быстрый вход по ИНН и номеру договора.</div>' +
+            '<div class="ezm-cw-perk"><b>2. Фото ОТК и влагомера</b>Реальные фото вашей партии и замеры влажности до закрытия тента фуры — гарантия качества до отправки.</div>' +
+            '<div class="ezm-cw-perk"><b>3. Приоритетная еврофура и ФГИС ЛК</b>Подбор транспорта (бок/верх/зад), сборка сложной комплектации в 1 машину и оформление ЭСД ФГИС ЛК (QR-код).</div>' +
+            '<div class="ezm-cw-perk"><b>4. Договоры, документооборот и учёт оплат в ЛК</b>Договор, спецификации (в т.ч. несколько заказов по 1 договору), счета, УПД/ЭДО и прозрачная сверка оплат прямо в кабинете: видно каждый внесённый этап, историю платежей и точный остаток.</div>' +
           '</div>' +
-          '<div class="ezm-cw-foot">Без кодового слова заказы на производстве обрабатываются в общей очереди без доступа в онлайн-кабинет и фотоотчёта ОТК перед погрузкой.</div>';
-
+          '<div class="ezm-cw-foot">Без кодового слова заказы на производстве обрабатываются в общей очереди без доступа в онлайн-кабинет, архива договоров/оплат и фотоотчёта ОТК перед погрузкой.</div>';
         const copyBtn = box.querySelector('[data-ezm-copy-cw]');
-        if (copyBtn) {
-          copyBtn.addEventListener('click', () => {
-            copyTextSafe(CODEWORD, () => {
-              copyBtn.classList.add('is-copied');
-              copyBtn.textContent = '✓ Скопировано!';
-              sendTrack('Скопировал код ' + CODEWORD, 'Плашка на главной', false);
-              setTimeout(() => {
-                copyBtn.classList.remove('is-copied');
-                copyBtn.textContent = '📋 Скопировать';
-              }, 2400);
-            });
-          });
-        }
+        if (copyBtn) copyBtn.addEventListener('click', () => copyTextSafe(CODEWORD, () => {
+          copyBtn.classList.add('is-copied'); copyBtn.textContent = '✓ Скопировано!'; sendTrack('Скопировал код ' + CODEWORD, 'Плашка на главной', false);
+          setTimeout(() => { copyBtn.classList.remove('is-copied'); copyBtn.textContent = '📋 Скопировать'; }, 2400);
+        }));
         return box;
       }
-
       function injectCodewordBanner() {
         if (document.getElementById('ezmCodewordBanner')) return;
-
         const galleryBanner = document.getElementById('ezmHomeGalleryBanner');
-        if (galleryBanner && galleryBanner.parentElement && !isInsideProtectedArea(galleryBanner)) {
-          galleryBanner.insertAdjacentElement('afterend', buildCodewordBanner());
-          return;
-        }
-
-        const priceBtns = Array.from(document.querySelectorAll('[data-open-price]'))
-          .filter(btn => !isInsideProtectedArea(btn));
+        if (galleryBanner && galleryBanner.parentElement && !isInsideProtectedArea(galleryBanner)) { galleryBanner.insertAdjacentElement('afterend', buildCodewordBanner()); return; }
+        const priceBtns = Array.from(document.querySelectorAll('[data-open-price]')).filter(btn => !isInsideProtectedArea(btn));
         if (priceBtns.length > 0) {
           let anchor = priceBtns[0].parentElement;
-          if (anchor && anchor.querySelectorAll('[data-open-price]').length < 2 &&
-              anchor.parentElement && anchor.parentElement.querySelectorAll('[data-open-price]').length >= 2) {
-            anchor = anchor.parentElement;
-          }
-          if (anchor && anchor.parentElement) {
-            anchor.insertAdjacentElement('afterend', buildCodewordBanner());
-          }
+          if (anchor && anchor.querySelectorAll('[data-open-price]').length < 2 && anchor.parentElement && anchor.parentElement.querySelectorAll('[data-open-price]').length >= 2) anchor = anchor.parentElement;
+          if (anchor && anchor.parentElement) anchor.insertAdjacentElement('afterend', buildCodewordBanner());
         }
       }
-
-      /* ---------- ГЕНЕРАТОР ИМЕННЫХ ССЫЛОК ДЛЯ РАССЫЛОК (?ref=...) ---------- */
       function slugifyRef(raw) {
-        const map = {
-          а:'a', б:'b', в:'v', г:'g', д:'d', е:'e', ё:'e', ж:'zh', з:'z', и:'i', й:'y',
-          к:'k', л:'l', м:'m', н:'n', о:'o', п:'p', р:'r', с:'s', т:'t', у:'u', ф:'f',
-          х:'h', ц:'ts', ч:'ch', ш:'sh', щ:'sch', ъ:'', ы:'y', ь:'', э:'e', ю:'yu', я:'ya'
-        };
-        return String(raw || '')
-          .trim()
-          .toLowerCase()
-          .split('')
-          .map(ch => map[ch] !== undefined ? map[ch] : ch)
-          .join('')
-          .replace(/[^a-z0-9_-]+/g, '_')
-          .replace(/^_+|_+$/g, '')
-          .slice(0, 40);
+        const map = { а:'a', б:'b', в:'v', г:'g', д:'d', е:'e', ё:'e', ж:'zh', з:'z', и:'i', й:'y', к:'k', л:'l', м:'m', н:'n', о:'o', п:'p', р:'r', с:'s', т:'t', у:'u', ф:'f', х:'h', ц:'ts', ч:'ch', ш:'sh', щ:'sch', ъ:'', ы:'y', ь:'', э:'e', ю:'yu', я:'ya' };
+        return String(raw || '').trim().toLowerCase().split('').map(ch => map[ch] !== undefined ? map[ch] : ch).join('').replace(/[^a-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
       }
-
       function buildOutreachUrl(nameRaw, target) {
-        const slug = slugifyRef(nameRaw) || 'klient';
-        const base = 'https://езмдом.рф/';
+        const slug = slugifyRef(nameRaw) || 'klient', base = 'https://езмдом.рф/';
         if (target === 'timber') return base + '?price=timber&ref=' + slug;
         if (target === 'stairs') return base + '?price=stairs&ref=' + slug;
         return base + '?ref=' + slug;
       }
-
-      /* ---------- ПАНЕЛЬ АНАЛИТИКИ В КАБИНЕТЕ РУКОВОДИТЕЛЯ ---------- */
-      function removeDirectorPanel() {
-        const el = document.getElementById('ezmDirectorAnalyticsPanel');
-        if (el) el.remove();
-      }
-
+      function removeDirectorPanel() { const el = document.getElementById('ezmDirectorAnalyticsPanel'); if (el) el.remove(); }
       function findDirectorMountAnchor() {
-        const headings = Array.from(document.querySelectorAll('h1, h2, h3, h4, div'));
-        const schedTitle = headings.find(el => {
-          if (el.children.length > 2) return false;
-          if (el.offsetParent === null) return false;
+        const schedTitle = Array.from(document.querySelectorAll('h1, h2, h3, h4, div')).find(el => {
+          if (el.children.length > 2 || el.offsetParent === null) return false;
           const t = (el.textContent || '').trim();
           return t.includes('Общая сетка загрузки цеха') || t.includes('Журнал входов') || t.includes('Сотрудники и права');
         });
-        if (schedTitle) {
-          const card = schedTitle.closest('section, .rounded-3xl, .rounded-2xl') || schedTitle.parentElement;
-          if (card && card.parentElement && card.offsetParent !== null) {
-            return { node: card, pos: 'beforebegin' };
-          }
-        }
-        const staffWrap = Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet'))
-          .find(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
-        if (staffWrap) {
-          return { node: staffWrap, pos: 'beforeend' };
-        }
-        return null;
+        if (schedTitle) { const card = schedTitle.closest('section, .rounded-3xl, .rounded-2xl') || schedTitle.parentElement; if (card && card.parentElement && card.offsetParent !== null) return { node: card, pos: 'beforebegin' }; }
+        const staffWrap = Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet')).find(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
+        return staffWrap ? { node: staffWrap, pos: 'beforeend' } : null;
       }
-
       function refreshDirectorStats() {
-        const apiUrl = discoverApiUrl();
-        if (!apiUrl || !directorState.token || directorState.loading) return;
-        directorState.loading = true;
-        renderDirectorPanelContent();
-
-        fetch(apiUrl, {
-          method: 'POST',
-          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify({ action: 'getSiteStats', token: directorState.token })
-        })
-          .then(r => r.json())
-          .then(data => {
-            if (data && data.ok && data.siteStats) {
-              directorState.stats = data.siteStats;
-            }
-          })
+        const apiUrl = discoverApiUrl(); if (!apiUrl || !directorState.token || directorState.loading) return;
+        directorState.loading = true; renderDirectorPanelContent();
+        fetch(apiUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'getSiteStats', token: directorState.token }) })
+          .then(r => r.json()).then(data => { if (data && data.ok && data.siteStats) directorState.stats = data.siteStats; })
           .catch(() => {})
-          .finally(() => {
-            directorState.loading = false;
-            renderDirectorPanelContent();
-          });
+          .finally(() => { directorState.loading = false; renderDirectorPanelContent(); });
       }
-
       function renderDirectorPanelContent() {
         const panel = document.getElementById('ezmDirectorAnalyticsPanel');
         if (!panel) return;
         const st = directorState.stats;
         const genUrl = buildOutreachUrl(directorState.genName, directorState.genTarget);
-
-        let bodyInner = '';
-        if (!st) {
-          bodyInner =
-            '<div style="padding:12px 14px;border-radius:14px;background:#FFF7E6;border:1.5px solid #E2C278;font-size:12px;line-height:1.45;">' +
-              '<b>Подключите обновлённый серверный скрипт (v10.5):</b> вставьте новый <code>Code_AppsScript_v10.js</code> в вашу Google Таблицу и сделайте «Новое развёртывание» — сразу после этого здесь появятся все визиты, клики и статистика по рассылкам из листа <b>SiteStats</b>.' +
-            '</div>';
-        } else {
-          // 4 KPI-карточки
-          bodyInner +=
-            '<div class="ezm-an-kpis">' +
-              '<div class="ezm-an-kpi">' +
-                '<div class="ezm-an-kpi-lbl">Визитов сегодня (' + escHtml(st.mskToday || '') + ')</div>' +
-                '<div class="ezm-an-kpi-val">' + (st.todayVisits || 0) + '</div>' +
-                '<div class="ezm-an-kpi-sub">Уникальных: ' + (st.todayUnique || 0) + '</div>' +
+        const ignored = isSelfIgnored();
+        let bodyHtml = '';
+        if (!directorState.collapsed) {
+          if (!st) {
+            bodyHtml =
+              '<div class="ezm-an-body">' +
+              '<div style="border:1.5px solid #E2C278;background:#FBF4E4;border-radius:14px;padding:12px 14px;font-size:12px;line-height:1.45;color:#2E261C;">' +
+              '<b>Подключите обновлённый серверный скрипт (v10.5):</b> вставьте новый <code>Code_AppsScript_v10.js</code> в вашу Google Таблицу и сделайте «Управление развёртываниями → Новая версия» — сразу после этого здесь появятся все визиты, клики и статистика по рассылкам из листа <b>SiteStats</b>.' +
               '</div>' +
-              '<div class="ezm-an-kpi">' +
-                '<div class="ezm-an-kpi-lbl">Визитов всего</div>' +
-                '<div class="ezm-an-kpi-val">' + (st.totalVisits || 0) + '</div>' +
-                '<div class="ezm-an-kpi-sub">Уникальных гостей: ' + (st.uniqueVisitors || 0) + '</div>' +
-              '</div>' +
-              '<div class="ezm-an-kpi">' +
-                '<div class="ezm-an-kpi-lbl">Кликов по кнопкам</div>' +
-                '<div class="ezm-an-kpi-val">' + (st.totalClicks || 0) + '</div>' +
-                '<div class="ezm-an-kpi-sub">Сегодня кликов: ' + (st.todayClicks || 0) + '</div>' +
-              '</div>' +
-              '<div class="ezm-an-kpi">' +
-                '<div class="ezm-an-kpi-lbl">Контакты и код «' + escHtml(CODEWORD) + '»</div>' +
-                '<div class="ezm-an-kpi-val">' + ((st.contactClicks || 0) + (st.codewordCopies || 0)) + '</div>' +
-                '<div class="ezm-an-kpi-sub">Контакты: ' + (st.contactClicks || 0) + ' • Код: ' + (st.codewordCopies || 0) + '</div>' +
-              '</div>' +
-            '</div>';
-
-          // Генератор именных ссылок ?ref=...
-          bodyInner +=
-            '<div class="ezm-an-linkgen">' +
-              '<div style="font-size:11.5px;font-weight:900;margin-bottom:7px;">🔗 Генератор именной ссылки для рассылки (чтобы видеть, кто именно зашёл)</div>' +
-              '<div class="ezm-an-gen-row">' +
-                '<input type="text" class="ezm-an-input" id="ezmAnGenName" value="' + escHtml(directorState.genName) + '" placeholder="Кому шлёте (напр.: СтройДом или ТГ Каркасники)" />' +
-                '<select class="ezm-an-select" id="ezmAnGenTarget">' +
-                  '<option value="home"' + (directorState.genTarget === 'home' ? ' selected' : '') + '>Главная (езмдом.рф)</option>' +
-                  '<option value="timber"' + (directorState.genTarget === 'timber' ? ' selected' : '') + '>Прайс ИЖС (?price=timber)</option>' +
-                  '<option value="stairs"' + (directorState.genTarget === 'stairs' ? ' selected' : '') + '>Прайс Лестницы (?price=stairs)</option>' +
-                '</select>' +
-                '<button type="button" class="ezm-an-copy-url" id="ezmAnCopyUrl">📋 Скопировать ссылку</button>' +
-              '</div>' +
-              '<div style="margin-top:7px;font-size:11px;font-weight:700;word-break:break-all;color:#7A3F26;-webkit-text-fill-color:#7A3F26;" id="ezmAnGenPreview">' + escHtml(genUrl) + '</div>' +
-            '</div>';
-
-          // Вкладки
-          bodyInner +=
-            '<div class="ezm-an-tabs">' +
-              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'refs' ? ' is-active' : '') + '" data-an-tab="refs">📣 По рассылкам (?ref) (' + (st.byRef ? st.byRef.length : 0) + ')</button>' +
-              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'events' ? ' is-active' : '') + '" data-an-tab="events">🖱 Кликабельность кнопок</button>' +
-              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'recent' ? ' is-active' : '') + '" data-an-tab="recent">🕒 Лента событий (40)</button>' +
-            '</div>';
-
-          if (directorState.tab === 'refs') {
-            const refs = Array.isArray(st.byRef) ? st.byRef : [];
-            if (!refs.length) {
-              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Пока нет зафиксированных заходов. Откройте сайт по тестовой ссылке с <code>?ref=test</code> (с другого устройства или сняв галочку внизу) и нажмите «Обновить».</div>';
-            } else {
-              bodyInner +=
-                '<div class="ezm-an-table-wrap"><table><thead><tr>' +
-                  '<th>Метка (?ref)</th><th>Визиты</th><th>Уник.</th><th>Клики</th><th>Что нажимали</th><th>Последний визит (МСК)</th>' +
-                '</tr></thead><tbody>' +
-                refs.map(r =>
-                  '<tr>' +
-                    '<td><b>' + escHtml(r.ref) + '</b></td>' +
-                    '<td><b>' + (r.visits || 0) + '</b></td>' +
-                    '<td>' + (r.unique || 0) + '</td>' +
-                    '<td><b>' + (r.clicks || 0) + '</b></td>' +
-                    '<td>' + escHtml(r.topActions || '—') + '</td>' +
-                    '<td style="white-space:nowrap;">' + escHtml(r.lastTime || '') + '</td>' +
-                  '</tr>'
-                ).join('') +
-                '</tbody></table></div>';
-            }
-          } else if (directorState.tab === 'events') {
-            const evs = Array.isArray(st.byEvent) ? st.byEvent : [];
-            if (!evs.length) {
-              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Кликов по кнопкам пока не было.</div>';
-            } else {
-              const maxVal = Math.max(1, evs[0].count || 1);
-              bodyInner += '<div style="display:flex;flex-direction:column;gap:7px;">' +
-                evs.map(ev => {
-                  const pct = Math.max(6, Math.round((ev.count / maxVal) * 100));
-                  return '<div class="ezm-an-bar-row">' +
-                    '<div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;">' +
-                      '<span>' + escHtml(ev.name) + '</span>' +
-                      '<span>' + ev.count + '</span>' +
-                    '</div>' +
-                    '<div class="ezm-an-bar-track"><div class="ezm-an-bar-fill" style="width:' + pct + '%;"></div></div>' +
-                  '</div>';
-                }).join('') +
-              '</div>';
-            }
+              '<div class="ezm-an-ignore-row">' +
+              '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;"><input type="checkbox" data-ezm-ignore-self="1"' + (ignored ? ' checked' : '') + ' style="width:15px;height:15px;accent-color:#9A4E2E;cursor:pointer;"><span>Не считать мои собственные заходы и клики с этого устройства</span></label>' +
+              '<span>Полный архив: Google Таблица → лист <b>SiteStats</b></span></div></div>';
           } else {
-            const rec = Array.isArray(st.recent) ? st.recent : [];
-            if (!rec.length) {
-              bodyInner += '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Событий пока нет.</div>';
+            let tabHtml = '';
+            if (directorState.tab === 'refs') {
+              const rows = Array.isArray(st.byRef) ? st.byRef : [];
+              tabHtml = rows.length
+                ? '<div class="ezm-an-table-wrap"><table><thead><tr><th>Метка (?ref)</th><th>Визиты</th><th>Уник.</th><th>Клики</th><th>Что смотрели</th><th>Последний визит (МСК)</th></tr></thead><tbody>' +
+                  rows.map(r => '<tr><td><b>' + escHtml(r.ref) + '</b></td><td>' + Number(r.visits || 0) + '</td><td>' + Number(r.unique || 0) + '</td><td><b>' + Number(r.clicks || 0) + '</b></td><td>' + escHtml(r.topActions || '—') + '</td><td style="white-space:nowrap;">' + escHtml(r.lastTime || '—') + '</td></tr>').join('') +
+                  '</tbody></table></div>'
+                : '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Пока нет переходов. Отправьте себе тестовую ссылку <b>https://езмдом.рф/?ref=test</b> с телефона и нажмите «Обновить».</div>';
+            } else if (directorState.tab === 'events') {
+              const evs = Array.isArray(st.byEvent) ? st.byEvent : [];
+              const maxCnt = evs.length ? Math.max(1, Number(evs[0].count) || 1) : 1;
+              tabHtml = evs.length
+                ? '<div style="display:flex;flex-direction:column;gap:7px;">' + evs.map(ev => {
+                    const pct = Math.max(6, Math.round(((Number(ev.count) || 0) / maxCnt) * 100));
+                    return '<div class="ezm-an-bar-row"><div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;"><span>' + escHtml(ev.name) + '</span><span>' + Number(ev.count || 0) + '</span></div><div class="ezm-an-bar-track"><div class="ezm-an-bar-fill" style="width:' + pct + '%;"></div></div></div>';
+                  }).join('') + '</div>'
+                : '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Пока нет зафиксированных кликов по кнопкам и прайсам.</div>';
             } else {
-              bodyInner +=
-                '<div class="ezm-an-table-wrap"><table><thead><tr>' +
-                  '<th>Время (МСК)</th><th>Метка (?ref)</th><th>Устр.</th><th>Действие</th><th>Детали / Источник</th>' +
-                '</tr></thead><tbody>' +
-                rec.map(item =>
-                  '<tr>' +
-                    '<td style="white-space:nowrap;">' + escHtml(item.time) + '</td>' +
-                    '<td><b>' + escHtml(item.ref) + '</b></td>' +
-                    '<td>' + escHtml(item.device) + '</td>' +
-                    '<td><b>' + escHtml(item.event) + '</b></td>' +
-                    '<td>' + escHtml([item.details, item.source && item.source !== 'прямой' ? ('из ' + item.source) : ''].filter(Boolean).join(' • ') || '—') + '</td>' +
-                  '</tr>'
-                ).join('') +
-                '</tbody></table></div>';
+              const rec = Array.isArray(st.recent) ? st.recent : [];
+              tabHtml = rec.length
+                ? '<div class="ezm-an-table-wrap"><table><thead><tr><th>Время (МСК)</th><th>Метка</th><th>Устр.</th><th>Событие</th><th>Детали</th></tr></thead><tbody>' +
+                  rec.map(item => '<tr><td style="white-space:nowrap;">' + escHtml(item.time) + '</td><td><b>' + escHtml(item.ref) + '</b></td><td>' + escHtml(item.device) + '</td><td><b>' + escHtml(item.event) + '</b></td><td>' + escHtml(item.details || item.source || '—') + '</td></tr>').join('') +
+                  '</tbody></table></div>'
+                : '<div style="font-size:12px;color:#6B655E;padding:8px 0;">Журнал событий пока пуст.</div>';
             }
+
+            bodyHtml =
+              '<div class="ezm-an-body">' +
+              '<div class="ezm-an-kpis">' +
+              '<div class="ezm-an-kpi"><div class="ezm-an-kpi-lbl">Заходы на сайт</div><div class="ezm-an-kpi-val">' + Number(st.todayVisits || 0) + ' <span style="font-size:13px;font-weight:700;color:#6B655E;">/ ' + Number(st.totalVisits || 0) + '</span></div><div class="ezm-an-kpi-sub">Сегодня (' + escHtml(st.mskToday || '') + ') / Всего</div></div>' +
+              '<div class="ezm-an-kpi"><div class="ezm-an-kpi-lbl">Уникальные гости</div><div class="ezm-an-kpi-val">' + Number(st.todayUnique || 0) + ' <span style="font-size:13px;font-weight:700;color:#6B655E;">/ ' + Number(st.uniqueVisitors || 0) + '</span></div><div class="ezm-an-kpi-sub">Сегодня / Всего</div></div>' +
+              '<div class="ezm-an-kpi"><div class="ezm-an-kpi-lbl">Клики (прайсы / кнопки)</div><div class="ezm-an-kpi-val">' + Number(st.todayClicks || 0) + ' <span style="font-size:13px;font-weight:700;color:#6B655E;">/ ' + Number(st.totalClicks || 0) + '</span></div><div class="ezm-an-kpi-sub">Сегодня / Всего</div></div>' +
+              '<div class="ezm-an-kpi"><div class="ezm-an-kpi-lbl">Код ' + escHtml(CODEWORD) + ' / Контакты</div><div class="ezm-an-kpi-val">' + Number(st.codewordCopies || 0) + ' <span style="font-size:13px;font-weight:700;color:#6B655E;">/ ' + Number(st.contactClicks || 0) + '</span></div><div class="ezm-an-kpi-sub">Копий кода / Кликов связи</div></div>' +
+              '</div>' +
+              '<div class="ezm-an-linkgen">' +
+              '<div style="font-size:11.5px;font-weight:900;color:#5A3E1B;margin-bottom:7px;">🔗 Генератор именных ссылок для рассылки (?ref=...)</div>' +
+              '<div class="ezm-an-gen-row">' +
+              '<input type="text" class="ezm-an-input" data-ezm-gen-name="1" placeholder="Кому / канал (напр.: СтройДом, TG_каркас)" value="' + escHtml(directorState.genName) + '">' +
+              '<select class="ezm-an-select" data-ezm-gen-target="1">' +
+              '<option value="home"' + (directorState.genTarget === 'home' ? ' selected' : '') + '>Главная страница</option>' +
+              '<option value="timber"' + (directorState.genTarget === 'timber' ? ' selected' : '') + '>Прайс: Пиломатериалы</option>' +
+              '<option value="stairs"' + (directorState.genTarget === 'stairs' ? ' selected' : '') + '>Прайс: Лестницы и клееные</option>' +
+              '</select>' +
+              '<button type="button" class="ezm-an-copy-url" data-ezm-copy-gen="1">📋 Скопировать ссылку</button>' +
+              '</div>' +
+              '<div data-ezm-gen-preview="1" style="margin-top:6px;font-size:11.5px;font-weight:800;color:#7A3F26;word-break:break-all;">' + escHtml(genUrl) + '</div>' +
+              '</div>' +
+              '<div class="ezm-an-tabs">' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'refs' ? ' is-active' : '') + '" data-ezm-an-tab="refs">По рассылкам (?ref)</button>' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'events' ? ' is-active' : '') + '" data-ezm-an-tab="events">Кликабельность кнопок</button>' +
+              '<button type="button" class="ezm-an-tab' + (directorState.tab === 'recent' ? ' is-active' : '') + '" data-ezm-an-tab="recent">Последние 40 событий</button>' +
+              '</div>' +
+              tabHtml +
+              '<div class="ezm-an-ignore-row">' +
+              '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;"><input type="checkbox" data-ezm-ignore-self="1"' + (ignored ? ' checked' : '') + ' style="width:15px;height:15px;accent-color:#9A4E2E;cursor:pointer;"><span>Не считать мои собственные заходы и клики с этого устройства</span></label>' +
+              '<span>Полный архив: Google Таблица → лист <b>SiteStats</b></span></div></div>';
           }
         }
 
-        // Нижняя строка управления (исключить собственное устройство)
-        bodyInner +=
-          '<div class="ezm-an-ignore-row">' +
-            '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;">' +
-              '<input type="checkbox" id="ezmAnIgnoreSelf"' + (isSelfIgnored() ? ' checked' : '') + ' style="width:15px;height:15px;accent-color:#9A4E2E;cursor:pointer;" />' +
-              '<span>Не считать мои собственные заходы и клики с этого устройства</span>' +
-            '</label>' +
-            '<span>Полный архив: Google Таблица → лист <b>SiteStats</b></span>' +
-          '</div>';
-
         panel.innerHTML =
           '<div class="ezm-an-head">' +
-            '<div>' +
-              '<span class="ezm-an-badge">Только для руководителя • Google Таблица SiteStats</span>' +
-              '<div style="font-size:15px;font-weight:900;margin-top:3px;">📊 Аналитика посещаемости и рассылок (езмдом.рф)</div>' +
-            '</div>' +
-            '<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">' +
-              '<button type="button" class="ezm-an-btn" id="ezmAnRefreshBtn">' + (directorState.loading ? '⏳ Обновляем...' : '↻ Обновить') + '</button>' +
-              '<button type="button" class="ezm-an-btn" id="ezmAnToggleBtn">' + (directorState.collapsed ? 'Развернуть ▼' : 'Свернуть ▲') + '</button>' +
-            '</div>' +
-          '</div>' +
-          '<div class="ezm-an-body" style="' + (directorState.collapsed ? 'display:none;' : '') + '">' + bodyInner + '</div>';
+          '<div><span class="ezm-an-badge">Только для руководителя • Google Таблица SiteStats</span>' +
+          '<div style="font-size:15px;font-weight:900;margin-top:4px;">📊 Аналитика посещаемости и рассылок (езмдом.рф)</div></div>' +
+          '<div style="display:flex;align-items:center;gap:7px;">' +
+          '<button type="button" class="ezm-an-btn" data-ezm-an-refresh="1">' + (directorState.loading ? '⏳ Обновляем...' : '↻ Обновить') + '</button>' +
+          '<button type="button" class="ezm-an-btn" data-ezm-an-toggle="1">' + (directorState.collapsed ? 'Развернуть ▼' : 'Свернуть ▲') + '</button>' +
+          '</div></div>' + bodyHtml;
 
-        // Слушатели внутри панели
-        const refBtn = panel.querySelector('#ezmAnRefreshBtn');
-        if (refBtn) refBtn.addEventListener('click', refreshDirectorStats);
-
-        const togBtn = panel.querySelector('#ezmAnToggleBtn');
-        if (togBtn) {
-          togBtn.addEventListener('click', () => {
-            directorState.collapsed = !directorState.collapsed;
-            renderDirectorPanelContent();
-          });
-        }
-
-        panel.querySelectorAll('[data-an-tab]').forEach(btn => {
-          btn.addEventListener('click', () => {
-            directorState.tab = btn.getAttribute('data-an-tab') || 'refs';
-            renderDirectorPanelContent();
+        const btnRef = panel.querySelector('[data-ezm-an-refresh]');
+        if (btnRef) btnRef.addEventListener('click', refreshDirectorStats);
+        const btnTog = panel.querySelector('[data-ezm-an-toggle]');
+        if (btnTog) btnTog.addEventListener('click', () => { directorState.collapsed = !directorState.collapsed; renderDirectorPanelContent(); });
+        panel.querySelectorAll('[data-ezm-an-tab]').forEach(btn => {
+          btn.addEventListener('click', () => { directorState.tab = btn.getAttribute('data-ezm-an-tab') || 'refs'; renderDirectorPanelContent(); });
+        });
+        const nameInp = panel.querySelector('[data-ezm-gen-name]');
+        const targSel = panel.querySelector('[data-ezm-gen-target]');
+        const prevEl = panel.querySelector('[data-ezm-gen-preview]');
+        const copyGenBtn = panel.querySelector('[data-ezm-copy-gen]');
+        const updateGenPreview = () => {
+          if (nameInp) directorState.genName = nameInp.value;
+          if (targSel) directorState.genTarget = targSel.value;
+          if (prevEl) prevEl.textContent = buildOutreachUrl(directorState.genName, directorState.genTarget);
+        };
+        if (nameInp) nameInp.addEventListener('input', updateGenPreview);
+        if (targSel) targSel.addEventListener('change', updateGenPreview);
+        if (copyGenBtn) copyGenBtn.addEventListener('click', () => {
+          const url = buildOutreachUrl(directorState.genName, directorState.genTarget);
+          copyTextSafe(url, () => {
+            copyGenBtn.textContent = '✓ Ссылка скопирована!';
+            setTimeout(() => { copyGenBtn.textContent = '📋 Скопировать ссылку'; }, 2200);
           });
         });
-
-        const nameInp = panel.querySelector('#ezmAnGenName');
-        const targSel = panel.querySelector('#ezmAnGenTarget');
-        const prevEl = panel.querySelector('#ezmAnGenPreview');
-        const copyUrlBtn = panel.querySelector('#ezmAnCopyUrl');
-
-        if (nameInp) {
-          nameInp.addEventListener('input', () => {
-            directorState.genName = nameInp.value;
-            if (prevEl) prevEl.textContent = buildOutreachUrl(directorState.genName, directorState.genTarget);
-          });
-        }
-        if (targSel) {
-          targSel.addEventListener('change', () => {
-            directorState.genTarget = targSel.value;
-            if (prevEl) prevEl.textContent = buildOutreachUrl(directorState.genName, directorState.genTarget);
-          });
-        }
-        if (copyUrlBtn) {
-          copyUrlBtn.addEventListener('click', () => {
-            const urlToCopy = buildOutreachUrl(directorState.genName, directorState.genTarget);
-            copyTextSafe(urlToCopy, () => {
-              copyUrlBtn.textContent = '✓ Ссылка скопирована!';
-              setTimeout(() => { copyUrlBtn.textContent = '📋 Скопировать ссылку'; }, 2200);
-            });
-          });
-        }
-
-        const ignChk = panel.querySelector('#ezmAnIgnoreSelf');
-        if (ignChk) {
-          ignChk.addEventListener('change', () => {
-            try {
-              if (ignChk.checked) localStorage.setItem(IGNORE_KEY, '1');
-              else localStorage.removeItem(IGNORE_KEY);
-            } catch (e) {}
-          });
-        }
+        const ignChk = panel.querySelector('[data-ezm-ignore-self]');
+        if (ignChk) ignChk.addEventListener('change', () => {
+          try { if (ignChk.checked) localStorage.setItem(IGNORE_KEY, '1'); else localStorage.removeItem(IGNORE_KEY); } catch (e) {}
+        });
       }
-
-      function syncDirectorPanel() {
-        if (!directorState.active) {
-          removeDirectorPanel();
-          return;
-        }
-        const anchor = findDirectorMountAnchor();
-        if (!anchor) return;
+      function ensureDirectorPanel() {
+        if (!directorState.active) { removeDirectorPanel(); return; }
         let panel = document.getElementById('ezmDirectorAnalyticsPanel');
         if (!panel) {
+          const mount = findDirectorMountAnchor();
+          if (!mount || !mount.node) return;
           panel = document.createElement('section');
           panel.id = 'ezmDirectorAnalyticsPanel';
-          anchor.node.insertAdjacentElement(anchor.pos, panel);
+          mount.node.insertAdjacentElement(mount.pos, panel);
           renderDirectorPanelContent();
         }
       }
-
-      function syncDomAll() {
+      function syncDom() {
         if (busyDom) return;
         busyDom = true;
         if (obs) obs.disconnect();
         try {
           injectCodewordBanner();
-          syncDirectorPanel();
-        } catch (err) {
-          console.error('[ezm-v1129]', err);
-        } finally {
+          ensureDirectorPanel();
+        } catch (err) { console.error('[ezm-v1129]', err); } finally {
           busyDom = false;
-          if (obs) obs.observe(document.body, { childList: true, subtree: true });
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
         }
       }
-
-      function scheduleDomSync(ms) {
-        clearTimeout(domTimer);
-        domTimer = setTimeout(syncDomAll, ms == null ? 100 : ms);
-      }
-
+      function scheduleDomSync(ms) { clearTimeout(domTimer); domTimer = setTimeout(syncDom, ms == null ? 90 : ms); }
       function boot() {
-        discoverApiUrl();
-        syncDomAll();
-        setTimeout(trackInitialVisit, 700);
-        if (typeof MutationObserver !== 'undefined') {
+        trackInitialVisit();
+        syncDom();
+        setTimeout(syncDom, 350);
+        if (typeof MutationObserver !== 'undefined' && document.body) {
           obs = new MutationObserver(() => scheduleDomSync(110));
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
     })();
   </script>
 
-  
-  
-  <script id="ezm-v1132-forest-bg-js">
-    /* ezm-v1132-forest-bg */
+  <script id="ezm-v1133-forest-bg-js">
+    /* ezm-v1133-forest-bg */
     (function () {
-      const BG_CONFIG = {"clipKey":"c3","label":"№ 3 — Густой лес сверху (Full HD 1080p)","primaryUrl":"https://assets.mixkit.co/videos/2714/2714-1080.mp4","fallbackUrl":"https://assets.mixkit.co/videos/2714/2714-720.mp4","fallback720Url":"https://videos.pexels.com/video-files/28903386/12510974_2560_1440_60fps.mp4","grade":"natural","dim":36,"speed":0.85};
+      const BG_CONFIG = {"enabled":true,"clipKey":"v_river","label":"№ 1 — Пролёт над густым лесом и рекой (Full HD, ~4 МБ)","primaryUrl":"https://assets.mixkit.co/videos/28346/28346-1080.mp4","fallbackUrl":"https://assets.mixkit.co/videos/28346/28346-720.mp4","fallback720Url":"https://assets.mixkit.co/videos/3370/3370-720.mp4","grade":"natural","dim":38,"speed":0.85};
       const SOURCES = [
-        './forest_hd.mp4?v=1132',
+        './forest_hd.mp4?v=1133',
         BG_CONFIG.primaryUrl,
         BG_CONFIG.fallbackUrl,
         BG_CONFIG.fallback720Url
       ].filter((u, idx, arr) => Boolean(u) && arr.indexOf(u) === idx);
 
-      let videoEl = null;
-      let bgWrap = null;
-      let srcIdx = 0;
-      let isReady = false;
-      let hasEverPlayed = false;
-      let obs = null;
-      let checkTimer = null;
-      let stallTimer = null;
-      let lastObservedTime = 0;
+      let videoEl = null, bgWrap = null, srcIdx = 0, isReady = false, hasEverPlayed = false;
+      let obs = null, checkTimer = null, stallTimer = null, lastObservedTime = 0;
 
-      /* Показываем видеофон ТОЛЬКО на главной/стартовой странице; внутри кабинетов и прайсов ставим паузу */
       function shouldShowForestBg() {
         if (!isReady || document.hidden) return false;
         const modal = document.getElementById('priceModal');
         if (modal && modal.offsetParent !== null && !modal.classList.contains('hidden')) return false;
-
         const cabIds = ['#clientView', '#clientDash', '#clientPortal', '#staffView', '#staffPanel', '#staffDash', '#staffCabinet'];
         for (let i = 0; i < cabIds.length; i++) {
           const el = document.querySelector(cabIds[i]);
@@ -13722,7 +13194,6 @@
         }
         const dirPanel = document.getElementById('ezmDirectorAnalyticsPanel');
         if (dirPanel && dirPanel.offsetParent !== null) return false;
-
         return true;
       }
 
@@ -13730,20 +13201,11 @@
         if (!videoEl) return;
         videoEl.muted = true;
         videoEl.defaultMuted = true;
-        try {
-          const p = videoEl.play();
-          if (p && typeof p.catch === 'function') {
-            p.catch(() => {});
-          }
-        } catch (e) {}
+        try { const p = videoEl.play(); if (p && typeof p.catch === 'function') p.catch(() => {}); } catch (e) {}
       }
 
-      function clearStallWatch() {
-        clearTimeout(stallTimer);
-        stallTimer = null;
-      }
+      function clearStallWatch() { clearTimeout(stallTimer); stallTimer = null; }
 
-      /* Сторожевой таймер: если тяжёлый 2K-поток замер на 1-м кадре > 4 сек — пробуем play(), затем авто-переход на лёгкий Full HD */
       function armStallWatch(retryStage) {
         clearStallWatch();
         if (!videoEl || !shouldShowForestBg()) return;
@@ -13751,52 +13213,32 @@
         stallTimer = setTimeout(() => {
           if (!videoEl || !shouldShowForestBg()) return;
           const nowT = Number(videoEl.currentTime) || 0;
-          if (nowT > lastObservedTime + 0.12) {
-            hasEverPlayed = true;
-            return;
-          }
-          if (retryStage === 0) {
-            safePlay();
-            armStallWatch(1);
-          } else if (srcIdx < SOURCES.length) {
-            /* Текущий поток не успевает буферизоваться — переключаемся на следующий, более лёгкий */
-            tryNextSource();
-          }
+          if (nowT > lastObservedTime + 0.12) { hasEverPlayed = true; return; }
+          if (retryStage === 0) { safePlay(); armStallWatch(1); }
+          else if (srcIdx < SOURCES.length) { tryNextSource(); }
         }, retryStage === 0 ? 2800 : 3800);
       }
 
       function syncVisibility() {
         if (!videoEl || !document.body) return;
         const show = shouldShowForestBg();
-        document.body.classList.toggle('ezm-v1132-bg-visible', show);
+        document.body.classList.toggle('ezm-v1133-bg-visible', show);
         if (show) {
-          if (videoEl.paused) {
-            safePlay();
-          }
-          if (!hasEverPlayed) {
-            armStallWatch(0);
-          }
+          if (videoEl.paused) safePlay();
+          if (!hasEverPlayed) armStallWatch(0);
         } else {
           clearStallWatch();
-          if (!videoEl.paused) {
-            try { videoEl.pause(); } catch (e) {}
-          }
+          if (!videoEl.paused) { try { videoEl.pause(); } catch (e) {} }
         }
       }
 
-      function scheduleSync() {
-        clearTimeout(checkTimer);
-        checkTimer = setTimeout(syncVisibility, 90);
-      }
+      function scheduleSync() { clearTimeout(checkTimer); checkTimer = setTimeout(syncVisibility, 90); }
 
       function tryNextSource() {
         clearStallWatch();
         if (!videoEl) return;
         if (srcIdx >= SOURCES.length) {
-          if (!hasEverPlayed) {
-            isReady = false;
-            if (document.body) document.body.classList.remove('ezm-v1132-bg-visible');
-          }
+          if (!hasEverPlayed) { isReady = false; if (document.body) document.body.classList.remove('ezm-v1133-bg-visible'); }
           return;
         }
         const url = SOURCES[srcIdx++];
@@ -13806,12 +13248,9 @@
         safePlay();
       }
 
-      /* Разблокировка воспроизведения в строгих браузерах (Яндекс Браузер / iOS) без преждевременного сгорания once:true */
       function handleUserUnlock() {
         if (!videoEl || !isReady) return;
-        if (shouldShowForestBg() && videoEl.paused) {
-          safePlay();
-        }
+        if (shouldShowForestBg() && videoEl.paused) safePlay();
         if (hasEverPlayed && !videoEl.paused && (Number(videoEl.currentTime) || 0) > 0.15) {
           ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
             document.removeEventListener(ev, handleUserUnlock, true);
@@ -13821,7 +13260,6 @@
 
       function mountForestBg() {
         if (document.getElementById('ezmForestVideoBg') || !document.body) return;
-
         bgWrap = document.createElement('div');
         bgWrap.id = 'ezmForestVideoBg';
         bgWrap.setAttribute('aria-hidden', 'true');
@@ -13843,59 +13281,284 @@
 
         const overlay = document.createElement('div');
         overlay.id = 'ezmForestVideoOverlay';
-
         bgWrap.appendChild(videoEl);
         bgWrap.appendChild(overlay);
         document.body.insertBefore(bgWrap, document.body.firstChild);
 
-        const onReady = () => {
-          isReady = true;
-          syncVisibility();
-          safePlay();
-        };
-
+        const onReady = () => { isReady = true; syncVisibility(); safePlay(); };
         videoEl.addEventListener('loadeddata', onReady);
         videoEl.addEventListener('canplay', onReady);
-
-        /* Скорость меняем только после реального старта декодера (иначе Chromium/Яндекс иногда стопорит кадр) */
         videoEl.addEventListener('playing', () => {
-          isReady = true;
-          hasEverPlayed = true;
-          clearStallWatch();
+          isReady = true; hasEverPlayed = true; clearStallWatch();
           try { videoEl.playbackRate = BG_CONFIG.speed || 0.85; } catch (e) {}
           syncVisibility();
         });
-
-        /* Надёжный повтор цикла на случай, если браузер проигнорировал атрибут loop */
         videoEl.addEventListener('ended', () => {
-          if (shouldShowForestBg()) {
-            try { videoEl.currentTime = 0; } catch (e) {}
-            safePlay();
-          }
+          if (shouldShowForestBg()) { try { videoEl.currentTime = 0; } catch (e) {} safePlay(); }
         });
-
-        videoEl.addEventListener('error', () => {
-          tryNextSource();
-        });
+        videoEl.addEventListener('error', tryNextSource);
 
         ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
           document.addEventListener(ev, handleUserUnlock, { capture: true, passive: true });
         });
         document.addEventListener('visibilitychange', syncVisibility);
-
         if (typeof MutationObserver !== 'undefined') {
           obs = new MutationObserver(scheduleSync);
           obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
         }
-
         tryNextSource();
       }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', mountForestBg);
-      } else {
-        mountForestBg();
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountForestBg); else mountForestBg();
+    })();
+  </script>
+
+  <script id="ezm-v1133-brand-hero-js">
+    /* ezm-v1133-brand-hero */
+    (function () {
+      const BRAND_CFG = {"style":"copper_gold","size":"flagship","partnerMode":"compact","subText":"ОФИЦИАЛЬНЫЙ ПОРТАЛ"};
+      let busy = false, obs = null, timer = null;
+
+      function isExcluded(el) {
+        if (!el) return true;
+        return Boolean(el.closest('footer, #priceModal, [role="dialog"], #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel'));
       }
+
+      function findDeepestMatch(root, predicate) {
+        const list = Array.from(root.querySelectorAll('div, a, section, span, button')).filter(el => !isExcluded(el) && predicate(el));
+        if (!list.length) return null;
+        list.sort((a, b) => (a.textContent || '').length - (b.textContent || '').length);
+        return list[0];
+      }
+
+      function enhanceBrandHeader() {
+        if (busy || !document.body) return;
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          const header = document.querySelector('header') || document.body;
+
+          let brandPill = findDeepestMatch(header, (el) => {
+            const txt = (el.textContent || '').trim();
+            return /езм\s*дом/i.test(txt) && /говорим\s+на\s+деревянном/i.test(txt) && !/царь[\s\-–—]*дерево/i.test(txt) && !el.querySelector('a[href^="tel:"]') && Boolean(el.querySelector('svg, img'));
+          });
+          if (!brandPill) {
+            brandPill = findDeepestMatch(header, (el) => {
+              const txt = (el.textContent || '').trim();
+              return /езм\s*дом/i.test(txt) && txt.length < 90 && !/царь[\s\-–—]*дерево/i.test(txt) && !el.querySelector('a[href^="tel:"], a[href*="t.me"]') && Boolean(el.querySelector('svg, img'));
+            });
+          }
+
+          if (brandPill) {
+            brandPill.classList.add('ezm-v1133-brand-hero', 'ezm-v1133-st-' + BRAND_CFG.style, 'ezm-v1133-sz-' + BRAND_CFG.size);
+
+            const icon = brandPill.querySelector('svg, img');
+            if (icon) {
+              icon.classList.add('ezm-v1133-logo-icon');
+              if (icon.parentElement && icon.parentElement !== brandPill && (icon.parentElement.textContent || '').trim() === '') {
+                icon.parentElement.classList.add('ezm-v1133-logo-wrap');
+              }
+            }
+
+            const titleEl = findDeepestMatch(brandPill, (el) => {
+              if (el.querySelector('svg, img')) return false;
+              const t = (el.textContent || '').replace(/[™®\s]+/g, '').toLowerCase();
+              return t === 'езмдом';
+            });
+            if (titleEl) {
+              titleEl.classList.add('ezm-v1133-brand-title');
+              const spans = Array.from(titleEl.children).filter(c => c.tagName === 'SPAN');
+              if (spans.length >= 2) {
+                spans[0].classList.add('ezm-v1133-word-ezm');
+                spans[1].classList.add('ezm-v1133-word-dom');
+              }
+              if (!titleEl.querySelector('.ezm-v1133-tm') && !(titleEl.textContent || '').includes('™')) {
+                const tm = document.createElement('sup');
+                tm.className = 'ezm-v1133-tm';
+                tm.textContent = '™';
+                titleEl.appendChild(tm);
+              }
+            }
+
+            const sloganEl = findDeepestMatch(brandPill, (el) => {
+              if (el.querySelector('svg, img')) return false;
+              const t = (el.textContent || '').trim();
+              return /^говорим\s+на\s+деревянном$/i.test(t);
+            });
+            if (sloganEl) {
+              sloganEl.classList.add('ezm-v1133-brand-slogan');
+            }
+
+            const textCol = (titleEl && titleEl.parentElement && titleEl.parentElement !== brandPill)
+              ? titleEl.parentElement
+              : (sloganEl && sloganEl.parentElement && sloganEl.parentElement !== brandPill ? sloganEl.parentElement : null);
+
+            if (textCol) {
+              textCol.classList.add('ezm-v1133-brand-textcol');
+              let subBadge = textCol.querySelector('.ezm-v1133-brand-sub');
+              if (BRAND_CFG.subText) {
+                if (!subBadge) {
+                  subBadge = document.createElement('div');
+                  subBadge.className = 'ezm-v1133-brand-sub';
+                  textCol.appendChild(subBadge);
+                }
+                if (subBadge.textContent !== BRAND_CFG.subText) {
+                  subBadge.textContent = BRAND_CFG.subText;
+                }
+              } else if (subBadge) {
+                subBadge.remove();
+              }
+            }
+          }
+
+          if (BRAND_CFG.partnerMode === 'compact') {
+            const partnerPill = findDeepestMatch(header, (el) => {
+              const txt = (el.textContent || '').trim();
+              return /царь[\s\-–—]*дерево/i.test(txt) && txt.length < 120 && !/езм\s*дом/i.test(txt) && !el.querySelector('a[href^="tel:"]') && Boolean(el.querySelector('svg, img'));
+            });
+            if (partnerPill) {
+              partnerPill.classList.add('ezm-v1133-partner-compact');
+              const pIcon = partnerPill.querySelector('svg, img');
+              if (pIcon) pIcon.classList.add('ezm-v1133-partner-icon');
+
+              const prev = partnerPill.previousElementSibling;
+              if (prev && prev !== brandPill) {
+                const pt = (prev.textContent || '').trim();
+                if (pt === '↓' || pt === '⬇' || (pt === '' && prev.querySelector('svg'))) {
+                  prev.classList.add('ezm-v1133-partner-arrow');
+                }
+              }
+            }
+          }
+        } catch (err) {
+          console.error('[ezm-v1133-brand]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleRun(ms) { clearTimeout(timer); timer = setTimeout(enhanceBrandHeader, ms == null ? 80 : ms); }
+      function boot() {
+        enhanceBrandHeader();
+        setTimeout(enhanceBrandHeader, 300);
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(() => scheduleRun(100));
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+    })();
+  </script>
+
+  <script id="ezm-v1136-real-logos-js">
+    /* ezm-v1136-real-logos */
+    (function () {
+      const REAL_LOGOS = {"ezmDataUrl":"data:image/jpeg;base64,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","tsarDataUrl":"data:image/png;base64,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","tsarMode":"banner","sig":"r5p7vv"};
+      let busy = false, obs = null, timer = null;
+
+      function isQrOrContentImg(el) {
+        if (!el) return true;
+        if (el.closest('#priceModal, #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel')) return true;
+        const alt = String(el.getAttribute && el.getAttribute('alt') || '').toLowerCase();
+        const cls = String(el.className || '').toLowerCase();
+        if (alt.includes('qr') || cls.includes('qr')) return true;
+        return false;
+      }
+
+      function swapWithRealImg(oldNode, dataUrl, kind, altText, extraClasses) {
+        if (!oldNode || !oldNode.parentElement || !dataUrl) return;
+        const sig = kind + ':' + REAL_LOGOS.sig;
+        if (oldNode.tagName === 'IMG' && oldNode.getAttribute('data-ezm-logo-sig') === sig) return;
+
+        const img = document.createElement('img');
+        img.src = dataUrl;
+        img.alt = altText;
+        img.setAttribute('data-ezm-logo-sig', sig);
+        img.setAttribute('decoding', 'async');
+        img.className = 'ezm-v1136-real-logo ' + extraClasses;
+
+        if (oldNode.classList) {
+          if (oldNode.classList.contains('ezm-v1133-logo-icon')) img.classList.add('ezm-v1133-logo-icon');
+          if (oldNode.classList.contains('ezm-v1133-partner-icon')) img.classList.add('ezm-v1133-partner-icon');
+        }
+        oldNode.parentElement.replaceChild(img, oldNode);
+      }
+
+      function applyRealLogos() {
+        if (busy || !document.body) return;
+        if (!REAL_LOGOS.ezmDataUrl && !REAL_LOGOS.tsarDataUrl) return;
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          // 1. Оригинальный логотип ЕЗМДОМ в шапке
+          if (REAL_LOGOS.ezmDataUrl) {
+            const header = document.querySelector('header') || document.body;
+            const hero = header.querySelector('.ezm-v1133-brand-hero');
+            if (hero) {
+              const icon = hero.querySelector('svg, img');
+              if (icon && !isQrOrContentImg(icon)) {
+                swapWithRealImg(icon, REAL_LOGOS.ezmDataUrl, 'ezm', 'ЕЗМДОМ', 'ezm-v1136-ezm-img ezm-v1133-logo-icon');
+              }
+            } else {
+              const candidates = Array.from(header.querySelectorAll('div, a, span')).filter(el => {
+                if (el.closest('#ezmCodewordBanner, #ezmDirectorAnalyticsPanel')) return false;
+                const txt = (el.textContent || '').trim();
+                return /езм\s*дом/i.test(txt) && txt.length < 95 && !/царь[\s\-–—]*дерево/i.test(txt) && !el.querySelector('a[href^="tel:"]') && Boolean(el.querySelector('svg, img'));
+              });
+              candidates.sort((a, b) => (a.textContent || '').length - (b.textContent || '').length);
+              if (candidates[0]) {
+                const icon = candidates[0].querySelector('svg, img');
+                if (icon && !isQrOrContentImg(icon)) {
+                  swapWithRealImg(icon, REAL_LOGOS.ezmDataUrl, 'ezm', 'ЕЗМДОМ', 'ezm-v1136-ezm-img ezm-v1133-logo-icon');
+                }
+              }
+            }
+          }
+
+          // 2. Оригинальный логотип ООО «ЦАРЬ-ДЕРЕВО» (спил дерева с короной) в шапке и подвале
+          if (REAL_LOGOS.tsarDataUrl) {
+            const tsarCls = REAL_LOGOS.tsarMode === 'banner'
+              ? 'ezm-v1136-tsar-banner ezm-v1133-partner-icon'
+              : 'ezm-v1136-tsar-emblem ezm-v1133-partner-icon';
+
+            const allMatches = Array.from(document.querySelectorAll('header div, header a, header span, footer div, footer a, footer span, main div, main a')).filter(el => {
+              if (el.closest('#priceModal, [role="dialog"], #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel, #ezmHomeGalleryBanner')) return false;
+              const txt = (el.textContent || '').trim();
+              if (!/царь[\s\-–—]*дерево/i.test(txt) || txt.length > 120) return false;
+              if (/езм\s*дом/i.test(txt)) return false;
+              if (el.querySelector('a[href^="tel:"], a[href*="t.me"]')) return false;
+              return Boolean(el.querySelector('svg, img'));
+            });
+
+            // Оставляем только самые внутренние плашки партнёра (без родителей)
+            const deepest = allMatches.filter(el => !allMatches.some(other => other !== el && el.contains(other)));
+            deepest.forEach(pill => {
+              const icon = pill.querySelector('svg, img');
+              if (icon && !isQrOrContentImg(icon)) {
+                swapWithRealImg(icon, REAL_LOGOS.tsarDataUrl, 'tsar', 'ООО «ЦАРЬ-ДЕРЕВО»', tsarCls);
+              }
+            });
+          }
+        } catch (err) {
+          console.error('[ezm-v1136-logos]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleApply(ms) { clearTimeout(timer); timer = setTimeout(applyRealLogos, ms == null ? 90 : ms); }
+      function boot() {
+        applyRealLogos();
+        setTimeout(applyRealLogos, 250);
+        setTimeout(applyRealLogos, 800);
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(() => scheduleApply(100));
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
     })();
   </script>
 </body>
