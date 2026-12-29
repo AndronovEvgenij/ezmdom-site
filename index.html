@@ -2612,6 +2612,41 @@
       }
     }
   </style>
+  <style id="ezm-v1139-partner-compat-css">
+    /* ezm-v1139-audit-patch: совместимость некликабельной плашки партнёра с v31/v1133/v1136 */
+    #app .ezm-partner-badge {
+      background-color: #262320 !important;
+      border: 1px solid rgba(168, 126, 52, 0.7) !important;
+      border-radius: 16px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 10px !important;
+      padding: 7px 14px !important;
+      max-width: 100% !important;
+      width: auto !important;
+      box-sizing: border-box !important;
+      overflow: hidden !important;
+      text-align: left !important;
+    }
+    #app .ezm-partner-badge > div {
+      min-width: 0 !important;
+      overflow-wrap: break-word !important;
+    }
+    #app .ezm-partner-badge svg,
+    #app .ezm-partner-badge > span:first-child {
+      width: 36px !important;
+      height: 36px !important;
+      min-width: 36px !important;
+      min-height: 36px !important;
+      max-width: 36px !important;
+      max-height: 36px !important;
+      flex-shrink: 0 !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+  </style>
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -3075,13 +3110,13 @@
             </div>
           </div>
           <span class="text-[#7B746C] text-xs font-bold">×</span>
-          <a href="https://tsarderevo.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-3 py-1.5 rounded-2xl border border-[#A87E34]/70 bg-[#262320] hover:bg-[#332E28] transition">
-            ${renderTsarLogo('w-9 h-9')}
+          <div class="ezm-partner-badge flex items-center gap-2.5 px-3 py-1.5 rounded-2xl border border-[#A87E34]/70 bg-[#262320] select-none">
+            <span class="ezm-logo-lock">${renderTsarLogo('w-9 h-9')}</span>
             <div class="leading-tight">
               <div class="text-[9px] uppercase tracking-wider text-[#C8967B] font-bold">Производственный партнёр</div>
-              <div class="text-xs font-extrabold"><span class="text-[#E0A94A]">ЦАРЬ</span><span class="text-white">-ДЕРЕВО • tsarderevo.com</span></div>
+              <div class="text-xs font-extrabold"><span class="text-[#E0A94A]">ЦАРЬ</span><span class="text-white">-ДЕРЕВО • г. Шарья</span></div>
             </div>
-          </a>
+          </div>
         </div>
       `;
     }
@@ -4407,6 +4442,21 @@
       return visible.find(o => o.id === state.activeOrderId) || visible[0];
     }
 
+    /* ezm-v1139-audit-patch */
+    function isOrderCashMode(order) {
+      if (!order) return false;
+      if (order.priceMode === 'cash') return true;
+      if (order.priceMode === 'beznal') return false;
+      const pays = Array.isArray(order.payments) ? order.payments : [];
+      if (pays.length > 0 && pays.every(p => {
+        const m = String(p.method || '').toLowerCase();
+        return m.includes('нал') && !m.includes('безнал');
+      })) {
+        return true;
+      }
+      return false;
+    }
+
     function calcOrderEcon(order) {
       let totalM3 = 0;
       let totalLinearM = 0;
@@ -4434,12 +4484,13 @@
           }
         }
       });
+      const isCash = isOrderCashMode(order);
       const totalSum = goodsSum + deliverySum;
-      const vat5 = Math.round(totalSum * 5 / 105);
+      const vat5 = isCash ? 0 : Math.round(goodsSum * 5 / 105);
       const margin = totalSum - totalCost;
       const bonus = Math.round(totalM3 * 600);
       const totalEarn = margin + bonus;
-      return { totalM3, totalLinearM, goodsSum, deliverySum, totalSum, vat5, totalCost, margin, bonus, totalEarn, hasNegativeMargin };
+      return { totalM3, totalLinearM, goodsSum, deliverySum, totalSum, vat5, isCash, totalCost, margin, bonus, totalEarn, hasNegativeMargin };
     }
 
     let toastTimer = null;
@@ -4595,10 +4646,6 @@
                   <a href="tel:+79200699111" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 transition">
                     ${ICON_PHONE}
                     <span>Тел.: +7 (920) 069-91-11</span>
-                  </a>
-                  <a href="https://tsarderevo.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#A87E34]/70 bg-[#262320] hover:bg-[#332E28] text-[#E0A94A] transition">
-                    ${renderTsarLogo('w-4 h-4')}
-                    <span>Партнёр: ЦАРЬ-ДЕРЕВО (tsarderevo.com)</span>
                   </a>
                   <a href="mailto:pro@evgenij-andronov.ru" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#7A543B] text-[#E8B294] hover:bg-white/10 transition">
                     ${ICON_MAIL}
@@ -4939,8 +4986,8 @@
               <div class="text-xs font-extrabold text-[#1F1D1A]">Добавить позицию в заказ из справочника (синхронизирован с прайсом от ${PRICE_ACTUAL_DATE})</div>
               <div class="flex flex-wrap items-center gap-2">
                 <select id="specPriceModeSelect" class="rounded-lg border border-[#D8CFC2] bg-white px-2.5 py-1 text-xs font-bold text-[#7A3F26]">
-                  <option value="beznal" ${state.specPriceMode !== 'cash' ? 'selected' : ''}>Цена: Безнал (+7%)</option>
-                  <option value="cash" ${state.specPriceMode === 'cash' ? 'selected' : ''}>Цена: Нал</option>
+                  <option value="beznal" ${!econ.isCash ? 'selected' : ''}>Режим заказа: Безнал (+7%, НДС 5%)</option>
+                  <option value="cash" ${econ.isCash ? 'selected' : ''}>Режим заказа: Нал (без НДС)</option>
                 </select>
                 <select id="catGroupFilter" class="rounded-lg border border-[#D8CFC2] bg-white px-2.5 py-1 text-xs font-semibold">
                   ${groups.map(g => `<option value="${escapeHtml(g)}" ${state.catalogGroupFilter === g ? 'selected' : ''}>${g === 'ALL' ? `Все группы (${state.catalog.length})` : escapeHtml(g)}</option>`).join('')}
@@ -5024,7 +5071,7 @@
             <div class="rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0] p-4 space-y-1.5 text-xs">
               <div class="flex justify-between"><span>Товары и услуги:</span><span class="font-bold">${fmtMoney(econ.goodsSum)}</span></div>
               <div class="flex justify-between"><span>Доставка (еврофура):</span><span class="font-bold">${fmtMoney(econ.deliverySum)}</span></div>
-              <div class="flex justify-between text-[#9A4E2E]"><span>В том числе НДС 5%:</span><span class="font-bold">${fmtMoney(econ.vat5)}</span></div>
+              ${econ.isCash ? `<div class="flex justify-between text-[#5A544D]"><span>Налогообложение:</span><span class="font-bold">Без НДС (наличный расчёт)</span></div>` : `<div class="flex justify-between text-[#9A4E2E]"><span>В том числе НДС 5% (по материалу):</span><span class="font-bold">${fmtMoney(econ.vat5)}</span></div>`}
               <div class="flex justify-between text-base font-black pt-2 border-t border-[#D8CFC2]"><span>Итого к оплате:</span><span>${fmtMoney(econ.totalSum)}</span></div>
             </div>
           </div>
@@ -5056,26 +5103,14 @@
       if (!order) return;
       const econ = calcOrderEcon(order);
       const isInvoice = type === 'invoice';
-      const title = isInvoice ? `Счёт на оплату — ${order.code} (${order.clientName})` : `Накладная / УПД — ${order.code} (${order.clientName})`;
+      const isCash = econ.isCash;
+      const docHeading = isInvoice
+        ? (isCash ? 'СЧЁТ-СПЕЦИФИКАЦИЯ (НАЛИЧНЫЙ РАСЧЁТ)' : 'СЧЁТ НА ОПЛАТУ')
+        : 'ТОВАРНАЯ НАКЛАДНАЯ / УПД';
+      const title = `${isInvoice ? 'Счёт' : 'Накладная / УПД'} — ${order.code} (${order.clientName})`;
       document.getElementById('printPreviewTitle').textContent = title;
-      const content = document.getElementById('printPreviewContent');
-      content.innerHTML = `
-        <div style="font-family: Inter, system-ui, -apple-system, sans-serif; color: #1F1D1A;">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; border-bottom:2px solid #1F1D1A; padding-bottom:14px; margin-bottom:16px; flex-wrap:wrap;">
-            <div style="display:flex; align-items:center; gap:10px; background:#1F1D1A; padding:8px 14px; border-radius:14px; color:#fff;">
-              ${renderEzmLogoSvg(36, 'w-9 h-9 rounded-xl shrink-0')}
-              ${renderTsarLogo('w-9 h-9')}
-              <div>
-                <div style="font-weight:900; font-size:14px;">ЕЗМ<span style="color:#D9825B;">ДОМ</span> × <span style="color:#E0A94A;">ЦАРЬ-ДЕРЕВО</span></div>
-                <div style="font-size:10px; color:#D8CFC2;">г. Шарья, Костромская обл. • +7 (920) 069-91-11</div>
-              </div>
-            </div>
-            <div style="text-align:right;">
-              <div style="font-size:18px; font-weight:900;">${isInvoice ? 'СЧЁТ НА ОПЛАТУ' : 'ТОВАРНАЯ НАКЛАДНАЯ / УПД'}</div>
-              <div style="font-size:12px; color:#6B655E; margin-top:2px;">${escapeHtml(order.contract)} • ${escapeHtml(order.code)}</div>
-            </div>
-          </div>
 
+      const bankOrCashBlock = !isCash ? `
           <table style="width:100%; border-collapse:collapse; margin-bottom:14px; font-size:12px; border:1px solid #1F1D1A;">
             <tr>
               <td colspan="2" style="padding:5px 8px; border:1px solid #1F1D1A; width:56%;">
@@ -5097,7 +5132,7 @@
             </tr>
             <tr>
               <td colspan="2" style="padding:5px 8px; border:1px solid #1F1D1A;">
-                <div style="font-size:10px; color:#6B655E; margin-bottom:2px;">Получатель</div>
+                <div style="font-size:10px; color:#6B655E; margin-bottom:2px;">Получатель (Поставщик)</div>
                 <div style="font-weight:700;">ООО "ЦАРЬ-ДЕРЕВО"</div>
               </td>
               <td style="padding:5px 8px; border:1px solid #1F1D1A; font-size:10px; color:#6B655E; vertical-align:top;">Р/с №</td>
@@ -5105,10 +5140,50 @@
             </tr>
             <tr>
               <td colspan="4" style="padding:5px 8px; border:1px solid #1F1D1A; background:#FAF7F2; font-size:11px;">
-                <strong>Назначение платежа:</strong> Оплата по счёту за пиломатериалы (заказ ${escapeHtml(order.code || '')}, договор ${escapeHtml(order.contract || '')}). В том числе НДС 5%.
+                <strong>Назначение платежа:</strong> Оплата по счёту за пиломатериалы (заказ ${escapeHtml(order.code || '')}, договор ${escapeHtml(order.contract || '')}). В том числе НДС 5% по материалу (${fmtMoney(econ.vat5)}).
               </td>
             </tr>
           </table>
+      ` : `
+          <div style="margin-bottom:14px; padding:10px 14px; border:1px solid #1F1D1A; border-radius:8px; background:#FAF7F2; font-size:12px; line-height:1.5;">
+            <div><b>Поставщик (производитель):</b> ООО «ЦАРЬ-ДЕРЕВО» (ИНН 4407013949 / КПП 440701001 / ОГРН 1184401000332)</div>
+            <div><b>Форма расчёта:</b> Наличный расчёт, <b>без НДС</b>.</div>
+          </div>
+      `;
+
+      const totalsRightBlock = !isCash ? `
+            <div style="text-align:right;">
+              <div style="font-size:12px;">Пиломатериалы и услуги: <b>${fmtMoney(econ.goodsSum)}</b></div>
+              <div style="font-size:12px; color:#9A4E2E;">В том числе НДС 5% (по материалу): <b>${fmtMoney(econ.vat5)}</b></div>
+              ${econ.deliverySum > 0 ? `<div style="font-size:12px; color:#5A544D;">Доставка (оплачивается отдельно, нал): <b>${fmtMoney(econ.deliverySum)}</b></div>` : ''}
+              <div style="font-size:18px; font-weight:900; margin-top:4px;">ИТОГО К ОПЛАТЕ: ${fmtMoney(econ.totalSum)}</div>
+            </div>
+      ` : `
+            <div style="text-align:right;">
+              <div style="font-size:12px; color:#5A544D;">Налогообложение: <b>Без НДС (наличный расчёт)</b></div>
+              <div style="font-size:18px; font-weight:900; margin-top:4px;">ИТОГО К ОПЛАТЕ: ${fmtMoney(econ.totalSum)}</div>
+            </div>
+      `;
+
+      const content = document.getElementById('printPreviewContent');
+      content.innerHTML = `
+        <div style="font-family: Inter, system-ui, -apple-system, sans-serif; color: #1F1D1A;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; border-bottom:2px solid #1F1D1A; padding-bottom:14px; margin-bottom:16px; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:10px; background:#1F1D1A; padding:8px 14px; border-radius:14px; color:#fff;">
+              ${renderEzmLogoSvg(36, 'w-9 h-9 rounded-xl shrink-0')}
+              ${renderTsarLogo('w-9 h-9')}
+              <div>
+                <div style="font-weight:900; font-size:14px;">ЕЗМ<span style="color:#D9825B;">ДОМ</span> × <span style="color:#E0A94A;">ЦАРЬ-ДЕРЕВО</span></div>
+                <div style="font-size:10px; color:#D8CFC2;">г. Шарья, Костромская обл. • +7 (920) 069-91-11</div>
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:17px; font-weight:900;">${docHeading}</div>
+              <div style="font-size:12px; color:#6B655E; margin-top:2px;">${escapeHtml(order.contract)} • ${escapeHtml(order.code)}</div>
+            </div>
+          </div>
+
+          ${bankOrCashBlock}
 
           <div style="display:flex; justify-content:space-between; gap:16px; background:#F7F3EC; border:1px solid #E5DDD0; border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; flex-wrap:wrap;">
             <div>
@@ -5154,13 +5229,14 @@
           </table>
 
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:14px;">
-            <div style="font-size:11px; color:#5A544D; max-width:60%;">
-              <b>Условия действительности (РФ):</b> Счёт сформирован в соответствии с нормами Гражданского кодекса РФ (ст. 435 ГК РФ) и налоговым законодательством РФ (НДС 5%). Счёт действителен для оплаты в течение <b>3 (трёх) банковских дней</b>.
+            <div style="font-size:11px; color:#5A544D; max-width:56%;">
+              <b>Условия действительности (РФ):</b> Счёт сформирован в соответствии со ст. 435 ГК РФ${isCash ? ' (наличный расчёт, без НДС)' : ' (НДС 5% начисляется только на пиломатериалы; логистика оплачивается отдельно наличными)'}. Действителен для оплаты в течение <b>3 (трёх) банковских дней</b>.
             </div>
-            <div style="text-align:right;">
-              <div style="font-size:12px;">В том числе НДС 5%: <b>${fmtMoney(econ.vat5)}</b></div>
-              <div style="font-size:18px; font-weight:900; margin-top:4px;">ИТОГО К ОПЛАТЕ: ${fmtMoney(econ.totalSum)}</div>
-            </div>
+            ${totalsRightBlock}
+          </div>
+
+          <div style="background:#FAF7F2; border:1px solid #E5DDD0; border-radius:10px; padding:8px 14px; font-size:10px; color:#4A453F; line-height:1.45; margin-bottom:8px;">
+            <b>Клиентский портал сопровождения ЕЗМДОМ (езмдом.рф).</b> Сопровождение заявки, расчёт спецификации и фотоконтроль ОТК ведутся через портал ЕЗМДОМ. Поставка товара, оформление УПД / ЭСД ФГИС ЛК и прямые расчёты осуществляются непосредственно с Поставщиком, указанным в реквизитах настоящего документа.
           </div>
 
           <div style="background:#FDF4EE; border:1px solid #E5C6B5; border-radius:10px; padding:10px 14px; font-size:10px; color:#6B3D28; line-height:1.45;">
@@ -5843,6 +5919,19 @@
             <button type="button" data-client-open-invoice="1" class="px-4 py-2 rounded-xl bg-[#1F1D1A] hover:bg-[#3A3530] text-white text-xs font-bold transition cursor-pointer">🧾 Открыть счёт / PDF</button>
           </div>
 
+          
+          ${(Number(order.paidAmount) || 0) > 0 ? `
+            <div class="rounded-2xl bg-emerald-50 border border-emerald-200 px-3.5 py-2.5 text-xs text-emerald-950 flex items-start gap-2">
+              <span class="leading-none pt-0.5">🔒</span>
+              <div><b>Цены зафиксированы на дату старта/аванса (${fmtDateRU(order.startDate)}):</b> стоимость позиций в этом заказе закреплена и не зависит от ежедневного обновления общего прайс-листа.</div>
+            </div>
+          ` : `
+            <div class="rounded-2xl bg-[#FBF4E4] border border-[#E6D19C] px-3.5 py-2.5 text-xs text-[#4A3B1E] flex items-start gap-2">
+              <span class="leading-none pt-0.5">⏳</span>
+              <div><b>Фиксация цены:</b> стоимость позиций фиксируется за вашим объёмом в момент внесения аванса по счёту (актуально 3 банковских дня).</div>
+            </div>
+          `}
+
           <div class="overflow-x-auto">
             <table class="w-full text-xs border-collapse">
               <thead>
@@ -5893,8 +5982,11 @@
             </div>
             <div class="rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0] p-4 space-y-1.5 text-xs">
               <div class="flex justify-between"><span>Товары и услуги:</span><span class="font-bold tabular-nums">${fmtMoney(econ.goodsSum)}</span></div>
-              <div class="flex justify-between"><span>Доставка (еврофура):</span><span class="font-bold tabular-nums">${fmtMoney(econ.deliverySum)}</span></div>
-              <div class="flex justify-between text-[#9A4E2E]"><span>В том числе НДС 5%:</span><span class="font-bold tabular-nums">${fmtMoney(econ.vat5)}</span></div>
+              <div class="flex justify-between"><span>Доставка (еврофура, нал):</span><span class="font-bold tabular-nums">${fmtMoney(econ.deliverySum)}</span></div>
+              ${econ.isCash
+                ? `<div class="flex justify-between text-[#5A544D]"><span>Налогообложение:</span><span class="font-bold">Без НДС (наличный расчёт)</span></div>`
+                : `<div class="flex justify-between text-[#9A4E2E]"><span>В том числе НДС 5% (по материалу):</span><span class="font-bold tabular-nums">${fmtMoney(econ.vat5)}</span></div>`
+              }
               <div class="flex justify-between text-sm font-black pt-2 border-t border-[#D8CFC2]"><span>Итого по счёту:</span><span class="tabular-nums">${fmtMoney(econ.totalSum)}</span></div>
               <div class="flex justify-between text-emerald-800 font-bold"><span>Оплачено:</span><span class="tabular-nums">${fmtMoney(order.paidAmount)}</span></div>
               <div class="flex justify-between ${debt > 0 ? 'text-[#9A4E2E]' : 'text-emerald-700'} font-extrabold"><span>Остаток к доплате:</span><span class="tabular-nums">${debt > 0 ? fmtMoney(debt) : 'Оплачено полностью'}</span></div>
@@ -6007,6 +6099,11 @@
                   <div class="text-xl font-black text-emerald-800 tabular-nums">${fmtMoney(order.paidAmount)}</div>
                 </div>
               </div>
+              ${!state.isAdmin ? `
+                <div class="w-full pt-3 border-t border-[#EDE6DB] text-[11px] text-[#5A544D] leading-relaxed">
+                  <b class="text-[#1F1D1A]">О расчётах и сопровождении:</b> клиентский кабинет <b>ЕЗМДОМ</b> служит для отслеживания производства, фото ОТК и документов. Поставка, оформление УПД/ФГИС ЛК и оплата по счёту осуществляются напрямую производителю, указанному в договоре и счёте.
+                </div>
+              ` : ''}
             </div>
           ` : ''}
 
@@ -6390,9 +6487,17 @@
       const specPriceModeSelect = document.getElementById('specPriceModeSelect');
       if (specPriceModeSelect) {
         specPriceModeSelect.addEventListener('change', (e) => {
-          state.specPriceMode = e.target.value === 'cash' ? 'cash' : 'beznal';
+          const mode = e.target.value === 'cash' ? 'cash' : 'beznal';
+          state.specPriceMode = mode;
           saveState();
-          renderApp();
+          const order = getActiveOrder();
+          if (order) {
+            order.priceMode = mode;
+            renderApp();
+            syncOrderToServer(order, mode === 'cash' ? 'Режим заказа: Нал (без НДС)' : 'Режим заказа: Безнал (НДС 5% по материалу)');
+          } else {
+            renderApp();
+          }
         });
       }
 
@@ -9186,7 +9291,7 @@
       function lockBrandSvgSize(root, px) {
         if (!root) return;
         const size = String(px || 36) + 'px';
-        root.querySelectorAll('#brandLogoTrigger svg, a[href*="tsarderevo.com"] svg').forEach(svg => {
+        root.querySelectorAll('#brandLogoTrigger svg, a[href*="tsarderevo.com"] svg, .ezm-partner-badge svg').forEach(svg => {
           svg.style.setProperty('width', size, 'important');
           svg.style.setProperty('height', size, 'important');
           svg.style.setProperty('min-width', size, 'important');
@@ -9685,7 +9790,7 @@
       /* ---------- ШАПКА, НОВОГОДНИЙ БАННЕР, ГЛАВНАЯ И НИЗ ---------- */
       function patchHeaderCentered(app) {
         const trigger = app.querySelector('#brandLogoTrigger');
-        const tsarLink = app.querySelector('header a[href*="tsarderevo.com"]') || app.querySelector('a[href*="tsarderevo.com"]');
+        const tsarLink = app.querySelector('header a[href*="tsarderevo.com"], header .ezm-partner-badge') || app.querySelector('a[href*="tsarderevo.com"], .ezm-partner-badge');
         if (!trigger || !tsarLink) return;
         let common = trigger.parentElement;
         while (common && common !== app && !common.contains(tsarLink)) {
