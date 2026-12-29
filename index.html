@@ -2196,64 +2196,6 @@
       #ezmDirectorAnalyticsPanel .ezm-an-input, #ezmDirectorAnalyticsPanel .ezm-an-select, #ezmDirectorAnalyticsPanel .ezm-an-copy-url { width: 100% !important; }
     }
   </style>
-  <style id="ezm-v1133-forest-bg-css">
-    html {
-      background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
-      background-attachment: fixed !important;
-    }
-    body {
-      position: relative !important;
-      z-index: 0 !important;
-      background: transparent !important;
-    }
-    #ezmForestVideoBg, #ezmForestVideoBg * {
-      forced-color-adjust: none !important;
-      color-scheme: light only !important;
-      box-sizing: border-box !important;
-    }
-    #ezmForestVideoBg {
-      position: fixed !important;
-      inset: 0 !important;
-      z-index: -1 !important;
-      overflow: hidden !important;
-      pointer-events: none !important;
-      opacity: 0 !important;
-      transition: opacity 0.6s ease !important;
-      background: #101713 !important;
-    }
-    body.ezm-v1133-bg-visible #ezmForestVideoBg { opacity: 1 !important; }
-    #ezmForestVideoEl {
-      position: absolute !important;
-      inset: 0 !important;
-      width: 100% !important;
-      height: 100% !important;
-      object-fit: cover !important;
-      object-position: center center !important;
-      display: block !important;
-      transform: none !important;
-      filter: saturate(1.08) contrast(1.06) brightness(1.0) !important;
-    }
-    #ezmForestVideoOverlay {
-      position: absolute !important;
-      inset: 0 !important;
-      pointer-events: none !important;
-      background: linear-gradient(180deg, rgba(11, 18, 14, 0.52) 0%, rgba(11, 18, 14, 0.38) 48%, rgba(11, 18, 14, 0.60) 100%) !important;
-    }
-    body.ezm-v1133-bg-visible header {
-      background: rgba(18, 17, 15, 0.62) !important;
-      backdrop-filter: blur(6px) !important;
-      -webkit-backdrop-filter: blur(6px) !important;
-      border-bottom-color: rgba(255, 255, 255, 0.14) !important;
-    }
-    @media (min-width: 769px) {
-      #ezmForestVideoBg { width: 100vw !important; height: 100vh !important; }
-    }
-    @media (max-width: 768px) {
-      #ezmForestVideoBg { width: 100% !important; height: 100vh !important; height: 100dvh !important; }
-      body.ezm-v1133-bg-visible header { background: rgba(18, 17, 15, 0.72) !important; }
-    }
-    @media print { #ezmForestVideoBg { display: none !important; } }
-  </style>
   <style id="ezm-v1133-brand-hero-css">
     /* ezm-v1136-brand-truecolor */
     .ezm-v1133-brand-hero,
@@ -2483,6 +2425,109 @@
       .ezm-v1136-tsar-emblem { width: 22px !important; height: 22px !important; min-width: 22px !important; min-height: 22px !important; }
       .ezm-v1133-partner-compact .ezm-v1136-tsar-emblem { width: 20px !important; height: 20px !important; min-width: 20px !important; min-height: 20px !important; }
       .ezm-v1136-tsar-banner { height: 22px !important; max-width: 124px !important; }
+    }
+  </style>
+  <style id="ezm-v1133-forest-bg-css">
+    html {
+      background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
+      background-attachment: fixed !important;
+    }
+    body {
+      position: relative !important;
+      z-index: 0 !important;
+      background: transparent !important;
+    }
+    #ezmForestVideoBg, #ezmForestVideoBg * {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      box-sizing: border-box !important;
+    }
+    #ezmForestVideoBg {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: -1 !important;
+      overflow: hidden !important;
+      pointer-events: none !important;
+      opacity: 0 !important;
+      transition: opacity 0.6s ease !important;
+      background: #101713 !important;
+    }
+    body.ezm-v1133-bg-visible #ezmForestVideoBg { opacity: 1 !important; }
+    #ezmForestVideoEl {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center center !important;
+      display: block !important;
+      transform: none !important;
+      filter: saturate(1.08) contrast(1.06) brightness(1.0) !important;
+    }
+    #ezmForestVideoOverlay {
+      position: absolute !important;
+      inset: 0 !important;
+      pointer-events: none !important;
+      background: linear-gradient(180deg, rgba(11, 18, 14, 0.52) 0%, rgba(11, 18, 14, 0.38) 48%, rgba(11, 18, 14, 0.60) 100%) !important;
+    }
+    body.ezm-v1133-bg-visible header {
+      background: rgba(18, 17, 15, 0.62) !important;
+      backdrop-filter: blur(6px) !important;
+      -webkit-backdrop-filter: blur(6px) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.14) !important;
+    }
+    @media (min-width: 769px) {
+      #ezmForestVideoBg { width: 100vw !important; height: 100vh !important; }
+    }
+    @media (max-width: 768px) {
+      #ezmForestVideoBg { width: 100% !important; height: 100vh !important; height: 100dvh !important; }
+      body.ezm-v1133-bg-visible header { background: rgba(18, 17, 15, 0.72) !important; }
+    }
+    @media print { #ezmForestVideoBg { display: none !important; } }
+  </style>
+  <style id="ezm-v1137-mobile-overflow-css">
+    /* ezm-v1137-mobile-overflow-fix (only mobile <= 768px, desktop untouched) */
+    @media (max-width: 768px) {
+      html, body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+        overflow-x: clip !important;
+      }
+      main, header, footer,
+      #staffView, #staffPanel, #staffDash, #staffCabinet,
+      #clientView, #clientDash, #clientPortal {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+      }
+      main > *,
+      #staffView > *, #staffPanel > *, #staffDash > *, #staffCabinet > *,
+      #clientView > *, #clientDash > *, #clientPortal > * {
+        max-width: 100% !important;
+        min-width: 0 !important;
+      }
+      main section, main .rounded-3xl, main .rounded-2xl {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+      }
+      .ezm-v1137-card-clamp {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        overflow-x: hidden !important;
+        box-sizing: border-box !important;
+      }
+      .ezm-v1137-scroll-box {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        box-sizing: border-box !important;
+      }
     }
   </style>
 </head>
@@ -13169,150 +13214,6 @@
     })();
   </script>
 
-  <script id="ezm-v1133-forest-bg-js">
-    /* ezm-v1133-forest-bg */
-    (function () {
-      const BG_CONFIG = {"enabled":true,"clipKey":"v_mist","label":"№ 3 — Хвойная тайга в тумане на рассвете (2K 60fps)","primaryUrl":"https://videos.pexels.com/video-files/28903386/12510974_2560_1440_60fps.mp4","fallbackUrl":"https://assets.mixkit.co/videos/28346/28346-1080.mp4","fallback720Url":"https://assets.mixkit.co/videos/28346/28346-720.mp4","grade":"natural","dim":38,"speed":0.85};
-      const SOURCES = [
-        './forest_hd.mp4?v=1133',
-        BG_CONFIG.primaryUrl,
-        BG_CONFIG.fallbackUrl,
-        BG_CONFIG.fallback720Url
-      ].filter((u, idx, arr) => Boolean(u) && arr.indexOf(u) === idx);
-
-      let videoEl = null, bgWrap = null, srcIdx = 0, isReady = false, hasEverPlayed = false;
-      let obs = null, checkTimer = null, stallTimer = null, lastObservedTime = 0;
-
-      function shouldShowForestBg() {
-        if (!isReady || document.hidden) return false;
-        const modal = document.getElementById('priceModal');
-        if (modal && modal.offsetParent !== null && !modal.classList.contains('hidden')) return false;
-        const cabIds = ['#clientView', '#clientDash', '#clientPortal', '#staffView', '#staffPanel', '#staffDash', '#staffCabinet'];
-        for (let i = 0; i < cabIds.length; i++) {
-          const el = document.querySelector(cabIds[i]);
-          if (el && el.offsetParent !== null && !el.classList.contains('hidden')) return false;
-        }
-        const dirPanel = document.getElementById('ezmDirectorAnalyticsPanel');
-        if (dirPanel && dirPanel.offsetParent !== null) return false;
-        return true;
-      }
-
-      function safePlay() {
-        if (!videoEl) return;
-        videoEl.muted = true;
-        videoEl.defaultMuted = true;
-        try { const p = videoEl.play(); if (p && typeof p.catch === 'function') p.catch(() => {}); } catch (e) {}
-      }
-
-      function clearStallWatch() { clearTimeout(stallTimer); stallTimer = null; }
-
-      function armStallWatch(retryStage) {
-        clearStallWatch();
-        if (!videoEl || !shouldShowForestBg()) return;
-        lastObservedTime = Number(videoEl.currentTime) || 0;
-        stallTimer = setTimeout(() => {
-          if (!videoEl || !shouldShowForestBg()) return;
-          const nowT = Number(videoEl.currentTime) || 0;
-          if (nowT > lastObservedTime + 0.12) { hasEverPlayed = true; return; }
-          if (retryStage === 0) { safePlay(); armStallWatch(1); }
-          else if (srcIdx < SOURCES.length) { tryNextSource(); }
-        }, retryStage === 0 ? 2800 : 3800);
-      }
-
-      function syncVisibility() {
-        if (!videoEl || !document.body) return;
-        const show = shouldShowForestBg();
-        document.body.classList.toggle('ezm-v1133-bg-visible', show);
-        if (show) {
-          if (videoEl.paused) safePlay();
-          if (!hasEverPlayed) armStallWatch(0);
-        } else {
-          clearStallWatch();
-          if (!videoEl.paused) { try { videoEl.pause(); } catch (e) {} }
-        }
-      }
-
-      function scheduleSync() { clearTimeout(checkTimer); checkTimer = setTimeout(syncVisibility, 90); }
-
-      function tryNextSource() {
-        clearStallWatch();
-        if (!videoEl) return;
-        if (srcIdx >= SOURCES.length) {
-          if (!hasEverPlayed) { isReady = false; if (document.body) document.body.classList.remove('ezm-v1133-bg-visible'); }
-          return;
-        }
-        const url = SOURCES[srcIdx++];
-        hasEverPlayed = false;
-        videoEl.src = url;
-        videoEl.load();
-        safePlay();
-      }
-
-      function handleUserUnlock() {
-        if (!videoEl || !isReady) return;
-        if (shouldShowForestBg() && videoEl.paused) safePlay();
-        if (hasEverPlayed && !videoEl.paused && (Number(videoEl.currentTime) || 0) > 0.15) {
-          ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
-            document.removeEventListener(ev, handleUserUnlock, true);
-          });
-        }
-      }
-
-      function mountForestBg() {
-        if (document.getElementById('ezmForestVideoBg') || !document.body) return;
-        bgWrap = document.createElement('div');
-        bgWrap.id = 'ezmForestVideoBg';
-        bgWrap.setAttribute('aria-hidden', 'true');
-
-        videoEl = document.createElement('video');
-        videoEl.id = 'ezmForestVideoEl';
-        videoEl.autoplay = true;
-        videoEl.muted = true;
-        videoEl.defaultMuted = true;
-        videoEl.loop = true;
-        videoEl.playsInline = true;
-        videoEl.setAttribute('autoplay', '');
-        videoEl.setAttribute('muted', '');
-        videoEl.setAttribute('loop', '');
-        videoEl.setAttribute('playsinline', '');
-        videoEl.setAttribute('webkit-playsinline', '');
-        videoEl.setAttribute('preload', 'auto');
-        videoEl.setAttribute('referrerpolicy', 'no-referrer');
-
-        const overlay = document.createElement('div');
-        overlay.id = 'ezmForestVideoOverlay';
-        bgWrap.appendChild(videoEl);
-        bgWrap.appendChild(overlay);
-        document.body.insertBefore(bgWrap, document.body.firstChild);
-
-        const onReady = () => { isReady = true; syncVisibility(); safePlay(); };
-        videoEl.addEventListener('loadeddata', onReady);
-        videoEl.addEventListener('canplay', onReady);
-        videoEl.addEventListener('playing', () => {
-          isReady = true; hasEverPlayed = true; clearStallWatch();
-          try { videoEl.playbackRate = BG_CONFIG.speed || 0.85; } catch (e) {}
-          syncVisibility();
-        });
-        videoEl.addEventListener('ended', () => {
-          if (shouldShowForestBg()) { try { videoEl.currentTime = 0; } catch (e) {} safePlay(); }
-        });
-        videoEl.addEventListener('error', tryNextSource);
-
-        ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
-          document.addEventListener(ev, handleUserUnlock, { capture: true, passive: true });
-        });
-        document.addEventListener('visibilitychange', syncVisibility);
-        if (typeof MutationObserver !== 'undefined') {
-          obs = new MutationObserver(scheduleSync);
-          obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
-        }
-        tryNextSource();
-      }
-
-      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountForestBg); else mountForestBg();
-    })();
-  </script>
-
   <script id="ezm-v1133-brand-hero-js">
     /* ezm-v1133-brand-hero */
     (function () {
@@ -13555,6 +13456,234 @@
         setTimeout(applyRealLogos, 800);
         if (typeof MutationObserver !== 'undefined' && document.body) {
           obs = new MutationObserver(() => scheduleApply(100));
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+    })();
+  </script>
+
+  <script id="ezm-v1133-forest-bg-js">
+    /* ezm-v1133-forest-bg */
+    (function () {
+      const BG_CONFIG = {"enabled":true,"clipKey":"v_river","label":"№ 1 — Пролёт над густым лесом и рекой (Full HD, ~4 МБ)","primaryUrl":"https://assets.mixkit.co/videos/28346/28346-1080.mp4","fallbackUrl":"https://assets.mixkit.co/videos/28346/28346-720.mp4","fallback720Url":"https://assets.mixkit.co/videos/3370/3370-720.mp4","grade":"natural","dim":38,"speed":0.85};
+      const SOURCES = [
+        './forest_hd.mp4?v=1133',
+        BG_CONFIG.primaryUrl,
+        BG_CONFIG.fallbackUrl,
+        BG_CONFIG.fallback720Url
+      ].filter((u, idx, arr) => Boolean(u) && arr.indexOf(u) === idx);
+
+      let videoEl = null, bgWrap = null, srcIdx = 0, isReady = false, hasEverPlayed = false;
+      let obs = null, checkTimer = null, stallTimer = null, lastObservedTime = 0;
+
+      function shouldShowForestBg() {
+        if (!isReady || document.hidden) return false;
+        const modal = document.getElementById('priceModal');
+        if (modal && modal.offsetParent !== null && !modal.classList.contains('hidden')) return false;
+        const cabIds = ['#clientView', '#clientDash', '#clientPortal', '#staffView', '#staffPanel', '#staffDash', '#staffCabinet'];
+        for (let i = 0; i < cabIds.length; i++) {
+          const el = document.querySelector(cabIds[i]);
+          if (el && el.offsetParent !== null && !el.classList.contains('hidden')) return false;
+        }
+        const dirPanel = document.getElementById('ezmDirectorAnalyticsPanel');
+        if (dirPanel && dirPanel.offsetParent !== null) return false;
+        return true;
+      }
+
+      function safePlay() {
+        if (!videoEl) return;
+        videoEl.muted = true;
+        videoEl.defaultMuted = true;
+        try { const p = videoEl.play(); if (p && typeof p.catch === 'function') p.catch(() => {}); } catch (e) {}
+      }
+
+      function clearStallWatch() { clearTimeout(stallTimer); stallTimer = null; }
+
+      function armStallWatch(retryStage) {
+        clearStallWatch();
+        if (!videoEl || !shouldShowForestBg()) return;
+        lastObservedTime = Number(videoEl.currentTime) || 0;
+        stallTimer = setTimeout(() => {
+          if (!videoEl || !shouldShowForestBg()) return;
+          const nowT = Number(videoEl.currentTime) || 0;
+          if (nowT > lastObservedTime + 0.12) { hasEverPlayed = true; return; }
+          if (retryStage === 0) { safePlay(); armStallWatch(1); }
+          else if (srcIdx < SOURCES.length) { tryNextSource(); }
+        }, retryStage === 0 ? 2800 : 3800);
+      }
+
+      function syncVisibility() {
+        if (!videoEl || !document.body) return;
+        const show = shouldShowForestBg();
+        document.body.classList.toggle('ezm-v1133-bg-visible', show);
+        if (show) {
+          if (videoEl.paused) safePlay();
+          if (!hasEverPlayed) armStallWatch(0);
+        } else {
+          clearStallWatch();
+          if (!videoEl.paused) { try { videoEl.pause(); } catch (e) {} }
+        }
+      }
+
+      function scheduleSync() { clearTimeout(checkTimer); checkTimer = setTimeout(syncVisibility, 90); }
+
+      function tryNextSource() {
+        clearStallWatch();
+        if (!videoEl) return;
+        if (srcIdx >= SOURCES.length) {
+          if (!hasEverPlayed) { isReady = false; if (document.body) document.body.classList.remove('ezm-v1133-bg-visible'); }
+          return;
+        }
+        const url = SOURCES[srcIdx++];
+        hasEverPlayed = false;
+        videoEl.src = url;
+        videoEl.load();
+        safePlay();
+      }
+
+      function handleUserUnlock() {
+        if (!videoEl || !isReady) return;
+        if (shouldShowForestBg() && videoEl.paused) safePlay();
+        if (hasEverPlayed && !videoEl.paused && (Number(videoEl.currentTime) || 0) > 0.15) {
+          ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
+            document.removeEventListener(ev, handleUserUnlock, true);
+          });
+        }
+      }
+
+      function mountForestBg() {
+        if (document.getElementById('ezmForestVideoBg') || !document.body) return;
+        bgWrap = document.createElement('div');
+        bgWrap.id = 'ezmForestVideoBg';
+        bgWrap.setAttribute('aria-hidden', 'true');
+
+        videoEl = document.createElement('video');
+        videoEl.id = 'ezmForestVideoEl';
+        videoEl.autoplay = true;
+        videoEl.muted = true;
+        videoEl.defaultMuted = true;
+        videoEl.loop = true;
+        videoEl.playsInline = true;
+        videoEl.setAttribute('autoplay', '');
+        videoEl.setAttribute('muted', '');
+        videoEl.setAttribute('loop', '');
+        videoEl.setAttribute('playsinline', '');
+        videoEl.setAttribute('webkit-playsinline', '');
+        videoEl.setAttribute('preload', 'auto');
+        videoEl.setAttribute('referrerpolicy', 'no-referrer');
+
+        const overlay = document.createElement('div');
+        overlay.id = 'ezmForestVideoOverlay';
+        bgWrap.appendChild(videoEl);
+        bgWrap.appendChild(overlay);
+        document.body.insertBefore(bgWrap, document.body.firstChild);
+
+        const onReady = () => { isReady = true; syncVisibility(); safePlay(); };
+        videoEl.addEventListener('loadeddata', onReady);
+        videoEl.addEventListener('canplay', onReady);
+        videoEl.addEventListener('playing', () => {
+          isReady = true; hasEverPlayed = true; clearStallWatch();
+          try { videoEl.playbackRate = BG_CONFIG.speed || 0.85; } catch (e) {}
+          syncVisibility();
+        });
+        videoEl.addEventListener('ended', () => {
+          if (shouldShowForestBg()) { try { videoEl.currentTime = 0; } catch (e) {} safePlay(); }
+        });
+        videoEl.addEventListener('error', tryNextSource);
+
+        ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
+          document.addEventListener(ev, handleUserUnlock, { capture: true, passive: true });
+        });
+        document.addEventListener('visibilitychange', syncVisibility);
+        if (typeof MutationObserver !== 'undefined') {
+          obs = new MutationObserver(scheduleSync);
+          obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
+        }
+        tryNextSource();
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountForestBg); else mountForestBg();
+    })();
+  </script>
+
+  <script id="ezm-v1137-mobile-overflow-js">
+    /* ezm-v1137-mobile-overflow-fix */
+    (function () {
+      let busy = false, obs = null, timer = null;
+
+      function fixMobileOverflow() {
+        if (busy || !document.body) return;
+        if (window.innerWidth > 768) return;
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          const vw = document.documentElement.clientWidth || window.innerWidth || 390;
+
+          // 1. Все широкие таблицы вне модалки прайсов запираем во внутренний скролл
+          document.querySelectorAll('table').forEach(tbl => {
+            if (tbl.closest('#priceModal, #ezmDirectorAnalyticsPanel')) return;
+            const parent = tbl.parentElement;
+            if (parent && parent.tagName !== 'BODY' && parent.tagName !== 'MAIN') {
+              parent.classList.add('ezm-v1137-scroll-box');
+            }
+          });
+
+          // 2. Карточка «Календарная сетка цеха и отгрузки» и «Общая сетка загрузки цеха»
+          const calHeadings = Array.from(document.querySelectorAll('h1, h2, h3, h4, div')).filter(el => {
+            if (el.children.length > 3 || el.offsetParent === null) return false;
+            const t = (el.textContent || '').trim();
+            return (
+              t.includes('Календарная сетка цеха') ||
+              t.includes('Общая сетка загрузки цеха')
+            ) && t.length < 90;
+          });
+
+          calHeadings.forEach(h => {
+            const card = h.closest('section, .rounded-3xl, .rounded-2xl');
+            if (!card) return;
+            card.classList.add('ezm-v1137-card-clamp');
+
+            // Ищем внутри карточки широкую сетку (7-колоночный календарь / полосу)
+            Array.from(card.querySelectorAll('div, table')).forEach(child => {
+              if (child === h || child.contains(h)) return;
+              const rect = child.getBoundingClientRect ? child.getBoundingClientRect() : null;
+              if (child.scrollWidth > vw - 12 || (rect && rect.width > vw - 12)) {
+                const holder = child.parentElement && child.parentElement !== card ? child.parentElement : child;
+                if (holder && holder !== card) {
+                  holder.classList.add('ezm-v1137-scroll-box');
+                } else {
+                  child.classList.add('ezm-v1137-scroll-box');
+                }
+              }
+            });
+          });
+
+          // 3. Страховка: любой видимый блок в main/кабинете, который шире экрана
+          const containers = document.querySelectorAll('main > div, main section, #staffView section, #clientView section');
+          containers.forEach(el => {
+            if (el.offsetParent === null || el.closest('#priceModal')) return;
+            const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+            if (rect && rect.width > vw + 2) {
+              el.classList.add('ezm-v1137-card-clamp');
+            }
+          });
+        } catch (err) {
+          console.error('[ezm-v1137]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleFix(ms) { clearTimeout(timer); timer = setTimeout(fixMobileOverflow, ms == null ? 90 : ms); }
+      function boot() {
+        fixMobileOverflow();
+        setTimeout(fixMobileOverflow, 350);
+        setTimeout(fixMobileOverflow, 1000);
+        window.addEventListener('resize', () => scheduleFix(120));
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(() => scheduleFix(120));
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
