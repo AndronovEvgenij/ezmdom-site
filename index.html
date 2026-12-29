@@ -2526,10 +2526,10 @@
       }
     }
   </style>
-    <style id="ezm-v1131-forest-bg-css">
+      <style id="ezm-v1132-forest-bg-css">
     /* =====================================================================
-       МОДУЛЬ 18 (v11.31): ЖИВОЙ 2K / FULL HD ВИДЕОФОН ХВОЙНОГО ЛЕСА С ДРОНА
-       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ МЫЛА И ЗУМА
+       МОДУЛЬ 18 (v11.32): ЖИВОЙ ВИДЕОФОН ХВОЙНОГО ЛЕСА С ДРОНА
+       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ МЫЛА И ЗАВИСАНИЙ
        ===================================================================== */
     html {
       background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
@@ -2560,7 +2560,7 @@
       background: #101713 !important;
     }
 
-    body.ezm-v1131-bg-visible #ezmForestVideoBg {
+    body.ezm-v1132-bg-visible #ezmForestVideoBg {
       opacity: 1 !important;
     }
 
@@ -2584,7 +2584,7 @@
     }
 
     /* Когда видео активно на главной — мягко приоткрываем тёмную шапку, чтобы сквозь неё дышал хвойный лес */
-    body.ezm-v1131-bg-visible header {
+    body.ezm-v1132-bg-visible header {
       background: rgba(18, 17, 15, 0.54) !important;
       backdrop-filter: blur(6px) !important;
       -webkit-backdrop-filter: blur(6px) !important;
@@ -2606,7 +2606,7 @@
         height: 100vh !important;
         height: 100dvh !important;
       }
-      body.ezm-v1131-bg-visible header {
+      body.ezm-v1132-bg-visible header {
         background: rgba(18, 17, 15, 0.62) !important;
       }
     }
@@ -13687,29 +13687,27 @@
   </script>
 
   
-  <script id="ezm-v1131-forest-bg-js">
-    /* ezm-v1131-forest-bg */
+  
+  <script id="ezm-v1132-forest-bg-js">
+    /* ezm-v1132-forest-bg */
     (function () {
-      const BG_CONFIG = {"clipKey":"c1","label":"№ 1 — Тайга в тумане (2K 60fps)","primaryUrl":"https://videos.pexels.com/video-files/28903386/12510974_2560_1440_60fps.mp4","fallbackUrl":"https://assets.mixkit.co/videos/2714/2714-1080.mp4","fallback720Url":"https://assets.mixkit.co/videos/2714/2714-720.mp4","grade":"natural","dim":36,"speed":0.8};
+      const BG_CONFIG = {"clipKey":"c3","label":"№ 3 — Густой лес сверху (Full HD 1080p)","primaryUrl":"https://assets.mixkit.co/videos/2714/2714-1080.mp4","fallbackUrl":"https://assets.mixkit.co/videos/2714/2714-720.mp4","fallback720Url":"https://videos.pexels.com/video-files/28903386/12510974_2560_1440_60fps.mp4","grade":"natural","dim":36,"speed":0.85};
       const SOURCES = [
-        './forest_hd.mp4?v=1131',
+        './forest_hd.mp4?v=1132',
         BG_CONFIG.primaryUrl,
         BG_CONFIG.fallbackUrl,
         BG_CONFIG.fallback720Url
-      ].filter(Boolean);
+      ].filter((u, idx, arr) => Boolean(u) && arr.indexOf(u) === idx);
 
       let videoEl = null;
       let bgWrap = null;
       let srcIdx = 0;
       let isReady = false;
+      let hasEverPlayed = false;
       let obs = null;
       let checkTimer = null;
-
-      function isReducedMotion() {
-        try {
-          return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        } catch (e) { return false; }
-      }
+      let stallTimer = null;
+      let lastObservedTime = 0;
 
       /* Показываем видеофон ТОЛЬКО на главной/стартовой странице; внутри кабинетов и прайсов ставим паузу */
       function shouldShowForestBg() {
@@ -13728,17 +13726,58 @@
         return true;
       }
 
+      function safePlay() {
+        if (!videoEl) return;
+        videoEl.muted = true;
+        videoEl.defaultMuted = true;
+        try {
+          const p = videoEl.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(() => {});
+          }
+        } catch (e) {}
+      }
+
+      function clearStallWatch() {
+        clearTimeout(stallTimer);
+        stallTimer = null;
+      }
+
+      /* Сторожевой таймер: если тяжёлый 2K-поток замер на 1-м кадре > 4 сек — пробуем play(), затем авто-переход на лёгкий Full HD */
+      function armStallWatch(retryStage) {
+        clearStallWatch();
+        if (!videoEl || !shouldShowForestBg()) return;
+        lastObservedTime = Number(videoEl.currentTime) || 0;
+        stallTimer = setTimeout(() => {
+          if (!videoEl || !shouldShowForestBg()) return;
+          const nowT = Number(videoEl.currentTime) || 0;
+          if (nowT > lastObservedTime + 0.12) {
+            hasEverPlayed = true;
+            return;
+          }
+          if (retryStage === 0) {
+            safePlay();
+            armStallWatch(1);
+          } else if (srcIdx < SOURCES.length) {
+            /* Текущий поток не успевает буферизоваться — переключаемся на следующий, более лёгкий */
+            tryNextSource();
+          }
+        }, retryStage === 0 ? 2800 : 3800);
+      }
+
       function syncVisibility() {
         if (!videoEl || !document.body) return;
         const show = shouldShowForestBg();
-        document.body.classList.toggle('ezm-v1131-bg-visible', show);
+        document.body.classList.toggle('ezm-v1132-bg-visible', show);
         if (show) {
-          if (!isReducedMotion() && videoEl.paused) {
-            videoEl.playbackRate = BG_CONFIG.speed || 0.8;
-            const p = videoEl.play();
-            if (p && typeof p.catch === 'function') p.catch(() => {});
+          if (videoEl.paused) {
+            safePlay();
+          }
+          if (!hasEverPlayed) {
+            armStallWatch(0);
           }
         } else {
+          clearStallWatch();
           if (!videoEl.paused) {
             try { videoEl.pause(); } catch (e) {}
           }
@@ -13751,15 +13790,33 @@
       }
 
       function tryNextSource() {
+        clearStallWatch();
         if (!videoEl) return;
         if (srcIdx >= SOURCES.length) {
-          isReady = false;
-          if (document.body) document.body.classList.remove('ezm-v1131-bg-visible');
+          if (!hasEverPlayed) {
+            isReady = false;
+            if (document.body) document.body.classList.remove('ezm-v1132-bg-visible');
+          }
           return;
         }
         const url = SOURCES[srcIdx++];
+        hasEverPlayed = false;
         videoEl.src = url;
         videoEl.load();
+        safePlay();
+      }
+
+      /* Разблокировка воспроизведения в строгих браузерах (Яндекс Браузер / iOS) без преждевременного сгорания once:true */
+      function handleUserUnlock() {
+        if (!videoEl || !isReady) return;
+        if (shouldShowForestBg() && videoEl.paused) {
+          safePlay();
+        }
+        if (hasEverPlayed && !videoEl.paused && (Number(videoEl.currentTime) || 0) > 0.15) {
+          ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
+            document.removeEventListener(ev, handleUserUnlock, true);
+          });
+        }
       }
 
       function mountForestBg() {
@@ -13776,7 +13833,9 @@
         videoEl.defaultMuted = true;
         videoEl.loop = true;
         videoEl.playsInline = true;
+        videoEl.setAttribute('autoplay', '');
         videoEl.setAttribute('muted', '');
+        videoEl.setAttribute('loop', '');
         videoEl.setAttribute('playsinline', '');
         videoEl.setAttribute('webkit-playsinline', '');
         videoEl.setAttribute('preload', 'auto');
@@ -13789,27 +13848,39 @@
         bgWrap.appendChild(overlay);
         document.body.insertBefore(bgWrap, document.body.firstChild);
 
-        videoEl.addEventListener('loadeddata', () => {
+        const onReady = () => {
           isReady = true;
-          videoEl.playbackRate = BG_CONFIG.speed || 0.8;
+          syncVisibility();
+          safePlay();
+        };
+
+        videoEl.addEventListener('loadeddata', onReady);
+        videoEl.addEventListener('canplay', onReady);
+
+        /* Скорость меняем только после реального старта декодера (иначе Chromium/Яндекс иногда стопорит кадр) */
+        videoEl.addEventListener('playing', () => {
+          isReady = true;
+          hasEverPlayed = true;
+          clearStallWatch();
+          try { videoEl.playbackRate = BG_CONFIG.speed || 0.85; } catch (e) {}
           syncVisibility();
         });
 
+        /* Надёжный повтор цикла на случай, если браузер проигнорировал атрибут loop */
+        videoEl.addEventListener('ended', () => {
+          if (shouldShowForestBg()) {
+            try { videoEl.currentTime = 0; } catch (e) {}
+            safePlay();
+          }
+        });
+
         videoEl.addEventListener('error', () => {
-          isReady = false;
           tryNextSource();
         });
 
-        /* На iOS в режиме экономии энергии видео запускается при первом касании экрана */
-        const unlockMobilePlay = () => {
-          if (videoEl && isReady && shouldShowForestBg() && videoEl.paused && !isReducedMotion()) {
-            videoEl.playbackRate = BG_CONFIG.speed || 0.8;
-            const p = videoEl.play();
-            if (p && typeof p.catch === 'function') p.catch(() => {});
-          }
-        };
-        document.addEventListener('touchstart', unlockMobilePlay, { passive: true, once: true });
-        document.addEventListener('click', unlockMobilePlay, { passive: true, once: true });
+        ['pointerdown', 'click', 'touchstart', 'keydown', 'wheel'].forEach(ev => {
+          document.addEventListener(ev, handleUserUnlock, { capture: true, passive: true });
+        });
         document.addEventListener('visibilitychange', syncVisibility);
 
         if (typeof MutationObserver !== 'undefined') {
