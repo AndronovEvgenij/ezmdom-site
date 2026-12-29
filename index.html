@@ -2526,6 +2526,102 @@
       }
     }
   </style>
+  <style id="ezm-v1130-forest-bg-css">
+    /* =====================================================================
+       МОДУЛЬ 18 (v11.30): ЖИВОЙ ВИДЕОФОН «ЛЕС В ТУМАНЕ» (РОЛИК № 3)
+       ТОЛЬКО НА ГЛАВНОЙ СТРАНИЦЕ • ПК И ТЕЛЕФОН РАЗДЕЛЬНО • БЕЗ ПЕРЕКРЫТИЯ UI
+       ===================================================================== */
+    html {
+      background: linear-gradient(135deg, #27292C 0%, #3F3B39 46%, #B45529 100%) !important;
+      background-attachment: fixed !important;
+    }
+
+    body {
+      position: relative !important;
+      z-index: 0 !important;
+      background: transparent !important;
+    }
+
+    #ezmForestVideoBg,
+    #ezmForestVideoBg * {
+      forced-color-adjust: none !important;
+      color-scheme: light only !important;
+      box-sizing: border-box !important;
+    }
+
+    #ezmForestVideoBg {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: -1 !important;
+      overflow: hidden !important;
+      pointer-events: none !important;
+      opacity: 0 !important;
+      transition: opacity 0.65s ease !important;
+      background: #101713 !important;
+    }
+
+    body.ezm-v1130-bg-visible #ezmForestVideoBg {
+      opacity: 1 !important;
+    }
+
+    #ezmForestVideoEl {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
+      filter: saturate(0.80) contrast(1.12) brightness(0.84) !important;
+    }
+
+    #ezmForestVideoOverlay {
+      position: absolute !important;
+      inset: 0 !important;
+      pointer-events: none !important;
+      background: linear-gradient(180deg, rgba(11, 18, 14, 0.58) 0%, rgba(11, 18, 14, 0.44) 48%, rgba(11, 18, 14, 0.66) 100%) !important;
+    }
+
+    /* Когда видео активно на главной — мягко приоткрываем тёмную шапку, чтобы сквозь неё дышал туманный лес */
+    body.ezm-v1130-bg-visible header {
+      background: rgba(20, 19, 17, 0.56) !important;
+      backdrop-filter: blur(6px) !important;
+      -webkit-backdrop-filter: blur(6px) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+    }
+
+    /* ТОЛЬКО ПК (>= 769px) */
+    @media (min-width: 769px) {
+      #ezmForestVideoBg {
+        width: 100vw !important;
+        height: 100vh !important;
+      }
+      #ezmForestVideoEl {
+        transform: scale(1.03) !important;
+      }
+    }
+
+    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
+    @media (max-width: 768px) {
+      #ezmForestVideoBg {
+        width: 100% !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+      }
+      #ezmForestVideoEl {
+        transform: scale(1.01) !important;
+      }
+      body.ezm-v1130-bg-visible header {
+        background: rgba(20, 19, 17, 0.64) !important;
+      }
+    }
+
+    /* При печати и генерации PDF видеофон полностью скрываем */
+    @media print {
+      #ezmForestVideoBg {
+        display: none !important;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -13590,6 +13686,142 @@
         document.addEventListener('DOMContentLoaded', boot);
       } else {
         boot();
+      }
+    })();
+  </script>
+
+  <script id="ezm-v1130-forest-bg-js">
+    /* ezm-v1130-forest-bg */
+    (function () {
+      const BG_CONFIG = {"clip":3,"grade":"cinema","dim":44,"speed":0.75};
+      const SOURCES = [
+        './forest.mp4',
+        'https://assets.mixkit.co/videos/5040/5040-720.mp4'
+      ];
+
+      let videoEl = null;
+      let bgWrap = null;
+      let srcIdx = 0;
+      let isReady = false;
+      let obs = null;
+      let checkTimer = null;
+
+      function isReducedMotion() {
+        try {
+          return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        } catch (e) { return false; }
+      }
+
+      /* Показываем видеофон ТОЛЬКО на главной/стартовой странице; внутри кабинетов и прайсов ставим паузу */
+      function shouldShowForestBg() {
+        if (!isReady || document.hidden) return false;
+        const modal = document.getElementById('priceModal');
+        if (modal && modal.offsetParent !== null && !modal.classList.contains('hidden')) return false;
+
+        const cabIds = ['#clientView', '#clientDash', '#clientPortal', '#staffView', '#staffPanel', '#staffDash', '#staffCabinet'];
+        for (let i = 0; i < cabIds.length; i++) {
+          const el = document.querySelector(cabIds[i]);
+          if (el && el.offsetParent !== null && !el.classList.contains('hidden')) return false;
+        }
+        const dirPanel = document.getElementById('ezmDirectorAnalyticsPanel');
+        if (dirPanel && dirPanel.offsetParent !== null) return false;
+
+        return true;
+      }
+
+      function syncVisibility() {
+        if (!videoEl || !document.body) return;
+        const show = shouldShowForestBg();
+        document.body.classList.toggle('ezm-v1130-bg-visible', show);
+        if (show) {
+          if (!isReducedMotion() && videoEl.paused) {
+            videoEl.playbackRate = BG_CONFIG.speed || 0.75;
+            videoEl.play().catch(() => {});
+          }
+        } else {
+          if (!videoEl.paused) {
+            try { videoEl.pause(); } catch (e) {}
+          }
+        }
+      }
+
+      function scheduleSync() {
+        clearTimeout(checkTimer);
+        checkTimer = setTimeout(syncVisibility, 90);
+      }
+
+      function tryNextSource() {
+        if (!videoEl) return;
+        if (srcIdx >= SOURCES.length) {
+          isReady = false;
+          if (document.body) document.body.classList.remove('ezm-v1130-bg-visible');
+          return;
+        }
+        const url = SOURCES[srcIdx++];
+        videoEl.src = url;
+        videoEl.load();
+      }
+
+      function mountForestBg() {
+        if (document.getElementById('ezmForestVideoBg') || !document.body) return;
+
+        bgWrap = document.createElement('div');
+        bgWrap.id = 'ezmForestVideoBg';
+        bgWrap.setAttribute('aria-hidden', 'true');
+
+        videoEl = document.createElement('video');
+        videoEl.id = 'ezmForestVideoEl';
+        videoEl.autoplay = true;
+        videoEl.muted = true;
+        videoEl.defaultMuted = true;
+        videoEl.loop = true;
+        videoEl.playsInline = true;
+        videoEl.setAttribute('muted', '');
+        videoEl.setAttribute('playsinline', '');
+        videoEl.setAttribute('webkit-playsinline', '');
+        videoEl.setAttribute('preload', 'auto');
+
+        const overlay = document.createElement('div');
+        overlay.id = 'ezmForestVideoOverlay';
+
+        bgWrap.appendChild(videoEl);
+        bgWrap.appendChild(overlay);
+        document.body.insertBefore(bgWrap, document.body.firstChild);
+
+        videoEl.addEventListener('loadeddata', () => {
+          isReady = true;
+          videoEl.playbackRate = BG_CONFIG.speed || 0.75;
+          syncVisibility();
+        });
+
+        videoEl.addEventListener('error', () => {
+          isReady = false;
+          tryNextSource();
+        });
+
+        /* На iOS в режиме экономии энергии видео запускается при первом касании экрана */
+        const unlockMobilePlay = () => {
+          if (videoEl && isReady && shouldShowForestBg() && videoEl.paused && !isReducedMotion()) {
+            videoEl.playbackRate = BG_CONFIG.speed || 0.75;
+            videoEl.play().catch(() => {});
+          }
+        };
+        document.addEventListener('touchstart', unlockMobilePlay, { passive: true, once: true });
+        document.addEventListener('click', unlockMobilePlay, { passive: true, once: true });
+        document.addEventListener('visibilitychange', syncVisibility);
+
+        if (typeof MutationObserver !== 'undefined') {
+          obs = new MutationObserver(scheduleSync);
+          obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
+        }
+
+        tryNextSource();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', mountForestBg);
+      } else {
+        mountForestBg();
       }
     })();
   </script>
