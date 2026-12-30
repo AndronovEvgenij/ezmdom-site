@@ -1990,92 +1990,6 @@
       }
     }
   </style>
-  <style id="ezm-v1128-header-email-css">
-    /* =====================================================================
-       МОДУЛЬ 16 (v11.28): ПЛАШКА ЭЛЕКТРОННОЙ ПОЧТЫ В ШАПКЕ САЙТА
-       (РЯДОМ С +7 (920) 069-91-11, MAX И @EZMDOM • ПК/МОБ РАЗДЕЛЬНО)
-       ===================================================================== */
-    #ezmHeaderEmailPill,
-    #ezmHeaderEmailPill * {
-      forced-color-adjust: none !important;
-      color-scheme: light only !important;
-      box-sizing: border-box !important;
-    }
-
-    #ezmHeaderEmailPill {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      border-radius: 9999px !important;
-      background: linear-gradient(135deg, rgba(168, 82, 46, 0.45) 0%, rgba(122, 54, 28, 0.55) 100%) !important;
-      border: 1px solid rgba(235, 169, 133, 0.72) !important;
-      box-shadow: 0 4px 14px rgba(154, 78, 46, 0.25) !important;
-      color: #FFF5EE !important;
-      -webkit-text-fill-color: #FFF5EE !important;
-      text-decoration: none !important;
-      font-weight: 800 !important;
-      line-height: 1 !important;
-      white-space: nowrap !important;
-      vertical-align: middle !important;
-      flex-shrink: 0 !important;
-      transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease !important;
-    }
-
-    #ezmHeaderEmailPill:hover {
-      filter: brightness(1.14) !important;
-      border-color: #F2BE54 !important;
-      transform: translateY(-1px) !important;
-    }
-
-    #ezmHeaderEmailPill svg {
-      flex-shrink: 0 !important;
-      display: block !important;
-      stroke: #FFD7BD !important;
-    }
-
-    #ezmHeaderEmailPill span {
-      color: #FFF5EE !important;
-      -webkit-text-fill-color: #FFF5EE !important;
-    }
-
-    /* ТОЛЬКО ПК (>= 769px) */
-    @media (min-width: 769px) {
-      #ezmHeaderEmailPill {
-        gap: 6px !important;
-        padding: 8px 13px !important;
-        font-size: 12px !important;
-      }
-      #ezmHeaderEmailPill svg {
-        width: 14px !important;
-        height: 14px !important;
-      }
-      .ezm-v1128-contact-row {
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        align-items: center !important;
-      }
-    }
-
-    /* ТОЛЬКО ТЕЛЕФОН (<= 768px) */
-    @media (max-width: 768px) {
-      #ezmHeaderEmailPill {
-        gap: 5px !important;
-        padding: 7px 11px !important;
-        font-size: 11px !important;
-        max-width: 100% !important;
-      }
-      #ezmHeaderEmailPill svg {
-        width: 13px !important;
-        height: 13px !important;
-      }
-      .ezm-v1128-contact-row {
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        align-items: center !important;
-        gap: 6px !important;
-      }
-    }
-  </style>
   <style id="ezm-v1129-codeword-analytics-css">
     /* ezm-v1135-cw-clean-css */
     #ezmCodewordBanner, #ezmCodewordBanner *, #ezmDirectorAnalyticsPanel, #ezmDirectorAnalyticsPanel * {
@@ -2421,332 +2335,313 @@
       .ezm-v1136-tsar-banner { height: 22px !important; max-width: 124px !important; }
     }
   </style>
-  <style id="ezm-v1133-brand-hero-css">
-    /* ezm-v1139-brand-herobanner */
-    .ezm-v1133-brand-hero,
-    .ezm-v1133-brand-hero *,
-    .ezm-v1133-partner-compact,
-    .ezm-v1133-partner-compact * {
-      forced-color-adjust: none !important;
-      color-scheme: light only !important;
-      box-sizing: border-box !important;
-    }
+  <!-- ezm-v1139-audit-q1 -->
 
-    .ezm-v1133-brand-hero {
-      position: relative !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      border-radius: 22px !important;
-      max-width: 100% !important;
-      text-align: left !important;
-      transition: transform 0.18s ease, box-shadow 0.18s ease !important;
-    }
-
-    .ezm-v1133-brand-hero:hover {
-      transform: translateY(-1px) !important;
-    }
-
-    /* Режим «Широкая плашка во всю шапку (фон + крупный логотип без повтора текста)» */
-    #app #brandLogoTrigger.ezm-v1133-st-hero_banner,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner {
-      position: relative !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      width: 100% !important;
-      max-width: 780px !important;
-      margin: 0 auto !important;
-      padding: 12px 18px !important;
-      gap: 0 !important;
-      border-radius: 22px !important;
-      border: 1.5px solid rgba(242, 190, 84, 0.58) !important;
-      background: #1B1613 !important;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.52) !important;
-      overflow: hidden !important;
-    }
-    #app #brandLogoTrigger.ezm-v1133-st-hero_banner::before,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner::before {
-      content: '' !important;
-      position: absolute !important;
-      inset: -20px !important;
-      background-image: var(--ezm-hero-bg, none) !important;
-      background-size: cover !important;
-      background-position: center !important;
-      filter: blur(20px) brightness(0.46) saturate(1.18) !important;
-      transform: scale(1.14) !important;
-      z-index: 0 !important;
-      pointer-events: none !important;
-    }
-    #app #brandLogoTrigger.ezm-v1133-st-hero_banner::after,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner::after {
-      content: '' !important;
-      position: absolute !important;
-      inset: 0 !important;
-      background: radial-gradient(ellipse at center, rgba(24, 18, 14, 0.06) 0%, rgba(16, 13, 11, 0.62) 100%) !important;
-      z-index: 1 !important;
-      pointer-events: none !important;
-    }
-    #app #brandLogoTrigger.ezm-v1133-st-hero_banner .ezm-v1133-brand-textcol,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner .ezm-v1133-brand-textcol {
+  <style id="ezm-v1146-minimal-header-css">
+    /* ЕЗМДОМ v11.46 — Полностью прозрачная шапка поверх живого видео леса */
+    #snowLayer, .garland-strip, #ezmHeaderDownArrow,
+    .ezm-v1127-mob-only-phone-wrap, .ezm-v1127-top-phone-row {
       display: none !important;
     }
-    #app #brandLogoTrigger.ezm-v1133-st-hero_banner .ezm-v1133-logo-icon,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner .ezm-v1133-logo-icon {
-      position: relative !important;
-      z-index: 2 !important;
-      width: auto !important;
-      min-width: 0 !important;
-      min-height: 0 !important;
-      max-height: none !important;
-      max-width: 100% !important;
-      object-fit: contain !important;
+    html body header.ezm-mh-header,
+    html body.ezm-v1133-bg-visible header.ezm-mh-header {
+      width: 100% !important;
       background: transparent !important;
-      border-radius: 14px !important;
+      background-color: transparent !important;
+      background-image: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
       border: none !important;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.58) !important;
+      border-bottom: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      padding: 22px 20px 10px !important;
+      margin: 0 !important;
+      box-sizing: border-box !important;
     }
-
-    /* Режим «Только крупный логотип» — убирает рамку, фон и дублирующий текст */
-    #app #brandLogoTrigger.ezm-v1133-st-logo_only,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only {
+    .ezm-mh-inner {
+      max-width: 1152px !important;
+      margin: 0 auto !important;
+      width: 100% !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: flex-start !important;
+      justify-content: space-between !important;
+      gap: 16px 28px !important;
+      flex-wrap: wrap !important;
+    }
+    .ezm-mh-left {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 12px !important;
+      min-width: 0 !important;
+      max-width: 720px !important;
+      flex: 1 1 auto !important;
+    }
+    #app #brandLogoTrigger, header #brandLogoTrigger, .ezm-mh-brand-trigger {
       background: transparent !important;
       background-color: transparent !important;
       border: none !important;
       box-shadow: none !important;
-      padding: 2px !important;
-      gap: 0 !important;
-      border-radius: 20px !important;
-      overflow: visible !important;
-      justify-content: center !important;
-    }
-    #app #brandLogoTrigger.ezm-v1133-st-logo_only .ezm-v1133-brand-textcol,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only .ezm-v1133-brand-textcol {
-      display: none !important;
-    }
-    #app #brandLogoTrigger.ezm-v1133-st-logo_only .ezm-v1133-logo-icon,
-    header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only .ezm-v1133-logo-icon {
-      width: auto !important;
-      min-width: 0 !important;
-      min-height: 0 !important;
-      max-height: none !important;
-      object-fit: contain !important;
-      background: transparent !important;
-      border-radius: 18px !important;
-      border: 2px solid rgba(242, 190, 84, 0.78) !important;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.52), 0 0 22px rgba(217, 130, 91, 0.28) !important;
-    }
-
-    .ezm-v1133-brand-hero.ezm-v1133-st-copper_gold {
-      background: linear-gradient(135deg, rgba(46, 28, 19, 0.96) 0%, rgba(132, 57, 26, 0.88) 54%, rgba(34, 22, 16, 0.97) 100%) !important;
-      border: 2px solid #F2BE54 !important;
-      box-shadow: 0 12px 34px rgba(180, 85, 41, 0.42), 0 0 0 1px rgba(255, 232, 179, 0.22) inset !important;
-    }
-    .ezm-v1133-st-copper_gold .ezm-v1133-word-ezm { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
-    .ezm-v1133-st-copper_gold .ezm-v1133-word-dom { color: #F7A072 !important; -webkit-text-fill-color: #F7A072 !important; }
-    .ezm-v1133-st-copper_gold .ezm-v1133-brand-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45) !important; }
-    .ezm-v1133-st-copper_gold .ezm-v1133-brand-slogan { color: #FCE7CE !important; -webkit-text-fill-color: #FCE7CE !important; }
-    .ezm-v1133-st-copper_gold .ezm-v1133-brand-sub {
-      background: rgba(20, 17, 15, 0.72) !important;
-      border: 1px solid rgba(242, 190, 84, 0.62) !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-    }
-    .ezm-v1133-st-copper_gold .ezm-v1133-tm { color: #F2BE54 !important; -webkit-text-fill-color: #F2BE54 !important; }
-
-    .ezm-v1133-brand-hero.ezm-v1133-st-dark_gold {
-      background: linear-gradient(135deg, #1E1B18 0%, #2E2822 55%, #171513 100%) !important;
-      border: 2px solid #F2BE54 !important;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58), 0 0 24px rgba(242, 190, 84, 0.24) !important;
-    }
-    .ezm-v1133-st-dark_gold .ezm-v1133-word-ezm { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
-    .ezm-v1133-st-dark_gold .ezm-v1133-word-dom { color: #E6936B !important; -webkit-text-fill-color: #E6936B !important; }
-    .ezm-v1133-st-dark_gold .ezm-v1133-brand-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
-    .ezm-v1133-st-dark_gold .ezm-v1133-brand-slogan { color: #E5D6C5 !important; -webkit-text-fill-color: #E5D6C5 !important; }
-    .ezm-v1133-st-dark_gold .ezm-v1133-brand-sub {
-      background: rgba(242, 190, 84, 0.14) !important;
-      border: 1px solid rgba(242, 190, 84, 0.55) !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-    }
-    .ezm-v1133-st-dark_gold .ezm-v1133-tm { color: #F2BE54 !important; -webkit-text-fill-color: #F2BE54 !important; }
-
-    .ezm-v1133-brand-hero.ezm-v1133-st-light_badge {
-      background: linear-gradient(135deg, #FFFDF9 0%, #FBF2E1 100%) !important;
-      border: 2px solid #D9825B !important;
-      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 0 26px rgba(242, 190, 84, 0.36) !important;
-    }
-    .ezm-v1133-st-light_badge .ezm-v1133-word-ezm { color: #181614 !important; -webkit-text-fill-color: #181614 !important; }
-    .ezm-v1133-st-light_badge .ezm-v1133-word-dom { color: #B3471E !important; -webkit-text-fill-color: #B3471E !important; }
-    .ezm-v1133-st-light_badge .ezm-v1133-brand-title { color: #181614 !important; -webkit-text-fill-color: #181614 !important; text-shadow: none !important; }
-    .ezm-v1133-st-light_badge .ezm-v1133-brand-slogan { color: #5C4634 !important; -webkit-text-fill-color: #5C4634 !important; }
-    .ezm-v1133-st-light_badge .ezm-v1133-brand-sub {
-      background: #181614 !important;
-      border: 1px solid #B3471E !important;
-      color: #FCE29C !important;
-      -webkit-text-fill-color: #FCE29C !important;
-    }
-    .ezm-v1133-st-light_badge .ezm-v1133-tm { color: #9A4E2E !important; -webkit-text-fill-color: #9A4E2E !important; }
-
-    .ezm-v1133-logo-wrap {
-      flex-shrink: 0 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      overflow: hidden !important;
-      border-radius: 15px !important;
-      border: 2px solid #F2BE54 !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42), 0 0 18px rgba(230, 147, 107, 0.4) !important;
+      border-radius: 0 !important;
       padding: 0 !important;
-      background: #424242 !important;
+      margin: 0 !important;
+      display: inline-flex !important;
+      align-items: flex-start !important;
+      justify-content: flex-start !important;
+      gap: 14px !important;
+      text-align: left !important;
+      cursor: pointer !important;
+      user-select: none !important;
+      max-width: 100% !important;
+      overflow: visible !important;
     }
-    .ezm-v1133-logo-icon {
-      display: block !important;
+    #app #brandLogoTrigger svg.ezm-min-house-svg,
+    header #brandLogoTrigger svg.ezm-min-house-svg {
+      width: 56px !important;
+      height: 56px !important;
+      min-width: 56px !important;
+      min-height: 56px !important;
+      max-width: 56px !important;
+      max-height: 56px !important;
       flex-shrink: 0 !important;
-      border-radius: 13px !important;
-      object-fit: cover !important;
-      filter: none !important;
+      display: block !important;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.62)) !important;
     }
-    .ezm-v1133-brand-hero > .ezm-v1133-logo-icon {
-      border: 2px solid #F2BE54 !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42), 0 0 18px rgba(230, 147, 107, 0.4) !important;
+    #app #brandLogoTrigger svg.ezm-min-house-sm,
+    header #brandLogoTrigger svg.ezm-min-house-sm {
+      width: 40px !important;
+      height: 40px !important;
+      min-width: 40px !important;
+      min-height: 40px !important;
+      max-width: 40px !important;
+      max-height: 40px !important;
     }
-
-    .ezm-v1133-brand-textcol {
+    .ezm-mh-brand-texts {
       display: flex !important;
       flex-direction: column !important;
       align-items: flex-start !important;
-      justify-content: center !important;
+      gap: 2px !important;
       min-width: 0 !important;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85) !important;
     }
-    .ezm-v1133-brand-title {
+    .ezm-mh-title-line {
+      display: flex !important;
+      align-items: baseline !important;
+      flex-wrap: wrap !important;
+      gap: 4px 12px !important;
+      line-height: 1.08 !important;
+    }
+    .ezm-mh-word {
+      font-size: 28px !important;
       font-weight: 900 !important;
-      line-height: 1 !important;
-      letter-spacing: 0.04em !important;
-      white-space: nowrap !important;
+      letter-spacing: 0.06em !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
     }
-    .ezm-v1133-tm {
-      font-weight: 800 !important;
-      vertical-align: super !important;
-      margin-left: 2px !important;
-    }
-    .ezm-v1133-brand-slogan {
+    .ezm-mh-brand-compact .ezm-mh-word { font-size: 19px !important; }
+    .ezm-mh-slogan {
+      font-size: 14px !important;
       font-weight: 700 !important;
-      line-height: 1.2 !important;
+      color: #F0B084 !important;
+      -webkit-text-fill-color: #F0B084 !important;
+      letter-spacing: 0.01em !important;
+    }
+    .ezm-mh-brand-compact .ezm-mh-slogan { font-size: 11.5px !important; }
+    .ezm-mh-sub {
+      font-size: 10.5px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.13em !important;
+      text-transform: uppercase !important;
+      color: #DCE2DE !important;
+      -webkit-text-fill-color: #DCE2DE !important;
+      margin-top: 2px !important;
+    }
+    .ezm-mh-brand-compact .ezm-mh-sub { font-size: 9px !important; letter-spacing: 0.10em !important; }
+    .ezm-mh-tagline {
+      font-size: 13px !important;
+      font-weight: 500 !important;
+      color: #F3F6F4 !important;
+      -webkit-text-fill-color: #F3F6F4 !important;
+      line-height: 1.42 !important;
       margin-top: 4px !important;
     }
-    .ezm-v1133-brand-sub {
-      display: inline-block !important;
-      border-radius: 9999px !important;
-      font-weight: 800 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-      line-height: 1.15 !important;
+    .ezm-mh-contacts {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      gap: 8px 16px !important;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.88) !important;
+    }
+    #app header.ezm-mh-header a.ezm-mh-contact {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 4px 0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      color: #F1F4F2 !important;
+      -webkit-text-fill-color: #F1F4F2 !important;
+      text-decoration: none !important;
+      font-size: 12.5px !important;
+      font-weight: 600 !important;
+      line-height: 1.25 !important;
       white-space: nowrap !important;
-      max-width: 100% !important;
-      overflow: hidden !important;
-      text-overflow: ellipsis !important;
-    }
-
-    .ezm-v1133-partner-compact {
-      background: rgba(255, 255, 255, 0.05) !important;
-      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      animation: none !important;
       box-shadow: none !important;
-      opacity: 0.88 !important;
+      transition: opacity 0.15s ease !important;
+    }
+    #app header.ezm-mh-header a.ezm-mh-contact:hover { opacity: 0.82 !important; }
+    #app header.ezm-mh-header a.ezm-mh-contact-phone {
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      font-weight: 800 !important;
+      font-variant-numeric: tabular-nums !important;
+    }
+    #app header.ezm-mh-header a.ezm-mh-contact svg {
+      width: 14px !important;
+      height: 14px !important;
+      min-width: 14px !important;
+      min-height: 14px !important;
+      flex-shrink: 0 !important;
+      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.65)) !important;
+    }
+    #app header.ezm-mh-header button.ezm-mh-calc-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 5px 12px !important;
       border-radius: 9999px !important;
-      transition: opacity 0.16s ease !important;
+      background: rgba(196, 113, 63, 0.30) !important;
+      border: 1px solid rgba(240, 176, 132, 0.68) !important;
+      color: #FFF5EE !important;
+      -webkit-text-fill-color: #FFF5EE !important;
+      font-size: 12px !important;
+      font-weight: 700 !important;
+      line-height: 1.2 !important;
+      cursor: pointer !important;
+      white-space: nowrap !important;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+      transition: background 0.15s ease, border-color 0.15s ease !important;
     }
-    .ezm-v1133-partner-compact:hover { opacity: 1 !important; }
-    .ezm-v1133-partner-arrow {
-      opacity: 0.55 !important;
-      margin-top: -2px !important;
-      margin-bottom: -2px !important;
-      transform: scale(0.78) !important;
+    #app header.ezm-mh-header button.ezm-mh-calc-btn:hover {
+      background: rgba(196, 113, 63, 0.48) !important;
+      border-color: #F2BE54 !important;
     }
-
-    @media (min-width: 769px) {
-      #app #brandLogoTrigger.ezm-v1133-st-hero_banner.ezm-v1133-sz-flagship .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner.ezm-v1133-sz-flagship .ezm-v1133-logo-icon {
-        height: 260px !important;
-      }
-      #app #brandLogoTrigger.ezm-v1133-st-hero_banner.ezm-v1133-sz-large .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner.ezm-v1133-sz-large .ezm-v1133-logo-icon {
-        height: 205px !important;
-      }
-      #app #brandLogoTrigger.ezm-v1133-st-logo_only.ezm-v1133-sz-flagship .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only.ezm-v1133-sz-flagship .ezm-v1133-logo-icon {
-        height: 250px !important;
-        max-width: 420px !important;
-      }
-      #app #brandLogoTrigger.ezm-v1133-st-logo_only.ezm-v1133-sz-large .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only.ezm-v1133-sz-large .ezm-v1133-logo-icon {
-        height: 195px !important;
-        max-width: 340px !important;
-      }
-
-      .ezm-v1133-brand-hero.ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) { gap: 16px !important; padding: 14px 28px 14px 18px !important; }
-      .ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-wrap, .ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-icon { width: 68px !important; height: 68px !important; min-width: 68px !important; min-height: 68px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-title { font-size: 34px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-tm { font-size: 13px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-slogan { font-size: 13.5px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-sub { margin-top: 6px !important; padding: 3px 10px !important; font-size: 10px !important; }
-
-      .ezm-v1133-brand-hero.ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) { gap: 13px !important; padding: 11px 22px 11px 14px !important; }
-      .ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-wrap, .ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-icon { width: 56px !important; height: 56px !important; min-width: 56px !important; min-height: 56px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-title { font-size: 27px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-tm { font-size: 11px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-slogan { font-size: 12px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-sub { margin-top: 5px !important; padding: 2.5px 9px !important; font-size: 9.5px !important; }
-
-      .ezm-v1133-partner-compact { padding: 5px 14px !important; gap: 8px !important; }
-      .ezm-v1133-partner-compact .ezm-v1133-partner-icon:not(.ezm-v1136-tsar-banner) { width: 24px !important; height: 24px !important; min-width: 24px !important; min-height: 24px !important; }
-      .ezm-v1133-partner-compact * { font-size: 11px !important; line-height: 1.2 !important; }
+    #app .ezm-partner-badge.ezm-mh-partner {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      padding: 4px 0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      text-align: left !important;
+      flex-shrink: 0 !important;
+      align-self: flex-start !important;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85) !important;
     }
-
+    #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock,
+    #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock svg,
+    #app .ezm-partner-badge.ezm-mh-partner img {
+      width: 28px !important;
+      height: 28px !important;
+      min-width: 28px !important;
+      min-height: 28px !important;
+      max-width: 28px !important;
+      max-height: 28px !important;
+      border-radius: 9999px !important;
+      background: transparent !important;
+      background-color: transparent !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+      flex-shrink: 0 !important;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55)) !important;
+    }
+    .ezm-mh-partner-kicker {
+      font-size: 9px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.11em !important;
+      text-transform: uppercase !important;
+      color: #CBD3CE !important;
+      -webkit-text-fill-color: #CBD3CE !important;
+      line-height: 1.2 !important;
+    }
+    .ezm-mh-partner-name {
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      margin-top: 1px !important;
+      line-height: 1.2 !important;
+    }
+    .ezm-mh-partner-gold {
+      color: #F2C062 !important;
+      -webkit-text-fill-color: #F2C062 !important;
+    }
+    .ezm-mh-cabinet-brands {
+      display: flex !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 12px 18px !important;
+    }
+    .ezm-v1127-phone-blink, .ezm-v1127-phone-ico, .ezm-v1127-phone-dot {
+      animation: none !important;
+    }
     @media (max-width: 768px) {
-      #app #brandLogoTrigger.ezm-v1133-st-hero_banner,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner {
-        padding: 10px 12px !important;
-        border-radius: 18px !important;
+      html body header.ezm-mh-header,
+      html body.ezm-v1133-bg-visible header.ezm-mh-header {
+        padding: 16px 14px 8px !important;
       }
-      #app #brandLogoTrigger.ezm-v1133-st-hero_banner.ezm-v1133-sz-flagship .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner.ezm-v1133-sz-flagship .ezm-v1133-logo-icon {
-        height: 210px !important;
+      .ezm-mh-inner {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 12px !important;
       }
-      #app #brandLogoTrigger.ezm-v1133-st-hero_banner.ezm-v1133-sz-large .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-hero_banner.ezm-v1133-sz-large .ezm-v1133-logo-icon {
-        height: 168px !important;
+      .ezm-mh-left {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: none !important;
+        gap: 10px !important;
       }
-      #app #brandLogoTrigger.ezm-v1133-st-logo_only.ezm-v1133-sz-flagship .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only.ezm-v1133-sz-flagship .ezm-v1133-logo-icon {
-        height: 205px !important;
-        max-width: 88vw !important;
+      #app #brandLogoTrigger svg.ezm-min-house-svg,
+      header #brandLogoTrigger svg.ezm-min-house-svg {
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 44px !important;
+        min-height: 44px !important;
+        max-width: 44px !important;
+        max-height: 44px !important;
       }
-      #app #brandLogoTrigger.ezm-v1133-st-logo_only.ezm-v1133-sz-large .ezm-v1133-logo-icon,
-      header .ezm-v1133-brand-hero.ezm-v1133-st-logo_only.ezm-v1133-sz-large .ezm-v1133-logo-icon {
-        height: 164px !important;
-        max-width: 80vw !important;
+      .ezm-mh-word { font-size: 22px !important; }
+      .ezm-mh-slogan { font-size: 12.5px !important; }
+      .ezm-mh-sub { font-size: 9.5px !important; letter-spacing: 0.09em !important; }
+      .ezm-mh-tagline { font-size: 12px !important; }
+      .ezm-mh-contacts { gap: 6px 12px !important; }
+      #app header.ezm-mh-header a.ezm-mh-contact { font-size: 11.5px !important; }
+      #app header.ezm-mh-header button.ezm-mh-calc-btn { font-size: 11.5px !important; padding: 5px 10px !important; }
+      #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock,
+      #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock svg,
+      #app .ezm-partner-badge.ezm-mh-partner img {
+        width: 24px !important;
+        height: 24px !important;
+        min-width: 24px !important;
+        min-height: 24px !important;
+        max-width: 24px !important;
+        max-height: 24px !important;
       }
-
-      .ezm-v1133-brand-hero.ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) { gap: 12px !important; padding: 11px 16px 11px 12px !important; border-radius: 18px !important; }
-      .ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-wrap, .ezm-v1133-sz-flagship:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-icon { width: 54px !important; height: 54px !important; min-width: 54px !important; min-height: 54px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-title { font-size: 25px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-tm { font-size: 10px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-slogan { font-size: 11.5px !important; }
-      .ezm-v1133-sz-flagship .ezm-v1133-brand-sub { margin-top: 5px !important; padding: 2px 8px !important; font-size: 8.5px !important; }
-
-      .ezm-v1133-brand-hero.ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) { gap: 10px !important; padding: 9px 14px 9px 11px !important; border-radius: 16px !important; }
-      .ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-wrap, .ezm-v1133-sz-large:not(.ezm-v1133-st-logo_only):not(.ezm-v1133-st-hero_banner) .ezm-v1133-logo-icon { width: 46px !important; height: 46px !important; min-width: 46px !important; min-height: 46px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-title { font-size: 22px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-tm { font-size: 9.5px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-slogan { font-size: 11px !important; }
-      .ezm-v1133-sz-large .ezm-v1133-brand-sub { margin-top: 4px !important; padding: 2px 7px !important; font-size: 8px !important; }
-
-      .ezm-v1133-partner-compact { padding: 4px 11px !important; gap: 6px !important; }
-      .ezm-v1133-partner-compact .ezm-v1133-partner-icon:not(.ezm-v1136-tsar-banner) { width: 20px !important; height: 20px !important; min-width: 20px !important; min-height: 20px !important; }
-      .ezm-v1133-partner-compact * { font-size: 10px !important; line-height: 1.15 !important; }
+      .ezm-mh-partner-kicker { font-size: 8.5px !important; }
+      .ezm-mh-partner-name { font-size: 12px !important; }
     }
   </style>
-  <!-- ezm-v1139-audit-q1 -->
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -3024,63 +2919,11 @@
     let _logoSvgUid = 0;
 
     // Фирменный логотип ЕЗМДОМ (графитовая фактура, медные лепестки, жирный знак «ЕЗМДОМ»)
-    function renderEzmLogoSvg(pxSize = 36, className = '') {
-      const uid = ++_logoSvgUid;
-      const clsAttr = className ? `class="${className}"` : `width="${pxSize}" height="${pxSize}" style="display:block;border-radius:8px;flex-shrink:0;"`;
+    function renderEzmLogoSvg(pxSize = 48, className = '') {
+      const clsAttr = className ? `class="${className}"` : `width="${pxSize}" height="${pxSize}" style="display:block;flex-shrink:0;"`;
       return `
-        <svg viewBox="0 0 120 120" ${clsAttr} xmlns="http://www.w3.org/2000/svg" aria-label="Логотип ЕЗМДОМ">
-          <defs>
-            <linearGradient id="ezmWingL_${uid}" x1="15%" y1="10%" x2="85%" y2="90%">
-              <stop offset="0%" stop-color="#E5A27D"/>
-              <stop offset="55%" stop-color="#B96543"/>
-              <stop offset="100%" stop-color="#6F281A"/>
-            </linearGradient>
-            <linearGradient id="ezmPillar_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#C97350"/>
-              <stop offset="55%" stop-color="#9B462B"/>
-              <stop offset="100%" stop-color="#5E1F13"/>
-            </linearGradient>
-            <linearGradient id="ezmSwoosh_${uid}" x1="25%" y1="10%" x2="90%" y2="95%">
-              <stop offset="0%" stop-color="#E7A884"/>
-              <stop offset="52%" stop-color="#C36E4A"/>
-              <stop offset="100%" stop-color="#7B311F"/>
-            </linearGradient>
-            <linearGradient id="ezmSlateL_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#7A7A7A"/>
-              <stop offset="50%" stop-color="#555555"/>
-              <stop offset="100%" stop-color="#353535"/>
-            </linearGradient>
-            <linearGradient id="ezmSlateR_${uid}" x1="100%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#8A8A8A"/>
-              <stop offset="50%" stop-color="#5C5C5C"/>
-              <stop offset="100%" stop-color="#383838"/>
-            </linearGradient>
-            <clipPath id="ezmClipL_${uid}">
-              <polygon points="22,47 68,92 23,113"/>
-            </clipPath>
-            <clipPath id="ezmClipR_${uid}">
-              <polygon points="56,48 111,22 111,86 72,94"/>
-            </clipPath>
-          </defs>
-          <rect width="120" height="120" rx="22" fill="#424242"/>
-          <polygon points="5,78 26,56 32,96" fill="#525252" opacity="0.9"/>
-          <polygon points="56,48 111,22 111,86 72,94" fill="url(#ezmSlateR_${uid})"/>
-          <g clip-path="url(#ezmClipR_${uid})" stroke="#262626" stroke-width="1.4" opacity="0.55">
-            <path d="M62,48 L96,26 M74,36 L108,52 M84,28 L104,78 M68,66 L112,38 M78,84 L110,64 M92,32 L76,72"/>
-            <path d="M66,54 L94,42 M88,46 L114,72 M72,76 L104,88" stroke="#9B9B9B" stroke-width="1.1"/>
-          </g>
-          <polygon points="104,54 118,74 96,86" fill="#5C5C5C" opacity="0.85"/>
-          <path d="M19,37 C42,30 58,42 62,58 L62,88 C45,84 28,74 19,88 Z" fill="url(#ezmWingL_${uid})"/>
-          <path d="M39,28 C47,36 55,42 61,48 C56,40 48,33 41,26 Z" fill="#D98B66"/>
-          <polygon points="22,47 68,92 23,113" fill="url(#ezmSlateL_${uid})"/>
-          <g clip-path="url(#ezmClipL_${uid})" stroke="#242424" stroke-width="1.4" opacity="0.55">
-            <path d="M22,58 L52,82 M24,74 L58,96 M22,90 L46,108 M34,54 L26,104 M44,68 L36,110"/>
-            <path d="M26,64 L44,88 M24,82 L50,92 M32,96 L56,90" stroke="#9A9A9A" stroke-width="1.1"/>
-          </g>
-          <path d="M13,92 L20,99" stroke="#B96543" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M61,28 C78,30 90,46 89,70 C88,92 76,104 61,106 Z" fill="url(#ezmPillar_${uid})"/>
-          <path d="M80,38 C64,52 62,76 74,92 C86,106 102,107 111,102 L111,76 C100,90 86,90 79,82 C92,84 104,74 108,58 C100,70 88,73 80,68 C90,62 93,49 80,38 Z" fill="url(#ezmSwoosh_${uid})"/>
-          <text x="60" y="74" text-anchor="middle" font-family="Inter, Arial Black, Arial, sans-serif" font-weight="900" font-size="18.5" fill="#080808" stroke="#080808" stroke-width="0.6" letter-spacing="0.2">ЕЗМДОМ</text>
+        <svg viewBox="0 0 100 100" ${clsAttr} fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип ЕЗМДОМ">
+          <path d="M84 44 L50 12 L16 44 V86 H84 M16 56 H84" stroke="#C4713F" stroke-width="8.5" stroke-linecap="square" stroke-linejoin="miter"/>
         </svg>
       `;
     }
@@ -3169,29 +3012,11 @@
     }
 
     function renderFestiveGarland() {
-      const classes = ['gold', 'pine', 'copper', 'warm'];
-      let bulbs = '';
-      for (let i = 0; i < 28; i++) {
-        bulbs += `<span class="garland-bulb ${classes[i % classes.length]}"></span>`;
-      }
-      return `<div class="garland-strip" aria-hidden="true">${bulbs}</div>`;
+      return '';
     }
 
     function initSnowfall() {
-      const layer = document.getElementById('snowLayer');
-      if (!layer || layer.dataset.ready) return;
-      layer.dataset.ready = '1';
-      const flakes = ['❄', '•', '✦', '•', '❄'];
-      for (let i = 0; i < 22; i++) {
-        const span = document.createElement('span');
-        span.className = 'snowflake';
-        span.textContent = flakes[i % flakes.length];
-        span.style.left = `${(i * 4.7 + (i % 3) * 1.9) % 100}%`;
-        span.style.fontSize = `${8 + (i % 4) * 3.5}px`;
-        span.style.animationDuration = `${9 + (i % 5) * 3.2}s`;
-        span.style.animationDelay = `${-(i * 0.9)}s`;
-        layer.appendChild(span);
-      }
+      return;
     }
 
     const ICON_PHONE = `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
@@ -3201,20 +3026,22 @@
 
     function renderBrandLogos() {
       return `
-        <div class="flex items-center gap-2.5 flex-wrap">
-          <div id="brandLogoTrigger" class="flex items-center gap-2.5 px-3 py-1.5 rounded-2xl border border-[#7A543B]/60 bg-[#262320] cursor-pointer select-none" title="Служебный вход (5 кликов)">
-            ${renderEzmLogoSvg(36, 'w-9 h-9 rounded-xl shrink-0')}
-            <div class="leading-tight">
-              <div class="text-sm font-black tracking-tight"><span class="text-white">ЕЗМ</span><span class="text-[#D9825B]">ДОМ</span></div>
-              <div class="text-[10px] text-[#C8967B] font-medium">Говорим на деревянном</div>
+        <div class="ezm-mh-cabinet-brands">
+          <div id="brandLogoTrigger" class="ezm-mh-brand-trigger ezm-mh-brand-compact" title="Служебный вход (5 кликов)">
+            ${renderEzmLogoSvg(40, 'ezm-min-house-svg ezm-min-house-sm')}
+            <div class="ezm-mh-brand-texts">
+              <div class="ezm-mh-title-line">
+                <span class="ezm-mh-word">ЕЗМДОМ</span>
+                <span class="ezm-mh-slogan">Говорим на деревянном</span>
+              </div>
+              <div class="ezm-mh-sub">КЛИЕНТСКИЙ ПОРТАЛ • ПИЛОМАТЕРИАЛЫ</div>
             </div>
           </div>
-          <span class="text-[#7B746C] text-xs font-bold">×</span>
-          <div class="ezm-partner-badge flex items-center gap-2.5 px-3 py-1.5 rounded-2xl border border-[#A87E34]/70 bg-[#262320] select-none">
-            <span class="ezm-logo-lock">${renderTsarLogo('w-9 h-9')}</span>
+          <div class="ezm-partner-badge ezm-mh-partner">
+            <span class="ezm-logo-lock">${renderTsarLogo('w-7 h-7')}</span>
             <div class="leading-tight">
-              <div class="text-[9px] uppercase tracking-wider text-[#C8967B] font-bold">Производственный партнёр</div>
-              <div class="text-xs font-extrabold"><span class="text-[#E0A94A]">ЦАРЬ</span><span class="text-white">-ДЕРЕВО • г. Шарья</span></div>
+              <div class="ezm-mh-partner-kicker">Производственный партнёр</div>
+              <div class="ezm-mh-partner-name"><span class="ezm-mh-partner-gold">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
             </div>
           </div>
         </div>
@@ -4605,27 +4432,53 @@
 
     function renderLanding() {
       return `
-        <header class="bg-[#181614] border-b border-white/10 px-4 sm:px-6 py-3.5 relative z-20">
-          <div class="max-w-6xl mx-auto w-full flex items-center justify-between gap-3 flex-wrap">
-            ${renderBrandLogos()}
-            <div class="hidden md:flex items-center gap-2 text-xs font-bold text-[#E6DDD2]">
-              <span class="px-3 py-1.5 rounded-xl bg-emerald-950/80 border border-emerald-500/40 text-emerald-100">🎄 С наступающим 2027 годом!</span>
-              <a href="tel:+79200699111" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 transition">
-                ${ICON_PHONE}
-                <span>+7 (920) 069-91-11</span>
-              </a>
-              <a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-900/60 hover:bg-indigo-800/70 border border-indigo-400/50 text-indigo-100 transition">
-                ${ICON_MAX}
-                <span>MAX</span>
-              </a>
-              <a href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-900/60 hover:bg-sky-800/70 border border-sky-500/40 text-sky-100 transition">
-                ${ICON_TELEGRAM}
-                <span>@EZMDOM</span>
-              </a>
+        <header class="ezm-mh-header relative z-20">
+          <div class="ezm-mh-inner">
+            <div class="ezm-mh-left">
+              <div id="brandLogoTrigger" class="ezm-mh-brand-trigger" title="Служебный вход (5 кликов)">
+                ${renderEzmLogoSvg(56, 'ezm-min-house-svg')}
+                <div class="ezm-mh-brand-texts">
+                  <div class="ezm-mh-title-line">
+                    <span class="ezm-mh-word">ЕЗМДОМ</span>
+                    <span class="ezm-mh-slogan">Говорим на деревянном</span>
+                  </div>
+                  <div class="ezm-mh-sub">КЛИЕНТСКИЙ ПОРТАЛ • ПИЛОМАТЕРИАЛЫ</div>
+                  <div class="ezm-mh-tagline">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки в калькуляторе без входа в кабинет</div>
+                </div>
+              </div>
+
+              <nav class="ezm-mh-contacts" aria-label="Контакты и калькулятор">
+                <a href="tel:+79200699111" class="ezm-mh-contact ezm-mh-contact-phone">
+                  ${ICON_PHONE}
+                  <span>+7 (920) 069-91-11</span>
+                </a>
+                <a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="ezm-mh-contact">
+                  ${ICON_MAX}
+                  <span>MAX</span>
+                </a>
+                <a href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" class="ezm-mh-contact">
+                  ${ICON_TELEGRAM}
+                  <span>@EZMDOM</span>
+                </a>
+                <a href="mailto:pro@evgenij-andronov.ru" class="ezm-mh-contact">
+                  ${ICON_MAIL}
+                  <span>pro@evgenij-andronov.ru</span>
+                </a>
+                <button type="button" onclick="window.ezmOpenPublicCalc && window.ezmOpenPublicCalc()" class="ezm-mh-calc-btn">
+                  <span>🧮 Калькулятор заявки</span>
+                </button>
+              </nav>
+            </div>
+
+            <div class="ezm-partner-badge ezm-mh-partner">
+              <span class="ezm-logo-lock">${renderTsarLogo('w-7 h-7')}</span>
+              <div class="leading-tight">
+                <div class="ezm-mh-partner-kicker">Производственный партнёр</div>
+                <div class="ezm-mh-partner-name"><span class="ezm-mh-partner-gold">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
+              </div>
             </div>
           </div>
         </header>
-        ${renderFestiveGarland()}
 
         <main class="max-w-6xl mx-auto w-full px-3 sm:px-6 py-4 sm:py-7 relative z-10">
           <div class="bg-[#F6F0E8]/95 backdrop-blur-md rounded-3xl shadow-2xl border border-white/40 p-5 sm:p-8 lg:p-10 space-y-6">
@@ -6153,7 +6006,7 @@
             <div class="flex items-center gap-2 flex-wrap">
               ${staffUser ? `<span id="cloudSyncBadge" class="px-2.5 py-1 rounded-full ${state.syncStatus === 'saving' ? 'bg-amber-500/20 border border-amber-400/50 text-amber-200' : (state.syncStatus === 'error' ? 'bg-red-500/20 border border-red-400/50 text-red-200' : 'bg-emerald-900/60 border border-emerald-500/40 text-emerald-200')} text-[11px] font-bold">${state.syncStatus === 'saving' ? '⏳ Сохранение...' : (state.syncStatus === 'error' ? '⚠ Ошибка связи' : '☁ Облако: ОК')}</span>` : ''}
               ${staffUser ? `<button id="btnRefreshCloud" type="button" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold transition cursor-pointer" title="Загрузить свежие данные из Google Таблицы">🔄 Обновить</button>` : ''}
-              ${staffUser ? `<span class="px-3 py-1.5 rounded-full ${staffUser.role === 'director' ? 'bg-[#D99B52] text-[#1F1D1A]' : 'bg-white/15 text-white'} text-xs font-extrabold">${staffUser.role === 'director' ? '★' : '👤'} ${escapeHtml(staffUser.name)}</span>` : `<span class="px-3 py-1.5 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-100 text-xs font-bold">🎄 С Новым 2027 годом!</span>`}
+              ${staffUser ? `<span class="px-3 py-1.5 rounded-full ${staffUser.role === 'director' ? 'bg-[#D99B52] text-[#1F1D1A]' : 'bg-white/15 text-white'} text-xs font-extrabold">${staffUser.role === 'director' ? '★' : '👤'} ${escapeHtml(staffUser.name)}</span>` : ``}
               ${order ? `<span class="px-3 py-1.5 rounded-full bg-white/10 text-white text-xs font-bold">${escapeHtml(order.contract)}</span>` : ''}
               ${order ? `<span class="px-3 py-1.5 rounded-full bg-[#9A4E2E] text-white text-xs font-bold">${escapeHtml(order.code)}</span>` : ''}
               <button id="btnLogout" type="button" class="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition cursor-pointer">Выйти</button>
@@ -9396,7 +9249,7 @@
       function lockBrandSvgSize(root, px) {
         if (!root) return;
         const size = String(px || 36) + 'px';
-        root.querySelectorAll('#brandLogoTrigger svg, .ezm-partner-badge svg, a[href*="tsarderevo.com"] svg').forEach(svg => {
+        root.querySelectorAll('.ezm-partner-badge svg, a[href*="tsarderevo.com"] svg').forEach(svg => {
           svg.style.setProperty('width', size, 'important');
           svg.style.setProperty('height', size, 'important');
           svg.style.setProperty('min-width', size, 'important');
@@ -9893,7 +9746,7 @@
       }
 
       /* ---------- ШАПКА, НОВОГОДНИЙ БАННЕР, ГЛАВНАЯ И НИЗ ---------- */
-      function patchHeaderCentered(app) {
+      function patchHeaderCentered(app) { return;
         const trigger = app.querySelector('#brandLogoTrigger');
         const tsarLink = app.querySelector('header .ezm-partner-badge') || app.querySelector('header a[href*="tsarderevo.com"]') || app.querySelector('.ezm-partner-badge') || app.querySelector('a[href*="tsarderevo.com"]');
         if (!trigger || !tsarLink) return;
@@ -10010,10 +9863,10 @@
         };
 
         let contactCard = null;
-        const emailLink = app.querySelector('a[href*="pro@evgenij-andronov.ru"]');
+        const emailLink = (mainCard ? mainCard.querySelector('a[href*="pro@evgenij-andronov.ru"]') : app.querySelector('main a[href*="pro@evgenij-andronov.ru"]'));
         if (emailLink) {
           let cur = emailLink.parentElement;
-          while (cur && cur !== app && cur !== mainCard) {
+          while (cur && cur !== app && cur !== mainCard && cur.tagName !== 'HEADER') {
             const t = cur.textContent || '';
             const hasFooterText = t.includes('Производство:') || t.includes('г. Шарья');
             const tooBig = t.includes('Открыть мой договор')
@@ -10099,7 +9952,7 @@
         if (rowFips) {
           let legalCard = null;
           let cur = rowFips.parentElement;
-          while (cur && cur !== app && cur !== mainCard) {
+          while (cur && cur !== app && cur !== mainCard && cur.tagName !== 'HEADER') {
             const t = cur.textContent || '';
             const tooBig = t.includes('Открыть мой договор')
               || t.includes('Производство: г. Шарья')
@@ -11059,6 +10912,7 @@
         document.documentElement.classList.remove('modal-open');
       }
 
+      window.ezmOpenPublicCalc = openClientCalcModal;
       function openClientCalcModal() {
         let modal = document.getElementById('ezmClientCalcModal');
         if (!modal) {
@@ -12827,7 +12681,7 @@
        * Если ссылка tel: уже есть в шапке — подсвечивает её на месте;
        * если нет — добавляет аккуратную плашку телефона внутрь шапки.
        */
-      function enhanceTopPhone() {
+      function enhanceTopPhone() { return;
         const headers = Array.from(document.querySelectorAll('header'));
         if (!headers.length) return;
 
@@ -13005,130 +12859,6 @@
         applyAll();
         if (typeof MutationObserver !== 'undefined') {
           obs = new MutationObserver(() => scheduleApply(90));
-          obs.observe(document.body, { childList: true, subtree: true });
-        }
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
-    })();
-  </script>
-
-  <script id="ezm-v1128-header-email-js">
-    /* ezm-v1128-header-email */
-    (function () {
-      const EMAIL_ADDR = "pro@evgenij-andronov.ru";
-      let busy = false;
-      let obs = null;
-      let timer = null;
-
-      function isExcluded(el) {
-        if (!el) return true;
-        return Boolean(el.closest('footer, #priceModal, [role="dialog"], #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel'));
-      }
-
-      function pickHeaderContactAnchor() {
-        const selectors = [
-          'a[href*="t.me/EZMDOM" i]',
-          'a[href*="t.me/" i]',
-          'a[href*="max.ru" i]',
-          'a[href^="tel:" i]'
-        ];
-
-        for (let i = 0; i < selectors.length; i++) {
-          const all = Array.from(document.querySelectorAll(selectors[i]))
-            .filter(a => !isExcluded(a));
-          if (!all.length) continue;
-
-          const inHeader = all.filter(a => a.closest('header'));
-          const pool = inHeader.length ? inHeader : all;
-          const visible = pool.filter(a => a.offsetParent !== null);
-          const list = visible.length ? visible : pool;
-
-          list.sort((a, b) => {
-            const ta = a.getBoundingClientRect ? a.getBoundingClientRect().top : 0;
-            const tb = b.getBoundingClientRect ? b.getBoundingClientRect().top : 0;
-            return ta - tb;
-          });
-          return list[0];
-        }
-        return null;
-      }
-
-      function buildEmailPill() {
-        const a = document.createElement('a');
-        a.id = 'ezmHeaderEmailPill';
-        a.href = 'mailto:' + EMAIL_ADDR;
-        a.title = 'Написать на почту: ' + EMAIL_ADDR;
-        a.setAttribute('aria-label', 'Электронная почта ' + EMAIL_ADDR);
-        a.innerHTML =
-          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-            '<rect x="2" y="4" width="20" height="16" rx="3"></rect>' +
-            '<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>' +
-          '</svg>' +
-          '<span></span>';
-        const span = a.querySelector('span');
-        if (span) span.textContent = EMAIL_ADDR;
-        return a;
-      }
-
-      function injectHeaderEmail() {
-        if (busy || !EMAIL_ADDR) return;
-        busy = true;
-        if (obs) obs.disconnect();
-
-        try {
-          const existing = document.getElementById('ezmHeaderEmailPill');
-          if (existing) {
-            const span = existing.querySelector('span');
-            if (existing.getAttribute('href') !== 'mailto:' + EMAIL_ADDR) {
-              existing.setAttribute('href', 'mailto:' + EMAIL_ADDR);
-              existing.setAttribute('title', 'Написать на почту: ' + EMAIL_ADDR);
-              if (span) span.textContent = EMAIL_ADDR;
-            }
-            return;
-          }
-
-          let anchor = pickHeaderContactAnchor();
-          if (!anchor || !anchor.parentElement) return;
-
-          let row = anchor.parentElement;
-          if (
-            row.querySelectorAll('a, button').length < 2 &&
-            row.parentElement &&
-            row.parentElement.querySelectorAll('a, button').length >= 2
-          ) {
-            anchor = row;
-            row = anchor.parentElement;
-          }
-
-          const existingMail = Array.from(row.querySelectorAll('a[href^="mailto:" i]'))
-            .some(el => String(el.getAttribute('href') || '').toLowerCase().includes(EMAIL_ADDR.toLowerCase()));
-          if (existingMail) return;
-
-          row.classList.add('ezm-v1128-contact-row');
-          anchor.insertAdjacentElement('afterend', buildEmailPill());
-        } catch (err) {
-          console.error('[ezm-v1128]', err);
-        } finally {
-          busy = false;
-          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
-        }
-      }
-
-      function scheduleInject(ms) {
-        clearTimeout(timer);
-        timer = setTimeout(injectHeaderEmail, ms == null ? 80 : ms);
-      }
-
-      function boot() {
-        injectHeaderEmail();
-        setTimeout(injectHeaderEmail, 350);
-        if (typeof MutationObserver !== 'undefined' && document.body) {
-          obs = new MutationObserver(() => scheduleInject(90));
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
@@ -13804,7 +13534,7 @@
         busy = true;
         if (obs) obs.disconnect();
         try {
-          if (REAL_LOGOS.ezmDataUrl) {
+          if (false && REAL_LOGOS.ezmDataUrl) {
             const header = document.querySelector('header') || document.body;
             const hero = header.querySelector('.ezm-v1133-brand-hero');
             if (hero) {
@@ -13872,150 +13602,5 @@
     })();
   </script>
 
-  <script id="ezm-v1133-brand-hero-js">
-    /* ezm-v1133-brand-hero */
-    (function () {
-      const BRAND_CFG = {"style":"hero_banner","size":"flagship","partnerMode":"compact","subText":"ЕЗМДОМ.РФ • ОФИЦИАЛЬНЫЙ ПОРТАЛ"};
-      let busy = false, obs = null, timer = null;
-
-      function isExcluded(el) {
-        if (!el) return true;
-        return Boolean(el.closest('footer, #priceModal, [role="dialog"], #ezmClientCalcModal, #newOrderModal, #ezmCodewordBanner, #ezmDirectorAnalyticsPanel'));
-      }
-
-      function findDeepestMatch(root, predicate) {
-        const list = Array.from(root.querySelectorAll('div, a, section, span, button')).filter(el => !isExcluded(el) && predicate(el));
-        if (!list.length) return null;
-        list.sort((a, b) => (a.textContent || '').length - (b.textContent || '').length);
-        return list[0];
-      }
-
-      function enhanceBrandHeader() {
-        if (busy || !document.body) return;
-        busy = true;
-        if (obs) obs.disconnect();
-        try {
-          const header = document.querySelector('header') || document.body;
-
-          let brandPill = findDeepestMatch(header, (el) => {
-            const txt = (el.textContent || '').trim();
-            return /езм\s*дом/i.test(txt) && /говорим\s+на\s+деревянном/i.test(txt) && !/царь[\s\-–—]*дерево/i.test(txt) && !el.querySelector('a[href^="tel:"]') && Boolean(el.querySelector('svg, img'));
-          });
-          if (!brandPill) {
-            brandPill = findDeepestMatch(header, (el) => {
-              const txt = (el.textContent || '').trim();
-              return /езм\s*дом/i.test(txt) && txt.length < 90 && !/царь[\s\-–—]*дерево/i.test(txt) && !el.querySelector('a[href^="tel:"], a[href*="t.me"]') && Boolean(el.querySelector('svg, img'));
-            });
-          }
-
-          if (brandPill) {
-            brandPill.classList.add('ezm-v1133-brand-hero', 'ezm-v1133-st-' + BRAND_CFG.style, 'ezm-v1133-sz-' + BRAND_CFG.size);
-
-            const icon = brandPill.querySelector('svg, img');
-            if (icon) {
-              icon.classList.add('ezm-v1133-logo-icon');
-              if (icon.tagName === 'IMG' && icon.src) {
-                brandPill.style.setProperty('--ezm-hero-bg', 'url("' + icon.src + '")');
-              }
-              if (icon.parentElement && icon.parentElement !== brandPill && (icon.parentElement.textContent || '').trim() === '') {
-                icon.parentElement.classList.add('ezm-v1133-logo-wrap');
-              }
-            }
-
-            const titleEl = findDeepestMatch(brandPill, (el) => {
-              if (el.querySelector('svg, img')) return false;
-              const t = (el.textContent || '').replace(/[™®\s]+/g, '').toLowerCase();
-              return t === 'езмдом';
-            });
-            if (titleEl) {
-              titleEl.classList.add('ezm-v1133-brand-title');
-              const spans = Array.from(titleEl.children).filter(c => c.tagName === 'SPAN');
-              if (spans.length >= 2) {
-                spans[0].classList.add('ezm-v1133-word-ezm');
-                spans[1].classList.add('ezm-v1133-word-dom');
-              }
-              if (!titleEl.querySelector('.ezm-v1133-tm') && !(titleEl.textContent || '').includes('™')) {
-                const tm = document.createElement('sup');
-                tm.className = 'ezm-v1133-tm';
-                tm.textContent = '™';
-                titleEl.appendChild(tm);
-              }
-            }
-
-            const sloganEl = findDeepestMatch(brandPill, (el) => {
-              if (el.querySelector('svg, img')) return false;
-              const t = (el.textContent || '').trim();
-              return /^говорим\s+на\s+деревянном$/i.test(t);
-            });
-            if (sloganEl) {
-              sloganEl.classList.add('ezm-v1133-brand-slogan');
-            }
-
-            const textCol = (titleEl && titleEl.parentElement && titleEl.parentElement !== brandPill)
-              ? titleEl.parentElement
-              : (sloganEl && sloganEl.parentElement && sloganEl.parentElement !== brandPill ? sloganEl.parentElement : null);
-
-            const hideTextMode = (BRAND_CFG.style === 'logo_only' || BRAND_CFG.style === 'hero_banner');
-            if (textCol) {
-              textCol.classList.add('ezm-v1133-brand-textcol');
-              let subBadge = textCol.querySelector('.ezm-v1133-brand-sub');
-              if (!hideTextMode && BRAND_CFG.subText) {
-                if (!subBadge) {
-                  subBadge = document.createElement('div');
-                  subBadge.className = 'ezm-v1133-brand-sub';
-                  textCol.appendChild(subBadge);
-                }
-                if (subBadge.textContent !== BRAND_CFG.subText) {
-                  subBadge.textContent = BRAND_CFG.subText;
-                }
-              } else if (subBadge) {
-                subBadge.remove();
-              }
-            } else if (hideTextMode) {
-              Array.from(brandPill.children).forEach(ch => {
-                if (ch !== icon && !ch.contains(icon)) ch.classList.add('ezm-v1133-brand-textcol');
-              });
-            }
-          }
-
-          if (BRAND_CFG.partnerMode === 'compact') {
-            const partnerPill = findDeepestMatch(header, (el) => {
-              const txt = (el.textContent || '').trim();
-              return /царь[\s\-–—]*дерево/i.test(txt) && txt.length < 120 && !/езм\s*дом/i.test(txt) && !el.querySelector('a[href^="tel:"]') && Boolean(el.querySelector('svg, img'));
-            });
-            if (partnerPill) {
-              partnerPill.classList.add('ezm-v1133-partner-compact');
-              const pIcon = partnerPill.querySelector('svg, img');
-              if (pIcon) pIcon.classList.add('ezm-v1133-partner-icon');
-
-              const prev = partnerPill.previousElementSibling;
-              if (prev && prev !== brandPill) {
-                const pt = (prev.textContent || '').trim();
-                if (pt === '↓' || pt === '⬇' || (pt === '' && prev.querySelector('svg'))) {
-                  prev.classList.add('ezm-v1133-partner-arrow');
-                }
-              }
-            }
-          }
-        } catch (err) {
-          console.error('[ezm-v1133-brand]', err);
-        } finally {
-          busy = false;
-          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
-        }
-      }
-
-      function scheduleRun(ms) { clearTimeout(timer); timer = setTimeout(enhanceBrandHeader, ms == null ? 80 : ms); }
-      function boot() {
-        enhanceBrandHeader();
-        setTimeout(enhanceBrandHeader, 300);
-        if (typeof MutationObserver !== 'undefined' && document.body) {
-          obs = new MutationObserver(() => scheduleRun(100));
-          obs.observe(document.body, { childList: true, subtree: true });
-        }
-      }
-      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
-    })();
-  </script>
-</body>
+  </body>
 </html>
