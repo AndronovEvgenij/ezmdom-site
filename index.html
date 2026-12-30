@@ -2337,11 +2337,22 @@
   </style>
   <!-- ezm-v1139-audit-q1 -->
 
-  <style id="ezm-v1146-minimal-header-css">
-    /* ЕЗМДОМ v11.46 — Полностью прозрачная шапка поверх живого видео леса */
+  
+  <style id="ezm-v1148-minimal-mobile-css">
+    /* ЕЗМДОМ v11.48 — Чистая главная шапка + калькулятор доставки + мобильный UX всех кабинетов */
     #snowLayer, .garland-strip, #ezmHeaderDownArrow,
     .ezm-v1127-mob-only-phone-wrap, .ezm-v1127-top-phone-row {
       display: none !important;
+    }
+    /* Жёсткий CSS-запрет кодового слова и фотогалереи в любых кабинетах */
+    body.ezm-in-cabinet #ezmCodewordBanner,
+    body.ezm-in-cabinet #ezmHomeGalleryBanner,
+    body.ezm-in-cabinet #ezmForestVideoBg {
+      display: none !important;
+    }
+    body.ezm-in-cabinet {
+      background: linear-gradient(160deg, #1E1C1A 0%, #2C2724 55%, #4A2B1D 100%) !important;
+      background-attachment: fixed !important;
     }
     html body header.ezm-mh-header,
     html body.ezm-v1133-bg-visible header.ezm-mh-header {
@@ -2390,7 +2401,7 @@
       display: inline-flex !important;
       align-items: flex-start !important;
       justify-content: flex-start !important;
-      gap: 14px !important;
+      gap: 12px !important;
       text-align: left !important;
       cursor: pointer !important;
       user-select: none !important;
@@ -2399,247 +2410,284 @@
     }
     #app #brandLogoTrigger svg.ezm-min-house-svg,
     header #brandLogoTrigger svg.ezm-min-house-svg {
-      width: 56px !important;
-      height: 56px !important;
-      min-width: 56px !important;
-      min-height: 56px !important;
-      max-width: 56px !important;
-      max-height: 56px !important;
-      flex-shrink: 0 !important;
-      display: block !important;
-      background: transparent !important;
-      border: none !important;
-      box-shadow: none !important;
+      width: 56px !important; height: 56px !important;
+      min-width: 56px !important; min-height: 56px !important;
+      max-width: 56px !important; max-height: 56px !important;
+      flex-shrink: 0 !important; display: block !important;
+      background: transparent !important; border: none !important; box-shadow: none !important;
       filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.62)) !important;
     }
     #app #brandLogoTrigger svg.ezm-min-house-sm,
     header #brandLogoTrigger svg.ezm-min-house-sm {
-      width: 40px !important;
-      height: 40px !important;
-      min-width: 40px !important;
-      min-height: 40px !important;
-      max-width: 40px !important;
-      max-height: 40px !important;
+      width: 36px !important; height: 36px !important;
+      min-width: 36px !important; min-height: 36px !important;
+      max-width: 36px !important; max-height: 36px !important;
     }
     .ezm-mh-brand-texts {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: flex-start !important;
-      gap: 2px !important;
-      min-width: 0 !important;
+      display: flex !important; flex-direction: column !important;
+      align-items: flex-start !important; gap: 2px !important; min-width: 0 !important;
       text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85) !important;
     }
     .ezm-mh-title-line {
-      display: flex !important;
-      align-items: baseline !important;
-      flex-wrap: wrap !important;
-      gap: 4px 12px !important;
-      line-height: 1.08 !important;
+      display: flex !important; align-items: baseline !important;
+      flex-wrap: wrap !important; gap: 4px 10px !important; line-height: 1.08 !important;
     }
     .ezm-mh-word {
-      font-size: 28px !important;
-      font-weight: 900 !important;
-      letter-spacing: 0.06em !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
+      font-size: 28px !important; font-weight: 900 !important; letter-spacing: 0.06em !important;
+      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;
     }
-    .ezm-mh-brand-compact .ezm-mh-word { font-size: 19px !important; }
+    .ezm-mh-brand-compact .ezm-mh-word { font-size: 18px !important; }
     .ezm-mh-slogan {
-      font-size: 14px !important;
-      font-weight: 700 !important;
-      color: #F0B084 !important;
-      -webkit-text-fill-color: #F0B084 !important;
-      letter-spacing: 0.01em !important;
+      font-size: 14px !important; font-weight: 700 !important;
+      color: #F0B084 !important; -webkit-text-fill-color: #F0B084 !important;
     }
-    .ezm-mh-brand-compact .ezm-mh-slogan { font-size: 11.5px !important; }
-    .ezm-mh-sub {
-      font-size: 10.5px !important;
-      font-weight: 700 !important;
-      letter-spacing: 0.13em !important;
-      text-transform: uppercase !important;
-      color: #DCE2DE !important;
-      -webkit-text-fill-color: #DCE2DE !important;
-      margin-top: 2px !important;
-    }
-    .ezm-mh-brand-compact .ezm-mh-sub { font-size: 9px !important; letter-spacing: 0.10em !important; }
+    .ezm-mh-brand-compact .ezm-mh-slogan { font-size: 11px !important; }
     .ezm-mh-tagline {
-      font-size: 13px !important;
-      font-weight: 500 !important;
-      color: #F3F6F4 !important;
-      -webkit-text-fill-color: #F3F6F4 !important;
-      line-height: 1.42 !important;
-      margin-top: 4px !important;
+      font-size: 13px !important; font-weight: 500 !important;
+      color: #F3F6F4 !important; -webkit-text-fill-color: #F3F6F4 !important;
+      line-height: 1.42 !important; margin-top: 4px !important;
     }
     .ezm-mh-contacts {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      align-items: center !important;
-      gap: 8px 16px !important;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.88) !important;
+      display: flex !important; flex-wrap: wrap !important; align-items: center !important;
+      gap: 8px 16px !important; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.88) !important;
     }
     #app header.ezm-mh-header a.ezm-mh-contact {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      padding: 4px 0 !important;
-      border-radius: 0 !important;
-      background: transparent !important;
-      background-color: transparent !important;
-      border: none !important;
-      color: #F1F4F2 !important;
-      -webkit-text-fill-color: #F1F4F2 !important;
-      text-decoration: none !important;
-      font-size: 12.5px !important;
-      font-weight: 600 !important;
-      line-height: 1.25 !important;
-      white-space: nowrap !important;
-      animation: none !important;
-      box-shadow: none !important;
-      transition: opacity 0.15s ease !important;
+      display: inline-flex !important; align-items: center !important; gap: 6px !important;
+      padding: 4px 0 !important; border-radius: 0 !important; background: transparent !important;
+      border: none !important; color: #F1F4F2 !important; -webkit-text-fill-color: #F1F4F2 !important;
+      text-decoration: none !important; font-size: 12.5px !important; font-weight: 600 !important;
+      line-height: 1.25 !important; white-space: nowrap !important; animation: none !important; box-shadow: none !important;
     }
-    #app header.ezm-mh-header a.ezm-mh-contact:hover { opacity: 0.82 !important; }
     #app header.ezm-mh-header a.ezm-mh-contact-phone {
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-      font-weight: 800 !important;
-      font-variant-numeric: tabular-nums !important;
+      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; font-weight: 800 !important;
     }
     #app header.ezm-mh-header a.ezm-mh-contact svg {
-      width: 14px !important;
-      height: 14px !important;
-      min-width: 14px !important;
-      min-height: 14px !important;
-      flex-shrink: 0 !important;
-      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.65)) !important;
+      width: 14px !important; height: 14px !important; min-width: 14px !important; min-height: 14px !important; flex-shrink: 0 !important;
     }
     #app header.ezm-mh-header button.ezm-mh-calc-btn {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      padding: 5px 12px !important;
-      border-radius: 9999px !important;
-      background: rgba(196, 113, 63, 0.30) !important;
-      border: 1px solid rgba(240, 176, 132, 0.68) !important;
-      color: #FFF5EE !important;
-      -webkit-text-fill-color: #FFF5EE !important;
-      font-size: 12px !important;
-      font-weight: 700 !important;
-      line-height: 1.2 !important;
-      cursor: pointer !important;
-      white-space: nowrap !important;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
-      transition: background 0.15s ease, border-color 0.15s ease !important;
-    }
-    #app header.ezm-mh-header button.ezm-mh-calc-btn:hover {
-      background: rgba(196, 113, 63, 0.48) !important;
-      border-color: #F2BE54 !important;
+      display: inline-flex !important; align-items: center !important; gap: 6px !important;
+      padding: 5px 12px !important; border-radius: 9999px !important;
+      background: rgba(196, 113, 63, 0.30) !important; border: 1px solid rgba(240, 176, 132, 0.68) !important;
+      color: #FFF5EE !important; -webkit-text-fill-color: #FFF5EE !important;
+      font-size: 12px !important; font-weight: 700 !important; cursor: pointer !important; white-space: nowrap !important;
     }
     #app .ezm-partner-badge.ezm-mh-partner {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 10px !important;
-      padding: 4px 0 !important;
-      border-radius: 0 !important;
-      background: transparent !important;
-      background-color: transparent !important;
-      border: none !important;
-      box-shadow: none !important;
-      text-align: left !important;
-      flex-shrink: 0 !important;
-      align-self: flex-start !important;
+      display: inline-flex !important; align-items: center !important; gap: 10px !important;
+      padding: 4px 0 !important; border-radius: 0 !important; background: transparent !important;
+      border: none !important; box-shadow: none !important; text-align: left !important; flex-shrink: 0 !important;
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85) !important;
     }
     #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock,
     #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock svg,
     #app .ezm-partner-badge.ezm-mh-partner img {
-      width: 28px !important;
-      height: 28px !important;
-      min-width: 28px !important;
-      min-height: 28px !important;
-      max-width: 28px !important;
-      max-height: 28px !important;
-      border-radius: 9999px !important;
-      background: transparent !important;
-      background-color: transparent !important;
-      padding: 0 !important;
-      box-shadow: none !important;
-      flex-shrink: 0 !important;
-      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55)) !important;
+      width: 28px !important; height: 28px !important; min-width: 28px !important; min-height: 28px !important;
+      max-width: 28px !important; max-height: 28px !important; border-radius: 9999px !important;
+      background: transparent !important; padding: 0 !important; box-shadow: none !important; flex-shrink: 0 !important;
     }
     .ezm-mh-partner-kicker {
-      font-size: 9px !important;
-      font-weight: 700 !important;
-      letter-spacing: 0.11em !important;
-      text-transform: uppercase !important;
-      color: #CBD3CE !important;
-      -webkit-text-fill-color: #CBD3CE !important;
-      line-height: 1.2 !important;
+      font-size: 9px !important; font-weight: 700 !important; letter-spacing: 0.11em !important;
+      text-transform: uppercase !important; color: #CBD3CE !important; -webkit-text-fill-color: #CBD3CE !important;
     }
     .ezm-mh-partner-name {
-      font-size: 13px !important;
-      font-weight: 800 !important;
-      color: #FFFFFF !important;
-      -webkit-text-fill-color: #FFFFFF !important;
-      margin-top: 1px !important;
-      line-height: 1.2 !important;
+      font-size: 13px !important; font-weight: 800 !important; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; margin-top: 1px !important;
     }
-    .ezm-mh-partner-gold {
-      color: #F2C062 !important;
-      -webkit-text-fill-color: #F2C062 !important;
+    .ezm-mh-partner-gold { color: #F2C062 !important; -webkit-text-fill-color: #F2C062 !important; }
+    .ezm-mh-cabinet-brands { display: flex !important; align-items: center !important; flex-wrap: wrap !important; gap: 12px 18px !important; }
+    .ezm-v1127-phone-blink, .ezm-v1127-phone-ico, .ezm-v1127-phone-dot { animation: none !important; }
+
+    /* Блок доставки в калькуляторе */
+    .ezm-deliv-card { background: #FAF7F2 !important; border: 1.5px solid #DFD3C1 !important; border-radius: 16px !important; padding: 13px 14px !important; display: flex !important; flex-direction: column !important; gap: 10px !important; }
+    .ezm-deliv-head { display: flex !important; flex-wrap: wrap !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; }
+    .ezm-deliv-min-pill { padding: 4px 10px !important; border-radius: 9999px !important; background: #1F1D1A !important; color: #FCE29C !important; -webkit-text-fill-color: #FCE29C !important; font-size: 11px !important; font-weight: 800 !important; white-space: nowrap !important; }
+    .ezm-deliv-body { display: flex !important; flex-direction: column !important; gap: 10px !important; padding-top: 8px !important; border-top: 1px solid #E8DFD2 !important; }
+    .ezm-deliv-sec-lbl { font-size: 11px !important; font-weight: 800 !important; color: #4A453F !important; margin-bottom: 6px !important; }
+    .ezm-deliv-modes-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 8px !important; }
+    .ezm-deliv-mode-btn { text-align: left !important; padding: 8px 10px !important; border-radius: 12px !important; background: #FFFFFF !important; border: 1.5px solid #D8CBB8 !important; color: #1F1D1A !important; cursor: pointer !important; display: flex !important; flex-direction: column !important; gap: 2px !important; }
+    .ezm-deliv-mode-btn.is-active { background: #1F1D1A !important; border-color: #9A4E2E !important; color: #FFFFFF !important; }
+    .ezm-deliv-mode-btn .ezm-dm-title { font-size: 12px !important; font-weight: 800 !important; line-height: 1.2 !important; }
+    .ezm-deliv-mode-btn .ezm-dm-sub { font-size: 10px !important; font-weight: 600 !important; color: #6B655E !important; line-height: 1.25 !important; }
+    .ezm-deliv-mode-btn.is-active .ezm-dm-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    .ezm-deliv-mode-btn.is-active .ezm-dm-sub { color: #E5D4C1 !important; -webkit-text-fill-color: #E5D4C1 !important; }
+    .ezm-deliv-km-grid, .ezm-deliv-geo-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+    .ezm-deliv-field { display: flex !important; flex-direction: column !important; gap: 4px !important; min-width: 0 !important; }
+    .ezm-deliv-field > span { font-size: 11px !important; font-weight: 800 !important; color: #4A453F !important; }
+    .ezm-deliv-field input[type="text"], .ezm-deliv-field input[type="number"] { width: 100% !important; background: #FFFFFF !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; border: 1.5px solid #D1C2AC !important; border-radius: 10px !important; padding: 8px 10px !important; font-size: 12.5px !important; font-weight: 600 !important; outline: none !important; box-sizing: border-box !important; }
+    .ezm-ymaps-btn { display: inline-flex !important; align-items: center !important; justify-content: center !important; padding: 8px 12px !important; border-radius: 10px !important; background: #FFFFFF !important; border: 1.5px solid #9A4E2E !important; color: #9A4E2E !important; -webkit-text-fill-color: #9A4E2E !important; font-size: 12px !important; font-weight: 800 !important; text-decoration: none !important; min-height: 37px !important; box-sizing: border-box !important; }
+    .ezm-deliv-formula { padding: 8px 11px !important; border-radius: 10px !important; background: #FFFFFF !important; border: 1px dashed #CEBCA2 !important; font-size: 11.5px !important; font-weight: 700 !important; color: #2E2924 !important; line-height: 1.35 !important; }
+    .ezm-deliv-warn-amber { margin-top: 7px !important; padding: 8px 10px !important; border-radius: 10px !important; background: #FEF3C7 !important; border: 1px solid #F59E0B !important; color: #78350F !important; -webkit-text-fill-color: #78350F !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.35 !important; }
+    .ezm-deliv-warn-red { padding: 8px 10px !important; border-radius: 10px !important; background: #FEE2E2 !important; border: 1px solid #F87171 !important; color: #991B1B !important; -webkit-text-fill-color: #991B1B !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.35 !important; }
+    .ezm-deliv-rules { padding: 9px 11px !important; border-radius: 10px !important; background: #F3ECE0 !important; border: 1px solid #DFD2BE !important; font-size: 10.5px !important; color: #4A453F !important; line-height: 1.42 !important; display: flex !important; flex-direction: column !important; gap: 4px !important; }
+
+    /* На ПК верхняя мобильная сводка клиента и мобильный спойлер калькулятора скрыты */
+    @media (min-width: 769px) {
+      #ezmMobileClientSummaryBar, .ezm-mob-calc-expand-btn { display: none !important; }
     }
-    .ezm-mh-cabinet-brands {
-      display: flex !important;
-      align-items: center !important;
-      flex-wrap: wrap !important;
-      gap: 12px 18px !important;
-    }
-    .ezm-v1127-phone-blink, .ezm-v1127-phone-ico, .ezm-v1127-phone-dot {
-      animation: none !important;
-    }
+
+    /* =====================================================================
+       МОБИЛЬНАЯ ВЕРСИЯ (<= 768px): ЧИСТЫЕ КАБИНЕТЫ КЛИЕНТА, МЕНЕДЖЕРА И РУКОВОДИТЕЛЯ
+       ===================================================================== */
     @media (max-width: 768px) {
-      html body header.ezm-mh-header,
-      html body.ezm-v1133-bg-visible header.ezm-mh-header {
-        padding: 16px 14px 8px !important;
+      .ezm-deliv-modes-grid, .ezm-deliv-km-grid, .ezm-deliv-geo-grid { grid-template-columns: 1fr !important; }
+
+      /* Главная шапка на телефоне */
+      html body header.ezm-mh-header, html body.ezm-v1133-bg-visible header.ezm-mh-header { padding: 16px 14px 8px !important; }
+      .ezm-mh-inner { flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
+      .ezm-mh-left { width: 100% !important; max-width: 100% !important; flex: none !important; gap: 10px !important; }
+      #app #brandLogoTrigger svg.ezm-min-house-svg, header #brandLogoTrigger svg.ezm-min-house-svg {
+        width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important; max-width: 44px !important; max-height: 44px !important;
       }
-      .ezm-mh-inner {
-        flex-direction: column !important;
-        align-items: flex-start !important;
-        gap: 12px !important;
-      }
-      .ezm-mh-left {
-        width: 100% !important;
-        max-width: 100% !important;
-        flex: none !important;
-        gap: 10px !important;
-      }
-      #app #brandLogoTrigger svg.ezm-min-house-svg,
-      header #brandLogoTrigger svg.ezm-min-house-svg {
-        width: 44px !important;
-        height: 44px !important;
-        min-width: 44px !important;
-        min-height: 44px !important;
-        max-width: 44px !important;
-        max-height: 44px !important;
-      }
-      .ezm-mh-word { font-size: 22px !important; }
-      .ezm-mh-slogan { font-size: 12.5px !important; }
-      .ezm-mh-sub { font-size: 9.5px !important; letter-spacing: 0.09em !important; }
+      .ezm-mh-word { font-size: 21px !important; }
+      .ezm-mh-slogan { font-size: 12px !important; }
       .ezm-mh-tagline { font-size: 12px !important; }
       .ezm-mh-contacts { gap: 6px 12px !important; }
       #app header.ezm-mh-header a.ezm-mh-contact { font-size: 11.5px !important; }
-      #app header.ezm-mh-header button.ezm-mh-calc-btn { font-size: 11.5px !important; padding: 5px 10px !important; }
-      #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock,
-      #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock svg,
-      #app .ezm-partner-badge.ezm-mh-partner img {
-        width: 24px !important;
-        height: 24px !important;
-        min-width: 24px !important;
-        min-height: 24px !important;
-        max-width: 24px !important;
-        max-height: 24px !important;
+      #app header.ezm-mh-header button.ezm-mh-calc-btn { font-size: 11.5px !important; padding: 6px 11px !important; }
+
+      /* === 1. КОМПАКТНАЯ ШАПКА КАБИНЕТОВ (КЛИЕНТ / МЕНЕДЖЕР / РУКОВОДИТЕЛЬ) === */
+      body.ezm-in-cabinet header.ezm-cab-header {
+        padding: 10px 12px !important;
+        background: #181614 !important;
+        border-bottom: 1px solid rgba(255,255,255,0.12) !important;
       }
-      .ezm-mh-partner-kicker { font-size: 8.5px !important; }
-      .ezm-mh-partner-name { font-size: 12px !important; }
+      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-partner { display: none !important; }
+      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-slogan { display: none !important; }
+      body.ezm-in-cabinet header.ezm-cab-header #brandLogoTrigger svg.ezm-min-house-sm {
+        width: 28px !important; height: 28px !important; min-width: 28px !important; min-height: 28px !important;
+      }
+      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-word { font-size: 16px !important; }
+      body.ezm-in-cabinet header.ezm-cab-header > div:first-child {
+        display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; flex-wrap: nowrap !important;
+      }
+      body.ezm-in-cabinet .ezm-cab-top-controls {
+        display: flex !important; align-items: center !important; justify-content: flex-end !important; gap: 6px !important; flex-wrap: wrap !important;
+      }
+      /* Скрываем в верхней полосе дубли номера договора/кода — они есть крупно в карточке заказа ниже */
+      body.ezm-in-cabinet .ezm-cab-top-controls > span:not(#cloudSyncBadge) { display: none !important; }
+      body.ezm-in-cabinet #cloudSyncBadge { font-size: 10px !important; padding: 3px 8px !important; }
+      body.ezm-in-cabinet #btnRefreshCloud, body.ezm-in-cabinet #btnLogout {
+        padding: 5px 10px !important; font-size: 11px !important; border-radius: 10px !important;
+      }
+
+      /* === 2. ВКЛАДКИ МЕНЕДЖЕРА / РУКОВОДИТЕЛЯ — ОДНА СВАЙП-ЛЕНТА ВМЕСТО 6 ЭТАЖЕЙ === */
+      body.ezm-in-staff-cabinet .ezm-staff-subbar {
+        margin-top: 8px !important; display: flex !important; flex-direction: column !important; gap: 8px !important; width: 100% !important;
+      }
+      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip {
+        display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important; gap: 6px !important; width: 100% !important;
+        padding: 2px 0 4px 0 !important; scrollbar-width: none !important;
+      }
+      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip::-webkit-scrollbar { display: none !important; }
+      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip > button[data-tab] {
+        flex: 0 0 auto !important; white-space: nowrap !important; padding: 7px 12px !important;
+        font-size: 11.5px !important; border-radius: 10px !important;
+      }
+
+      /* === 3. КОМПАКТНАЯ ПАНЕЛЬ «ДОГОВОР → ЗАКАЗЫ» У МЕНЕДЖЕРА И РУКОВОДИТЕЛЯ === */
+      body.ezm-in-staff-cabinet #ezmStaffHierarchyBar {
+        padding: 9px 10px !important; gap: 8px !important; border-radius: 14px !important;
+      }
+      body.ezm-in-staff-cabinet .ezm-hier-group { flex: 1 1 100% !important; gap: 4px !important; }
+      body.ezm-in-staff-cabinet .ezm-hier-row {
+        display: grid !important; grid-template-columns: minmax(0, 1fr) auto !important; gap: 6px !important; align-items: center !important;
+      }
+      body.ezm-in-staff-cabinet #ezmStaffHierarchyBar select {
+        height: 36px !important; font-size: 12px !important; padding: 0 8px !important;
+      }
+      body.ezm-in-staff-cabinet .ezm-btn-new-contract,
+      body.ezm-in-staff-cabinet .ezm-btn-add-to-contract {
+        width: auto !important; height: 36px !important; padding: 0 10px !important; font-size: 11px !important;
+      }
+
+      /* === 4. ОБЩИЕ ОТСТУПЫ КОНТЕНТА КАБИНЕТОВ === */
+      body.ezm-in-cabinet main {
+        padding: 10px 10px 28px 10px !important; gap: 12px !important;
+      }
+      body.ezm-in-cabinet main .rounded-3xl {
+        border-radius: 18px !important; padding: 14px 12px !important;
+      }
+
+      /* === 5. МОБИЛЬНАЯ СВОДКА В САМОМ ВЕРХУ КАБИНЕТА КЛИЕНТА === */
+      #ezmMobileClientSummaryBar {
+        background: linear-gradient(145deg, #1E1B18 0%, #2C241E 100%) !important;
+        border: 1.5px solid rgba(242, 190, 84, 0.50) !important;
+        border-radius: 18px !important; padding: 13px 14px !important;
+        color: #FFFFFF !important; display: flex !important; flex-direction: column !important; gap: 9px !important;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28) !important;
+      }
+      .ezm-mcs-top { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; }
+      .ezm-mcs-code { font-size: 11px !important; font-weight: 900 !important; letter-spacing: 0.05em !important; color: #F2BE54 !important; text-transform: uppercase !important; }
+      .ezm-mcs-pill { padding: 2px 9px !important; border-radius: 9999px !important; font-size: 10px !important; font-weight: 800 !important; background: rgba(245,158,11,0.22) !important; color: #FDE68A !important; border: 1px solid rgba(245,158,11,0.45) !important; }
+      .ezm-mcs-pill.is-done { background: rgba(34,197,94,0.22) !important; color: #BBF7D0 !important; border-color: rgba(74,222,128,0.5) !important; }
+      .ezm-mcs-stage { font-size: 14px !important; font-weight: 800 !important; color: #FFFFFF !important; line-height: 1.3 !important; }
+      .ezm-mcs-grid { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+      .ezm-mcs-cell { background: rgba(255,255,255,0.06) !important; border: 1px solid rgba(255,255,255,0.10) !important; border-radius: 12px !important; padding: 8px 10px !important; }
+      .ezm-mcs-lbl { font-size: 9.5px !important; font-weight: 700 !important; text-transform: uppercase !important; color: #BFB6AC !important; }
+      .ezm-mcs-val { font-size: 14px !important; font-weight: 900 !important; color: #FFFFFF !important; margin-top: 2px !important; font-variant-numeric: tabular-nums !important; }
+      .ezm-mcs-val.is-debt { color: #F7A072 !important; }
+      .ezm-mcs-val.is-paid { color: #4ADE80 !important; }
+      .ezm-mcs-actions { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+      .ezm-mcs-btn { border: none !important; border-radius: 11px !important; padding: 9px 10px !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important; text-align: center !important; }
+      .ezm-mcs-btn.is-dark { background: #FFFFFF !important; color: #181614 !important; }
+      .ezm-mcs-btn.is-copper { background: #B35327 !important; color: #FFFFFF !important; }
+
+      /* Карточка заказа и KPI 2 колонки */
+      body.ezm-in-cabinet .ezm-order-kpi-pair {
+        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; width: 100% !important;
+      }
+      body.ezm-in-cabinet .ezm-order-kpi-pair > div {
+        padding: 10px 12px !important; text-align: left !important; min-width: 0 !important;
+      }
+      body.ezm-in-cabinet .ezm-order-kpi-pair .text-xl { font-size: 16px !important; }
+
+      /* Быстрые действия клиента — ровная сетка 2×2 */
+      body.ezm-in-client-cabinet .ezm-client-quick-grid {
+        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important;
+      }
+      body.ezm-in-client-cabinet .ezm-client-quick-grid > button {
+        padding: 10px 8px !important; font-size: 11.5px !important; border-radius: 13px !important;
+        white-space: normal !important; line-height: 1.25 !important; text-align: center !important;
+      }
+      body.ezm-in-client-cabinet #ezmBtnQuickJumpCalc { grid-column: 1 / -1 !important; justify-content: center !important; }
+
+      /* Нижний встроенный калькулятор на телефоне — компактная кнопка открытия модалки */
+      #ezmClientCostEstimator.ezm-mob-calc-collapsed { display: none !important; }
+      .ezm-mob-calc-expand-btn {
+        width: 100% !important; margin-top: 12px !important; padding: 13px 16px !important;
+        border-radius: 16px !important; border: 1.5px solid #D9825B !important;
+        background: linear-gradient(135deg, #241F1C 0%, #3A251B 100%) !important;
+        color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;
+        font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.22) !important;
+      }
+
+      /* === 6. ФИКС 3-КОЛОНОЧНОГО КАЛЬКУЛЯТОРА СРОКОВ И РЕДАКТОРА ЭТАПОВ === */
+      body.ezm-in-cabinet .ezm-term-calc-grid {
+        grid-template-columns: 1fr 1fr !important; gap: 8px !important;
+      }
+      body.ezm-in-cabinet .ezm-term-calc-grid > div:nth-child(3) {
+        grid-column: 1 / -1 !important; display: flex !important; align-items: center !important;
+        justify-content: space-between !important; gap: 8px !important; background: #FBF4E4 !important; border-color: #E2C278 !important;
+      }
+      body.ezm-in-cabinet .ezm-stage-edit-row { padding: 11px !important; gap: 8px !important; }
+      body.ezm-in-cabinet .ezm-stage-edit-controls {
+        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 6px !important; width: 100% !important;
+      }
+      body.ezm-in-cabinet .ezm-stage-edit-controls > span { display: none !important; }
+      body.ezm-in-cabinet .ezm-stage-edit-controls input[type="date"] {
+        width: 100% !important; min-width: 0 !important; height: 34px !important; font-size: 11.5px !important;
+      }
+      body.ezm-in-cabinet .ezm-stage-edit-controls select {
+        grid-column: 1 / -1 !important; width: 100% !important; height: 36px !important; font-size: 12px !important;
+      }
+      body.ezm-in-cabinet .ezm-stage-edit-controls input[type="text"] {
+        grid-column: 1 / -1 !important; width: 100% !important; height: 36px !important; font-size: 12px !important;
+      }
+
+      /* === 7. КАРТОЧКИ СОТРУДНИКОВ (ВКЛАДКА 6) И ПОЛЯ ОПЛАТ === */
+      body.ezm-in-staff-cabinet .ezm-staff-member-card { padding: 12px !important; }
+      body.ezm-in-staff-cabinet .ezm-staff-member-card input[data-staff-name] { width: 100% !important; min-width: 0 !important; }
+      body.ezm-in-cabinet #ezmMobileStaffEntryWrap { display: none !important; }
     }
   </style>
 </head>
@@ -3011,11 +3059,11 @@
       `;
     }
 
-    function renderFestiveGarland() {
+    function renderFestiveGarland() { return "";
       return '';
     }
 
-    function initSnowfall() {
+    function initSnowfall() { return;
       return;
     }
 
@@ -3028,13 +3076,12 @@
       return `
         <div class="ezm-mh-cabinet-brands">
           <div id="brandLogoTrigger" class="ezm-mh-brand-trigger ezm-mh-brand-compact" title="Служебный вход (5 кликов)">
-            ${renderEzmLogoSvg(40, 'ezm-min-house-svg ezm-min-house-sm')}
+            ${renderEzmLogoSvg(38, 'ezm-min-house-svg ezm-min-house-sm')}
             <div class="ezm-mh-brand-texts">
               <div class="ezm-mh-title-line">
                 <span class="ezm-mh-word">ЕЗМДОМ</span>
                 <span class="ezm-mh-slogan">Говорим на деревянном</span>
               </div>
-              <div class="ezm-mh-sub">КЛИЕНТСКИЙ ПОРТАЛ • ПИЛОМАТЕРИАЛЫ</div>
             </div>
           </div>
           <div class="ezm-partner-badge ezm-mh-partner">
@@ -4442,8 +4489,7 @@
                     <span class="ezm-mh-word">ЕЗМДОМ</span>
                     <span class="ezm-mh-slogan">Говорим на деревянном</span>
                   </div>
-                  <div class="ezm-mh-sub">КЛИЕНТСКИЙ ПОРТАЛ • ПИЛОМАТЕРИАЛЫ</div>
-                  <div class="ezm-mh-tagline">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки в калькуляторе без входа в кабинет</div>
+                  <div class="ezm-mh-tagline">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки с доставкой без входа в кабинет</div>
                 </div>
               </div>
 
@@ -4465,7 +4511,7 @@
                   <span>pro@evgenij-andronov.ru</span>
                 </a>
                 <button type="button" onclick="window.ezmOpenPublicCalc && window.ezmOpenPublicCalc()" class="ezm-mh-calc-btn">
-                  <span>🧮 Калькулятор заявки</span>
+                  <span>🧮 Калькулятор заявки и доставки</span>
                 </button>
               </nav>
             </div>
@@ -9746,7 +9792,7 @@
       }
 
       /* ---------- ШАПКА, НОВОГОДНИЙ БАННЕР, ГЛАВНАЯ И НИЗ ---------- */
-      function patchHeaderCentered(app) { return;
+      function patchHeaderCentered(app) { return; return;
         const trigger = app.querySelector('#brandLogoTrigger');
         const tsarLink = app.querySelector('header .ezm-partner-badge') || app.querySelector('header a[href*="tsarderevo.com"]') || app.querySelector('.ezm-partner-badge') || app.querySelector('a[href*="tsarderevo.com"]');
         if (!trigger || !tsarLink) return;
@@ -10511,6 +10557,13 @@
         }
       }
 
+      
+      const EZM_DELIV_CFG = {"ratePerKm":120,"minTripCost":29000,"returnCoeff":1.35,"freeUnloadHours":4,"downtimePerHour":1500};
+
+      function round3(val) {
+        return Math.round((Number(val) || 0) * 1000) / 1000;
+      }
+
       function initCostCalcState() {
         const cat = getLiveCalcCatalog();
         if (!window.__ezmClientCalcState) {
@@ -10524,27 +10577,43 @@
             startDate: toIso(new Date()),
             rows: [{ id: 1, key: defItem.key, vol: defVol, pcs: defPcs }],
             nextId: 2,
-            toast: ''
+            toast: '',
+            deliveryEnabled: true,
+            distanceKm: '',
+            tripMode: 'return_partial',
+            unloadPoint: '',
+            cadastralNo: '',
+            foremanNote: ''
           };
         }
-        window.__ezmClientCalcState.rows.forEach(r => {
+        const st = window.__ezmClientCalcState;
+        if (st.deliveryEnabled === undefined) st.deliveryEnabled = true;
+        if (st.distanceKm === undefined) st.distanceKm = '';
+        if (!st.tripMode) st.tripMode = 'return_partial';
+        if (st.unloadPoint === undefined) st.unloadPoint = '';
+        if (st.cadastralNo === undefined) st.cadastralNo = '';
+        if (st.foremanNote === undefined) st.foremanNote = '';
+
+        st.rows.forEach(r => {
           if (!cat.some(c => c.key === r.key) && cat[0]) {
             r.key = cat[0].key;
           }
           const item = cat.find(c => c.key === r.key) || cat[0];
           const pf = getPieceFactorInfo(item);
           if (r.vol === undefined) {
-            r.vol = Math.max(0, Number(r.qty) || 0);
+            r.vol = round3(Math.max(0, Number(r.qty) || 0));
+          } else {
+            r.vol = round3(Math.max(0, Number(r.vol) || 0));
           }
           if (r.pcs === undefined) {
-            r.pcs = pf.factor > 0 ? Math.round((Number(r.vol) || 0) / pf.factor) : 0;
+            r.pcs = pf.factor > 0 ? Math.round(r.vol / pf.factor) : 0;
           }
         });
-        return window.__ezmClientCalcState;
+        return st;
       }
 
       function computeClientEstimate(st, catalog) {
-        let totalSum = 0;
+        let materialsRawSum = 0;
         let totalM3 = 0;
         let totalPcs = 0;
         let totalStairsPogM = 0;
@@ -10553,20 +10622,20 @@
 
         const lines = st.rows.map(r => {
           const item = catalog.find(c => c.key === r.key) || catalog[0];
-          const unitPrice = st.payMode === 'cash' ? item.cash : item.beznal;
+          const unitPrice = Math.round(st.payMode === 'cash' ? item.cash : item.beznal);
           const pf = getPieceFactorInfo(item);
-          const qty = Math.max(0, Number(r.vol) || 0);
+          const qty = round3(Math.max(0, Number(r.vol) || 0));
           const pcs = pf.factor > 0
             ? (r.pcs != null && r.pcs !== '' ? Math.max(0, Math.round(Number(r.pcs) || 0)) : Math.round(qty / pf.factor))
             : 0;
-          const lineSum = qty * unitPrice;
-          totalSum += lineSum;
+          const lineSum = Math.round(qty * unitPrice);
+          materialsRawSum += lineSum;
           totalPcs += pcs;
-          if (item.unit === 'м³') totalM3 += qty;
+          if (item.unit === 'м³') totalM3 = round3(totalM3 + qty);
           if (item.cat === 'stairs') {
             hasStairs = true;
             if (item.unit === 'пог. м') {
-              totalStairsPogM += qty;
+              totalStairsPogM = round3(totalStairsPogM + qty);
               stairsSum += lineSum;
             }
           }
@@ -10580,76 +10649,193 @@
 
         const antiRate = st.payMode === 'cash' ? 6500 : 7000;
         const antiCost = st.antiseptic ? Math.round(totalM3 * antiRate) : 0;
-        const grandTotal = Math.round(totalSum - discountAmt + antiCost);
+
+        const materialsTotal = Math.max(0, Math.round(materialsRawSum - discountAmt + antiCost));
+        const vat5 = st.payMode === 'beznal' ? Math.round(materialsTotal * 5 / 105) : 0;
+
+        const trucksCount = Math.max(1, Math.ceil(totalM3 / 45));
+        const rawKm = Math.max(0, parseFloat(String(st.distanceKm || '').replace(',', '.')) || 0);
+        const billedKm = rawKm > 0 ? Math.ceil(rawKm) : 0;
+        const kmWasRoundedUp = rawKm > 0 && billedKm > rawKm;
+
+        const modeMap = {
+          one_way: { coeff: 1.0, label: 'В одну сторону (попутка / догруз, ×1.0)', short: 'попутка ×1.0' },
+          return_partial: { coeff: EZM_DELIV_CFG.returnCoeff, label: 'С коэффициентом возврата (×' + EZM_DELIV_CFG.returnCoeff + ')', short: 'возврат ×' + EZM_DELIV_CFG.returnCoeff },
+          round_trip: { coeff: 2.0, label: 'Круговой рейс (порожний возврат, ×2.0)', short: 'круговой ×2.0' }
+        };
+        const modeInfo = modeMap[st.tripMode] || modeMap.return_partial;
+
+        let rawSingleTrip = 0;
+        let singleTripCost = 0;
+        let minApplied = false;
+        let deliveryTotal = 0;
+
+        if (st.deliveryEnabled && billedKm > 0) {
+          rawSingleTrip = Math.round(billedKm * EZM_DELIV_CFG.ratePerKm * modeInfo.coeff);
+          minApplied = rawSingleTrip < EZM_DELIV_CFG.minTripCost;
+          singleTripCost = Math.max(EZM_DELIV_CFG.minTripCost, rawSingleTrip);
+          deliveryTotal = singleTripCost * trucksCount;
+        }
+
+        const grandTotal = materialsTotal + deliveryTotal;
         const days = calcSuggestedDays(totalM3, st.antiseptic, hasStairs);
         const readyDate = addRfWorkDays(st.startDate, days);
         const truckPct = Math.min(100, Math.round((totalM3 / 45) * 100));
+        const cadastralTrapWarn = Boolean(st.deliveryEnabled && String(st.cadastralNo || '').trim() && !String(st.unloadPoint || '').trim());
 
-        return { lines, totalSum, discountPct, discountAmt, antiCost, antiRate, grandTotal, totalM3, totalPcs, totalStairsPogM, days, readyDate, truckPct };
+        return {
+          lines, materialsRawSum, discountPct, discountAmt, antiCost, antiRate,
+          materialsTotal, vat5, trucksCount, rawKm, billedKm, kmWasRoundedUp,
+          modeInfo, rawSingleTrip, singleTripCost, minApplied, deliveryTotal,
+          grandTotal, totalM3, totalPcs, totalStairsPogM, days, readyDate, truckPct, cadastralTrapWarn
+        };
+      }
+
+      function buildYandexRouteUrl(unloadPoint) {
+        const dest = String(unloadPoint || '').trim();
+        return 'https://yandex.ru/maps/?rtext=58.3688,45.5122~' + encodeURIComponent(dest) + '&rtt=auto';
       }
 
       function buildEstimateShareText(st, res) {
-        const payLabel = st.payMode === 'cash' ? 'Наличный расчёт' : 'Безнал (+7%, в т.ч. НДС 5%)';
+        const payLabel = st.payMode === 'cash'
+          ? 'Наличный расчёт (без НДС)'
+          : 'Безналичный расчёт (+7%, в т.ч. НДС 5% по материалу)';
         const lines = [
-          'Предварительный расчёт заказа (кабинет езмдом.рф):',
-          'Оплата: ' + payLabel
+          'Предварительный расчёт заявки (портал езмдом.рф):',
+          'Форма оплаты материала: ' + payLabel
         ];
         res.lines.forEach((ln, i) => {
-          const qtyStr = ln.qty.toLocaleString('ru-RU', { maximumFractionDigits: 3 });
-          const pcsPart = ln.pcs > 0 ? `${ln.pcs.toLocaleString('ru-RU')} шт. (${qtyStr} ${ln.item.unit})` : `${qtyStr} ${ln.item.unit}`;
-          lines.push(`${i + 1}. ${ln.item.name} — ${pcsPart} × ${fmtRub(ln.unitPrice)} = ${fmtRub(ln.lineSum)}`);
+          const qtyStr = ln.qty.toLocaleString('ru-RU', { minimumFractionDigits: ln.item.unit === 'м³' ? 3 : 0, maximumFractionDigits: 3 });
+          const pcsPart = ln.pcs > 0 ? (ln.pcs.toLocaleString('ru-RU') + ' шт. (' + qtyStr + ' ' + ln.item.unit + ')') : (qtyStr + ' ' + ln.item.unit);
+          lines.push((i + 1) + '. ' + ln.item.name + ' — ' + pcsPart + ' × ' + fmtRub(ln.unitPrice) + ' = ' + fmtRub(ln.lineSum));
         });
         if (res.antiCost > 0) {
-          lines.push(`+ Антисептирование (Неомид 440 Эко): ${res.totalM3.toFixed(2)} м³ × ${fmtRub(res.antiRate)} = ${fmtRub(res.antiCost)}`);
+          lines.push('+ Антисептирование (Неомид 440 Эко): ' + res.totalM3.toFixed(3) + ' м³ × ' + fmtRub(res.antiRate) + ' = ' + fmtRub(res.antiCost));
         }
         if (res.discountAmt > 0) {
-          lines.push(`Оптовая скидка на лестничные элементы (−${res.discountPct}%): −${fmtRub(res.discountAmt)}`);
+          lines.push('Оптовая скидка на лестничные элементы (−' + res.discountPct + '%): −' + fmtRub(res.discountAmt));
         }
-        lines.push(`ИТОГО материалы (без доставки): ${fmtRub(res.grandTotal)}`);
+        lines.push('---');
+        lines.push('ИТОГО МАТЕРИАЛЫ: ' + fmtRub(res.materialsTotal));
+        if (st.payMode === 'beznal') {
+          lines.push('В том числе НДС 5% (строго по материалу): ' + fmtRub(res.vat5));
+        } else {
+          lines.push('Налогообложение материала: Без НДС (наличный расчёт)');
+        }
+        if (st.deliveryEnabled) {
+          if (res.billedKm > 0) {
+            lines.push(
+              'ДОСТАВКА ЕВРОФУРОЙ (нал, оплачивается отдельно, не входит в базу НДС 5% по материалу): ' +
+              fmtRub(res.deliveryTotal) + ' (' + res.trucksCount + ' рейс., ' + res.billedKm + ' км, ' + res.modeInfo.short +
+              (res.minApplied ? ', мин. чек ' + fmtRub(EZM_DELIV_CFG.minTripCost) : '') + ')'
+            );
+          } else {
+            lines.push('ДОСТАВКА ЕВРОФУРОЙ (от г. Шарья, нал отдельно): расстояние не указано — требуется расчёт диспетчера.');
+          }
+          if (String(st.unloadPoint || '').trim()) lines.push('Адрес / координаты въезда: ' + String(st.unloadPoint).trim());
+          if (String(st.cadastralNo || '').trim()) lines.push('Кадастровый номер (вспомогательно): ' + String(st.cadastralNo).trim());
+          if (String(st.foremanNote || '').trim()) lines.push('Комментарий прораба по подъезду: ' + String(st.foremanNote).trim());
+        } else {
+          lines.push('ДОСТАВКА: Самовывоз со склада производства (г. Шарья) — 0 ₽');
+        }
+        lines.push('ИТОГО ОРИЕНТИРОВОЧНО (материал + доставка): ' + fmtRub(res.grandTotal));
         if (res.totalM3 > 0 || res.totalPcs > 0) {
-          const pcsSummary = res.totalPcs > 0 ? ` • ${res.totalPcs.toLocaleString('ru-RU')} шт.` : '';
-          lines.push(`Объём: ${res.totalM3.toFixed(2)} м³${pcsSummary} (${res.totalM3 > 45 ? '~' + (res.totalM3 / 45).toFixed(1) + ' фуры' : res.truckPct + '% фуры 45 м³'})`);
+          const pcsSummary = res.totalPcs > 0 ? (' • ' + res.totalPcs.toLocaleString('ru-RU') + ' шт.') : '';
+          lines.push('Объём: ' + res.totalM3.toFixed(3) + ' м³' + pcsSummary + ' (' + (res.totalM3 > 45 ? ('~' + res.trucksCount + ' еврофуры') : (res.truckPct + '% фуры 45 м³')) + ')');
         }
-        lines.push(`Ориентир сроков: ${res.days} раб. дн., готовность ~${formatDateRU(res.readyDate)} (старт ${formatDateRU(st.startDate)})`);
+        lines.push('Ориентир производства: ' + res.days + ' раб. дн., готовность ~' + formatDateRU(res.readyDate) + ' (старт ' + formatDateRU(st.startDate) + ')');
+        lines.push('Примечание: расчёт предварительный, итоговая ставка доставки фиксируется диспетчером под конкретную машину и маршрут (расстояние по дорогам общего пользования). Бесплатная выгрузка до ' + EZM_DELIV_CFG.freeUnloadHours + ' ч, далее простой ' + fmtRub(EZM_DELIV_CFG.downtimePerHour) + '/ч; при непроезде 20 т фуры — перегруз за счёт заказчика.');
         return lines.join('\n');
       }
 
       function updateEstimateSummaryInPlace(root, st, res) {
         res.lines.forEach(ln => {
-          const rowEl = root.querySelector(`[data-calc-row="${ln.row.id}"]`);
+          const rowEl = root.querySelector('[data-calc-row="' + ln.row.id + '"]');
           if (!rowEl) return;
           const sumEl = rowEl.querySelector('[data-calc-line-sum]');
           const subEl = rowEl.querySelector('[data-calc-line-sub]');
           if (sumEl) sumEl.textContent = fmtRub(ln.lineSum);
           if (subEl) subEl.textContent = fmtRub(ln.unitPrice) + '/' + ln.item.unit;
         });
+
+        const matEl = root.querySelector('[data-calc-mat-total]');
+        if (matEl) matEl.textContent = fmtRub(res.materialsTotal);
+
+        const vatEl = root.querySelector('[data-calc-vat-line]');
+        if (vatEl) {
+          vatEl.textContent = st.payMode === 'beznal'
+            ? ('В т.ч. НДС 5% (по материалу): ' + fmtRub(res.vat5))
+            : 'Без НДС (наличный расчёт)';
+        }
+
+        const delivEl = root.querySelector('[data-calc-deliv-total]');
+        if (delivEl) {
+          if (!st.deliveryEnabled) delivEl.textContent = '0 ₽ (самовывоз)';
+          else if (res.billedKm <= 0) delivEl.textContent = 'Укажите км';
+          else delivEl.textContent = fmtRub(res.deliveryTotal);
+        }
+
+        const delivSubEl = root.querySelector('[data-calc-deliv-sub]');
+        if (delivSubEl) {
+          if (!st.deliveryEnabled) {
+            delivSubEl.textContent = 'Самовывоз со склада (г. Шарья)';
+          } else if (res.billedKm <= 0) {
+            delivSubEl.textContent = 'От г. Шарья • нал отдельно от НДС материала';
+          } else {
+            const minNote = res.minApplied ? (' • мин. чек ' + fmtRub(EZM_DELIV_CFG.minTripCost)) : '';
+            const rndNote = res.kmWasRoundedUp ? (' (↑ с ' + res.rawKm + ')') : '';
+            delivSubEl.textContent = res.trucksCount + ' рейс. • ' + res.billedKm + ' км' + rndNote + ' • ' + res.modeInfo.short + minNote + ' • нал отдельно';
+          }
+        }
+
+        const formulaEl = root.querySelector('[data-calc-deliv-formula]');
+        if (formulaEl) {
+          if (res.billedKm <= 0) {
+            formulaEl.textContent = 'Введите км от г. Шарья — дробные км автоматически округляются вверх до целого; мин. чек рейса ' + fmtRub(EZM_DELIV_CFG.minTripCost) + '.';
+          } else {
+            const rndTxt = res.kmWasRoundedUp ? (res.rawKm + ' → ' + res.billedKm + ' км (округлено вверх)') : (res.billedKm + ' км');
+            const calcPart = rndTxt + ' × ' + fmtRub(EZM_DELIV_CFG.ratePerKm) + ' × ' + res.modeInfo.coeff + ' = ' + fmtRub(res.rawSingleTrip);
+            const minPart = res.minApplied ? (' → применён мин. чек подачи ' + fmtRub(EZM_DELIV_CFG.minTripCost)) : '';
+            const truckPart = res.trucksCount > 1 ? (' × ' + res.trucksCount + ' фуры = ' + fmtRub(res.deliveryTotal)) : (' → ' + fmtRub(res.deliveryTotal));
+            formulaEl.textContent = calcPart + minPart + truckPart;
+          }
+        }
+
+        const cadWarnEl = root.querySelector('[data-calc-cad-warn]');
+        if (cadWarnEl) cadWarnEl.style.display = res.cadastralTrapWarn ? 'block' : 'none';
+
+        const mapsLink = root.querySelector('[data-calc-ymaps]');
+        if (mapsLink) mapsLink.href = buildYandexRouteUrl(st.unloadPoint);
+
         const gEl = root.querySelector('[data-calc-grand]');
         if (gEl) gEl.textContent = fmtRub(res.grandTotal);
+
         const dEl = root.querySelector('[data-calc-discount]');
         if (dEl) {
-          dEl.textContent = res.discountAmt > 0 ? `✓ Скидка −${res.discountPct}% на лестницы (−${fmtRub(res.discountAmt)})` : '';
+          dEl.textContent = res.discountAmt > 0 ? ('✓ Скидка −' + res.discountPct + '% на лестницы (−' + fmtRub(res.discountAmt) + ')') : '';
           dEl.style.display = res.discountAmt > 0 ? 'block' : 'none';
         }
         const aEl = root.querySelector('[data-calc-anti-cost]');
         if (aEl) {
-          aEl.textContent = res.antiCost > 0 ? `В т.ч. антисептирование: ${fmtRub(res.antiCost)}` : '';
+          aEl.textContent = res.antiCost > 0 ? ('В т.ч. антисептирование: ' + fmtRub(res.antiCost)) : '';
           aEl.style.display = res.antiCost > 0 ? 'block' : 'none';
         }
         const vEl = root.querySelector('[data-calc-vol]');
         if (vEl) {
-          const volParts = [`${res.totalM3.toFixed(2)} м³`];
-          if (res.totalStairsPogM > 0) volParts.push(`${res.totalStairsPogM.toFixed(0)} пог. м`);
-          if (res.totalPcs > 0) volParts.push(`${res.totalPcs.toLocaleString('ru-RU')} шт.`);
+          const volParts = [res.totalM3.toFixed(3) + ' м³'];
+          if (res.totalStairsPogM > 0) volParts.push(res.totalStairsPogM.toFixed(0) + ' пог. м');
+          if (res.totalPcs > 0) volParts.push(res.totalPcs.toLocaleString('ru-RU') + ' шт.');
           vEl.textContent = volParts.join(' • ');
         }
         const barEl = root.querySelector('[data-calc-truck-bar]');
-        if (barEl) barEl.style.width = `${res.truckPct}%`;
+        if (barEl) barEl.style.width = res.truckPct + '%';
         const tEl = root.querySelector('[data-calc-truck-txt]');
-        if (tEl) tEl.textContent = res.totalM3 > 45 ? `Потребуется ~${(res.totalM3 / 45).toFixed(1)} еврофуры` : `${res.truckPct}% от фуры (45 м³)`;
+        if (tEl) tEl.textContent = res.totalM3 > 45 ? ('Потребуется ~' + res.trucksCount + ' еврофуры (по ~45 м³)') : (res.truckPct + '% от фуры (45 м³)');
         const rEl = root.querySelector('[data-calc-ready]');
-        if (rEl) rEl.textContent = `~${formatDateRU(res.readyDate)}`;
+        if (rEl) rEl.textContent = '~' + formatDateRU(res.readyDate);
         const daysEl = root.querySelector('[data-calc-days]');
-        if (daysEl) daysEl.textContent = `${res.days} раб. дн.`;
+        if (daysEl) daysEl.textContent = res.days + ' раб. дн.';
+
         const shareText = buildEstimateShareText(st, res);
         root.dataset.shareText = shareText;
         const mailA = root.querySelector('[data-calc-mail]');
@@ -10679,123 +10865,225 @@
           groups.get(c.group).push(c);
         });
         const buildOptions = (selectedKey) => Array.from(groups.entries()).map(([gName, items]) =>
-          `<optgroup label="${escHtml(gName)}">` +
+          '<optgroup label="' + escHtml(gName) + '">' +
           items.map(it => {
             const p = st.payMode === 'cash' ? it.cash : it.beznal;
-            return `<option value="${escHtml(it.key)}" ${it.key === selectedKey ? 'selected' : ''}>${escHtml(it.name)} — ${fmtRub(p)}/${escHtml(it.unit)}</option>`;
+            return '<option value="' + escHtml(it.key) + '"' + (it.key === selectedKey ? ' selected' : '') + '>' + escHtml(it.name) + ' — ' + fmtRub(p) + '/' + escHtml(it.unit) + '</option>';
           }).join('') +
-          `</optgroup>`
+          '</optgroup>'
         ).join('');
 
         const rowsHtml = res.lines.map((ln) => {
           const canPcs = ln.pieceFactor > 0;
           const volDisplay = ln.qty ? Number(ln.qty.toFixed(3)) : 0;
-          return `
-            <div data-calc-row="${ln.row.id}" class="ezm-calc-row">
-              <select data-act="item" data-id="${ln.row.id}" class="ezm-calc-item-sel" style="width:100%;min-width:0;">${buildOptions(ln.row.key)}</select>
-              <div class="ezm-calc-field-box">
-                <span class="ezm-calc-m-lbl">Шт.</span>
-                <input data-act="pcs" data-id="${ln.row.id}" type="number" min="0" step="1" ${canPcs ? '' : 'disabled'} placeholder="${canPcs ? 'Шт.' : '—'}" value="${canPcs ? escHtml(ln.pcs) : ''}" style="width:100%;text-align:right;" />
-              </div>
-              <div class="ezm-calc-field-box">
-                <span class="ezm-calc-m-lbl">Объём (${escHtml(ln.item.unit)})</span>
-                <input data-act="vol" data-id="${ln.row.id}" type="number" min="0" step="0.01" placeholder="${escHtml(ln.item.unit)}" value="${escHtml(volDisplay)}" style="width:100%;text-align:right;" />
-              </div>
-              <div class="ezm-calc-sum-wrap">
-                <div data-calc-line-sum style="font-size:13.5px;font-weight:900;color:#1F1D1A;">${fmtRub(ln.lineSum)}</div>
-                <div data-calc-line-sub style="font-size:10px;font-weight:700;color:#6B655E;">${fmtRub(ln.unitPrice)}/${escHtml(ln.item.unit)}</div>
-                ${ln.pieceLabel ? `<div class="ezm-calc-unit-hint">${escHtml(ln.pieceLabel)}</div>` : ''}
-              </div>
-              <button data-act="del" data-id="${ln.row.id}" type="button" class="ezm-calc-del-btn" title="Удалить строку" style="width:34px;height:34px;border-radius:10px;background:#FFFFFF;border:1px solid #DFD3C1;color:#9A4E2E;font-weight:900;cursor:pointer;">✕</button>
-            </div>
-          `;
+          return '<div data-calc-row="' + ln.row.id + '" class="ezm-calc-row">' +
+            '<select data-act="item" data-id="' + ln.row.id + '" class="ezm-calc-item-sel" style="width:100%;min-width:0;">' + buildOptions(ln.row.key) + '</select>' +
+            '<div class="ezm-calc-field-box">' +
+              '<span class="ezm-calc-m-lbl">Шт.</span>' +
+              '<input data-act="pcs" data-id="' + ln.row.id + '" type="number" min="0" step="1"' + (canPcs ? '' : ' disabled') + ' placeholder="' + (canPcs ? 'Шт.' : '—') + '" value="' + (canPcs ? escHtml(ln.pcs) : '') + '" style="width:100%;text-align:right;" />' +
+            '</div>' +
+            '<div class="ezm-calc-field-box">' +
+              '<span class="ezm-calc-m-lbl">Объём (' + escHtml(ln.item.unit) + ')</span>' +
+              '<input data-act="vol" data-id="' + ln.row.id + '" type="number" min="0" step="0.001" placeholder="' + escHtml(ln.item.unit) + '" value="' + escHtml(volDisplay) + '" style="width:100%;text-align:right;" />' +
+            '</div>' +
+            '<div class="ezm-calc-sum-wrap">' +
+              '<div data-calc-line-sum style="font-size:13.5px;font-weight:900;color:#1F1D1A;">' + fmtRub(ln.lineSum) + '</div>' +
+              '<div data-calc-line-sub style="font-size:10px;font-weight:700;color:#6B655E;">' + fmtRub(ln.unitPrice) + '/' + escHtml(ln.item.unit) + '</div>' +
+              (ln.pieceLabel ? ('<div class="ezm-calc-unit-hint">' + escHtml(ln.pieceLabel) + '</div>') : '') +
+            '</div>' +
+            '<button data-act="del" data-id="' + ln.row.id + '" type="button" class="ezm-calc-del-btn" title="Удалить строку" style="width:34px;height:34px;border-radius:10px;background:#FFFFFF;border:1px solid #DFD3C1;color:#9A4E2E;font-weight:900;cursor:pointer;">✕</button>' +
+          '</div>';
         }).join('');
 
-        const volSummaryParts = [`${res.totalM3.toFixed(2)} м³`];
-        if (res.totalStairsPogM > 0) volSummaryParts.push(`${res.totalStairsPogM.toFixed(0)} пог. м`);
-        if (res.totalPcs > 0) volSummaryParts.push(`${res.totalPcs.toLocaleString('ru-RU')} шт.`);
+        const volSummaryParts = [res.totalM3.toFixed(3) + ' м³'];
+        if (res.totalStairsPogM > 0) volSummaryParts.push(res.totalStairsPogM.toFixed(0) + ' пог. м');
+        if (res.totalPcs > 0) volSummaryParts.push(res.totalPcs.toLocaleString('ru-RU') + ' шт.');
 
         const shareText = buildEstimateShareText(st, res);
         root.dataset.shareText = shareText;
         const mailHref = 'mailto:pro@evgenij-andronov.ru?subject=' + encodeURIComponent('Заявка на расчёт заказа (' + fmtRub(res.grandTotal) + ')') + '&body=' + encodeURIComponent(shareText);
 
-        root.innerHTML = `
-          <div style="background:linear-gradient(135deg,#181614 0%,#2A231E 100%);color:#FFFFFF;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
-            <div style="min-width:0;flex:1 1 280px;">
-              <div style="font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#F2BE54;">Самостоятельный расчёт без ожидания менеджера</div>
-              <h3 style="margin:2px 0 0 0;font-size:18px;font-weight:900;color:#FFFFFF;">🧮 Калькулятор стоимости и сроков нового заказа</h3>
-              <div style="font-size:11.5px;color:#CFC5B9;margin-top:2px;">Вводите количество в <b>штуках (Шт.)</b> или сразу в <b>м³ / пог. м</b> — поля пересчитываются автоматически</div>
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <div style="display:flex;background:#2E2924;padding:4px;border-radius:12px;border:1px solid rgba(255,255,255,.15);gap:4px;">
-                <button data-pay="cash" type="button" style="padding:7px 12px;border-radius:9px;font-size:11.5px;font-weight:800;border:none;cursor:pointer;background:${st.payMode === 'cash' ? '#15803D' : 'transparent'};color:${st.payMode === 'cash' ? '#FFFFFF' : '#D5CCC2'};">Наличный</button>
-                <button data-pay="beznal" type="button" style="padding:7px 12px;border-radius:9px;font-size:11.5px;font-weight:800;border:none;cursor:pointer;background:${st.payMode === 'beznal' ? '#B35327' : 'transparent'};color:${st.payMode === 'beznal' ? '#FFFFFF' : '#D5CCC2'};">Безнал (+7%)</button>
-              </div>
-              ${isModal ? `<button data-calc-close type="button" aria-label="Закрыть" style="width:36px;height:36px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#FFFFFF;font-size:16px;font-weight:900;cursor:pointer;flex-shrink:0;">✕</button>` : ''}
-            </div>
-          </div>
+        const tripModesHtml = [
+          { id: 'one_way', title: 'В одну сторону (×1.0)', sub: 'Попутка / догруз • ' + EZM_DELIV_CFG.ratePerKm + ' ₽/км' },
+          { id: 'return_partial', title: 'С возвратом (×' + EZM_DELIV_CFG.returnCoeff + ')', sub: 'Типовое плечо без гарантии обратки' },
+          { id: 'round_trip', title: 'Круговой рейс (×2.0)', sub: 'Порожний возврат • гарантированная подача' }
+        ].map(m => {
+          const isAct = st.tripMode === m.id;
+          return '<button type="button" data-trip-mode="' + m.id + '" class="ezm-deliv-mode-btn' + (isAct ? ' is-active' : '') + '">' +
+            '<span class="ezm-dm-title">' + escHtml(m.title) + '</span>' +
+            '<span class="ezm-dm-sub">' + escHtml(m.sub) + '</span>' +
+          '</button>';
+        }).join('');
 
-          <div style="padding:16px 18px;display:flex;flex-direction:column;gap:12px;">
-            <div style="display:flex;flex-direction:column;gap:8px;">
-              <div class="ezm-calc-head-desktop">
-                <span>Позиция из прайса</span>
-                <span style="text-align:right;">Штук (шт.)</span>
-                <span style="text-align:right;">Объём (м³ / п.м)</span>
-                <span style="text-align:right;">Сумма</span>
-                <span></span>
-              </div>
-              ${rowsHtml}
-            </div>
+        const oneWayWarnHtml = st.tripMode === 'one_way'
+          ? '<div class="ezm-deliv-warn-amber">⚠ Тариф ' + EZM_DELIV_CFG.ratePerKm + ' ₽/км в одну сторону работает только при наличии попутного груза на обратном пути (из г. Шарья по части направлений, напр. Нижегородская обл., обратная загрузка есть не всегда — без попутки ставка пересчитывается по круговому рейсу).</div>'
+          : '';
 
-            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
-              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-                <button data-calc-add type="button" style="padding:9px 14px;border-radius:12px;background:#1F1D1A;color:#FFFFFF;font-size:12px;font-weight:800;border:none;cursor:pointer;">+ Добавить позицию</button>
-                <label style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:12px;background:#EEF6EF;border:1.5px solid #ABC7AF;font-size:12px;font-weight:800;color:#1D3D24;cursor:pointer;">
-                  <input data-calc-anti type="checkbox" ${st.antiseptic ? 'checked' : ''} style="accent-color:#15803D;width:15px;height:15px;" />
-                  <span>Антисептирование Неомид 440 (+${fmtRub(res.antiRate)}/м³, +3 дн.)</span>
-                </label>
-              </div>
-              <label style="display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#4A453F;">
-                <span>Планируемый старт:</span>
-                <input data-calc-start type="date" value="${escHtml(st.startDate)}" />
-              </label>
-            </div>
+        const formulaInitial = res.billedKm <= 0
+          ? ('Введите км от г. Шарья — дробные км автоматически округляются вверх до целого; мин. чек рейса ' + fmtRub(EZM_DELIV_CFG.minTripCost) + '.')
+          : ((res.kmWasRoundedUp ? (res.rawKm + ' → ' + res.billedKm + ' км (округлено вверх)') : (res.billedKm + ' км')) +
+            ' × ' + fmtRub(EZM_DELIV_CFG.ratePerKm) + ' × ' + res.modeInfo.coeff + ' = ' + fmtRub(res.rawSingleTrip) +
+            (res.minApplied ? (' → применён мин. чек подачи ' + fmtRub(EZM_DELIV_CFG.minTripCost)) : '') +
+            (res.trucksCount > 1 ? (' × ' + res.trucksCount + ' фуры = ' + fmtRub(res.deliveryTotal)) : (' → ' + fmtRub(res.deliveryTotal))));
 
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:14px;border-radius:18px;background:linear-gradient(135deg,#FBF4E4 0%,#F4E9D2 100%);border:1.5px solid #DFC58E;">
-              <div>
-                <div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Предварительная сумма (без доставки)</div>
-                <div data-calc-grand style="font-size:22px;font-weight:900;color:#1F1D1A;line-height:1.15;margin-top:2px;">${fmtRub(res.grandTotal)}</div>
-                <div data-calc-discount style="font-size:11px;font-weight:800;color:#15803D;margin-top:2px;display:${res.discountAmt > 0 ? 'block' : 'none'};">${res.discountAmt > 0 ? '✓ Скидка −' + res.discountPct + '% на лестницы (−' + fmtRub(res.discountAmt) + ')' : ''}</div>
-                <div data-calc-anti-cost style="font-size:11px;font-weight:700;color:#5A544D;display:${res.antiCost > 0 ? 'block' : 'none'};">${res.antiCost > 0 ? 'В т.ч. антисептирование: ' + fmtRub(res.antiCost) : ''}</div>
-              </div>
-              <div>
-                <div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Объём, штуки и загрузка еврофуры</div>
-                <div data-calc-vol style="font-size:17px;font-weight:900;color:#1F1D1A;margin-top:2px;">${escHtml(volSummaryParts.join(' • '))}</div>
-                <div style="height:7px;background:#E5D9BE;border-radius:999px;overflow:hidden;margin-top:5px;">
-                  <div data-calc-truck-bar style="height:100%;width:${res.truckPct}%;background:linear-gradient(90deg,#15803D,#D9825B);border-radius:999px;"></div>
-                </div>
-                <div data-calc-truck-txt style="font-size:10.5px;font-weight:700;color:#5A544D;margin-top:2px;">${res.totalM3 > 45 ? 'Потребуется ~' + (res.totalM3 / 45).toFixed(1) + ' еврофуры' : res.truckPct + '% от фуры (45 м³)'}</div>
-              </div>
-              <div>
-                <div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Оценочный срок (с праздниками РФ)</div>
-                <div data-calc-ready style="font-size:18px;font-weight:900;color:#9A4E2E;margin-top:2px;">~${formatDateRU(res.readyDate)}</div>
-                <div style="font-size:11px;font-weight:700;color:#5A544D;margin-top:2px;">Производство: <b data-calc-days>${res.days} раб. дн.</b></div>
-              </div>
-            </div>
+        const delivTotalText = !st.deliveryEnabled
+          ? '0 ₽ (самовывоз)'
+          : (res.billedKm <= 0 ? 'Укажите км' : fmtRub(res.deliveryTotal));
 
-            ${st.toast ? `<div style="padding:9px 12px;border-radius:12px;background:#DCFCE7;border:1px solid #86EFAC;color:#166534;font-size:12px;font-weight:800;">${escHtml(st.toast)}</div>` : ''}
+        const delivSubText = !st.deliveryEnabled
+          ? 'Самовывоз со склада (г. Шарья)'
+          : (res.billedKm <= 0
+              ? 'От г. Шарья • нал отдельно от НДС материала'
+              : (res.trucksCount + ' рейс. • ' + res.billedKm + ' км' + (res.kmWasRoundedUp ? (' (↑ с ' + res.rawKm + ')') : '') + ' • ' + res.modeInfo.short + (res.minApplied ? (' • мин. чек ' + fmtRub(EZM_DELIV_CFG.minTripCost)) : '') + ' • нал отдельно'));
 
-            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">
-              <div style="display:flex;flex-wrap:wrap;gap:8px;">
-                <button data-calc-copy type="button" style="padding:10px 14px;border-radius:12px;background:#1F1D1A;color:#FFFFFF;font-size:12px;font-weight:800;border:none;cursor:pointer;">📋 Скопировать расчёт</button>
-                <a data-calc-max href="https://max.ru/" target="_blank" rel="noopener noreferrer" style="padding:10px 14px;border-radius:12px;background:#5B5CE6;color:#FFFFFF;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">💬 Отправить в MAX</a>
-                <a data-calc-tg href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" style="padding:10px 14px;border-radius:12px;background:#0284C7;color:#FFFFFF;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">✈ Telegram @EZMDOM</a>
-                <a data-calc-mail href="${mailHref}" style="padding:10px 14px;border-radius:12px;background:#FFFFFF;border:1.5px solid #D1C2AC;color:#1F1D1A;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">✉ На почту</a>
-              </div>
-              <div style="font-size:10.5px;color:#6B655E;font-weight:600;">Расчёт носит справочный характер • Текущий договор не изменяется</div>
-            </div>
-          </div>
-        `;
+        root.innerHTML =
+          '<div style="background:linear-gradient(135deg,#181614 0%,#2A231E 100%);color:#FFFFFF;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">' +
+            '<div style="min-width:0;flex:1 1 260px;">' +
+              '<div style="font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#F2BE54;">Самостоятельный расчёт без ожидания менеджера</div>' +
+              '<h3 style="margin:2px 0 0 0;font-size:17px;font-weight:900;color:#FFFFFF;">🧮 Калькулятор заявки и доставки еврофурой</h3>' +
+              '<div style="font-size:11px;color:#CFC5B9;margin-top:2px;">Объём до <b>0.001 м³</b>, км <b>вверх до целого</b>, суммы в целых ₽ • НДС 5% строго по материалу</div>' +
+            '</div>' +
+            '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+              '<div style="display:flex;background:#2E2924;padding:4px;border-radius:12px;border:1px solid rgba(255,255,255,.15);gap:4px;">' +
+                '<button data-pay="cash" type="button" style="padding:7px 11px;border-radius:9px;font-size:11px;font-weight:800;border:none;cursor:pointer;background:' + (st.payMode === 'cash' ? '#15803D' : 'transparent') + ';color:' + (st.payMode === 'cash' ? '#FFFFFF' : '#D5CCC2') + ';">Нал (без НДС)</button>' +
+                '<button data-pay="beznal" type="button" style="padding:7px 11px;border-radius:9px;font-size:11px;font-weight:800;border:none;cursor:pointer;background:' + (st.payMode === 'beznal' ? '#B35327' : 'transparent') + ';color:' + (st.payMode === 'beznal' ? '#FFFFFF' : '#D5CCC2') + ';">Безнал (+7%, НДС 5%)</button>' +
+              '</div>' +
+              (isModal ? '<button data-calc-close type="button" aria-label="Закрыть" style="width:36px;height:36px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#FFFFFF;font-size:16px;font-weight:900;cursor:pointer;flex-shrink:0;">✕</button>' : '') +
+            '</div>' +
+          '</div>' +
+
+          '<div style="padding:14px 16px;display:flex;flex-direction:column;gap:12px;">' +
+            '<div style="display:flex;flex-direction:column;gap:8px;">' +
+              '<div class="ezm-calc-head-desktop">' +
+                '<span>Позиция из прайса</span>' +
+                '<span style="text-align:right;">Штук (шт.)</span>' +
+                '<span style="text-align:right;">Объём (м³ / п.м)</span>' +
+                '<span style="text-align:right;">Сумма</span>' +
+                '<span></span>' +
+              '</div>' +
+              rowsHtml +
+            '</div>' +
+
+            '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">' +
+              '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+                '<button data-calc-add type="button" style="padding:9px 14px;border-radius:12px;background:#1F1D1A;color:#FFFFFF;font-size:12px;font-weight:800;border:none;cursor:pointer;">+ Добавить позицию</button>' +
+                '<label style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:12px;background:#EEF6EF;border:1.5px solid #ABC7AF;font-size:12px;font-weight:800;color:#1D3D24;cursor:pointer;">' +
+                  '<input data-calc-anti type="checkbox"' + (st.antiseptic ? ' checked' : '') + ' style="accent-color:#15803D;width:15px;height:15px;" />' +
+                  '<span>Антисептирование Неомид 440 (+' + fmtRub(res.antiRate) + '/м³, +3 дн.)</span>' +
+                '</label>' +
+              '</div>' +
+              '<label style="display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#4A453F;">' +
+                '<span>Планируемый старт:</span>' +
+                '<input data-calc-start type="date" value="' + escHtml(st.startDate) + '" />' +
+              '</label>' +
+            '</div>' +
+
+            '<div class="ezm-deliv-card">' +
+              '<div class="ezm-deliv-head">' +
+                '<label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;">' +
+                  '<input data-calc-deliv-toggle type="checkbox"' + (st.deliveryEnabled ? ' checked' : '') + ' style="accent-color:#9A4E2E;width:17px;height:17px;cursor:pointer;" />' +
+                  '<div>' +
+                    '<div style="font-size:13.5px;font-weight:900;color:#1F1D1A;">🚛 Расчёт доставки еврофурой (до 20 т / ~45–50 м³, бок/верх/зад)</div>' +
+                    '<div style="font-size:11px;font-weight:600;color:#5A544D;">Отгрузка со склада в г. Шарья • Оплата логистики отдельно (нал, без НДС материала)</div>' +
+                  '</div>' +
+                '</label>' +
+                '<span class="ezm-deliv-min-pill">Мин. чек рейса: ' + fmtRub(EZM_DELIV_CFG.minTripCost) + '</span>' +
+              '</div>' +
+
+              (st.deliveryEnabled ? (
+                '<div class="ezm-deliv-body">' +
+                  '<div>' +
+                    '<div class="ezm-deliv-sec-lbl">1. Режим рейса (учёт обратного плеча / порожнего возврата):</div>' +
+                    '<div class="ezm-deliv-modes-grid">' + tripModesHtml + '</div>' +
+                    oneWayWarnHtml +
+                  '</div>' +
+
+                  '<div class="ezm-deliv-km-grid">' +
+                    '<label class="ezm-deliv-field">' +
+                      '<span>2. Расстояние по дорогам от г. Шарья, км *</span>' +
+                      '<input data-deliv-km type="number" min="0" max="5000" step="0.1" placeholder="Напр.: 355 (Шарья → Каменки)" value="' + escHtml(st.distanceKm) + '" />' +
+                    '</label>' +
+                    '<div class="ezm-deliv-field" style="justify-content:flex-end;">' +
+                      '<span>Проверить километраж по трассе:</span>' +
+                      '<a data-calc-ymaps href="' + buildYandexRouteUrl(st.unloadPoint) + '" target="_blank" rel="noopener noreferrer" class="ezm-ymaps-btn">🗺 Маршрут от г. Шарья (Яндекс.Карты ↗)</a>' +
+                    '</div>' +
+                  '</div>' +
+
+                  '<div data-calc-deliv-formula class="ezm-deliv-formula">' + escHtml(formulaInitial) + '</div>' +
+
+                  '<div class="ezm-deliv-geo-grid">' +
+                    '<label class="ezm-deliv-field">' +
+                      '<span>3. Координаты точки въезда или точный адрес выгрузки *</span>' +
+                      '<input data-deliv-addr type="text" placeholder="Напр.: 56.0842, 43.9125 или с. Каменки, въезд со стороны трассы" value="' + escHtml(st.unloadPoint) + '" />' +
+                    '</label>' +
+                    '<label class="ezm-deliv-field">' +
+                      '<span>Кадастровый номер (КН, вспомогательно)</span>' +
+                      '<input data-deliv-kn type="text" placeholder="Напр.: 52:24:0040102:145 (уточните съезд/ворота)" value="' + escHtml(st.cadastralNo) + '" />' +
+                    '</label>' +
+                  '</div>' +
+
+                  '<div data-calc-cad-warn class="ezm-deliv-warn-red" style="display:' + (res.cadastralTrapWarn ? 'block' : 'none') + ';">' +
+                    '⚠ <b>Кадастровый номер не задаёт точку подъезда</b> (центр участка может быть в поле, за оврагом или в закрытом СНТ). Обязательно заполните координаты точки въезда/ворот или адрес с ориентиром!' +
+                  '</div>' +
+
+                  '<label class="ezm-deliv-field">' +
+                    '<span>Комментарий прораба по подъезду (ворота, грунтовка, весовые рамки, мосты, провода):</span>' +
+                    '<input data-deliv-note type="text" placeholder="Напр.: подъезд асфальт + 150 м щебень, ворота 4,5 м, разгрузка краном сбоку" value="' + escHtml(st.foremanNote) + '" />' +
+                  '</label>' +
+
+                  '<div class="ezm-deliv-rules">' +
+                    '<div>• <b>Норматив выгрузки и проезд:</b> бесплатное окно выгрузки — <b>до ' + EZM_DELIV_CFG.freeUnloadHours + ' ч</b>, далее простой <b>' + fmtRub(EZM_DELIV_CFG.downtimePerHour) + '/час</b>. При невозможности подъезда 20-тонной фуры (длина ~16,5 м) перегруз на манипулятор/газель — за счёт заказчика.</div>' +
+                    '<div>• <b>Дисклеймер:</b> расстояние ориентировочное (по дорогам общего пользования), не заменяет согласование маршрута с учётом весовых рамок и знаков. Расчёт предварительный; итоговая ставка фиксируется диспетчером под конкретную машину и маршрут.</div>' +
+                  '</div>' +
+                '</div>'
+              ) : (
+                '<div style="font-size:11.5px;color:#5A544D;font-weight:600;padding-top:4px;">Выбран <b>самовывоз</b> со склада производства (г. Шарья, Костромская обл.). Погрузка верх/бок, оформление ЭСД ФГИС ЛК.</div>'
+              )) +
+            '</div>' +
+
+            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:14px;border-radius:18px;background:linear-gradient(135deg,#FBF4E4 0%,#F4E9D2 100%);border:1.5px solid #DFC58E;">' +
+              '<div>' +
+                '<div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Материалы и обработка</div>' +
+                '<div data-calc-mat-total style="font-size:21px;font-weight:900;color:#1F1D1A;line-height:1.15;margin-top:2px;">' + fmtRub(res.materialsTotal) + '</div>' +
+                '<div data-calc-vat-line style="font-size:11px;font-weight:800;color:#9A4E2E;margin-top:3px;">' + (st.payMode === 'beznal' ? ('В т.ч. НДС 5% (по материалу): ' + fmtRub(res.vat5)) : 'Без НДС (наличный расчёт)') + '</div>' +
+                '<div data-calc-discount style="font-size:11px;font-weight:800;color:#15803D;margin-top:2px;display:' + (res.discountAmt > 0 ? 'block' : 'none') + ';">' + (res.discountAmt > 0 ? ('✓ Скидка −' + res.discountPct + '% на лестницы (−' + fmtRub(res.discountAmt) + ')') : '') + '</div>' +
+                '<div data-calc-anti-cost style="font-size:11px;font-weight:700;color:#5A544D;display:' + (res.antiCost > 0 ? 'block' : 'none') + ';">' + (res.antiCost > 0 ? ('В т.ч. антисептирование: ' + fmtRub(res.antiCost)) : '') + '</div>' +
+              '</div>' +
+
+              '<div>' +
+                '<div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Доставка (нал, без НДС матер.)</div>' +
+                '<div data-calc-deliv-total style="font-size:21px;font-weight:900;color:#1F3A26;line-height:1.15;margin-top:2px;">' + escHtml(delivTotalText) + '</div>' +
+                '<div data-calc-deliv-sub style="font-size:10.5px;font-weight:700;color:#5A544D;margin-top:3px;line-height:1.3;">' + escHtml(delivSubText) + '</div>' +
+              '</div>' +
+
+              '<div>' +
+                '<div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Итого ориентировочно</div>' +
+                '<div data-calc-grand style="font-size:22px;font-weight:900;color:#9A4E2E;line-height:1.15;margin-top:2px;">' + fmtRub(res.grandTotal) + '</div>' +
+                '<div style="font-size:10.5px;font-weight:700;color:#5A544D;margin-top:3px;">Готовность: <b data-calc-ready style="color:#1F1D1A;">~' + formatDateRU(res.readyDate) + '</b> (<span data-calc-days>' + res.days + ' раб. дн.</span>)</div>' +
+              '</div>' +
+
+              '<div>' +
+                '<div style="font-size:10px;font-weight:900;text-transform:uppercase;color:#7A5E2A;">Объём и загрузка фуры</div>' +
+                '<div data-calc-vol style="font-size:15.5px;font-weight:900;color:#1F1D1A;margin-top:2px;">' + escHtml(volSummaryParts.join(' • ')) + '</div>' +
+                '<div style="height:7px;background:#E5D9BE;border-radius:999px;overflow:hidden;margin-top:5px;">' +
+                  '<div data-calc-truck-bar style="height:100%;width:' + res.truckPct + '%;background:linear-gradient(90deg,#15803D,#D9825B);border-radius:999px;"></div>' +
+                '</div>' +
+                '<div data-calc-truck-txt style="font-size:10.5px;font-weight:700;color:#5A544D;margin-top:2px;">' + (res.totalM3 > 45 ? ('Потребуется ~' + res.trucksCount + ' еврофуры (по ~45 м³)') : (res.truckPct + '% от фуры (45 м³)')) + '</div>' +
+              '</div>' +
+            '</div>' +
+
+            (st.toast ? ('<div style="padding:9px 12px;border-radius:12px;background:#DCFCE7;border:1px solid #86EFAC;color:#166534;font-size:12px;font-weight:800;">' + escHtml(st.toast) + '</div>') : '') +
+
+            '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+              '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
+                '<button data-calc-copy type="button" style="padding:10px 14px;border-radius:12px;background:#1F1D1A;color:#FFFFFF;font-size:12px;font-weight:800;border:none;cursor:pointer;">📋 Скопировать расчёт</button>' +
+                '<a data-calc-max href="https://max.ru/" target="_blank" rel="noopener noreferrer" style="padding:10px 14px;border-radius:12px;background:#5B5CE6;color:#FFFFFF;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">💬 Отправить в MAX</a>' +
+                '<a data-calc-tg href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" style="padding:10px 14px;border-radius:12px;background:#0284C7;color:#FFFFFF;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">✈ Telegram @EZMDOM</a>' +
+                '<a data-calc-mail href="' + mailHref + '" style="padding:10px 14px;border-radius:12px;background:#FFFFFF;border:1.5px solid #D1C2AC;color:#1F1D1A;font-size:12px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;">✉ На почту</a>' +
+              '</div>' +
+              '<div style="font-size:10.5px;color:#6B655E;font-weight:600;">Не является публичной офертой • Текущий договор не изменяется</div>' +
+            '</div>' +
+          '</div>';
 
         const closeBtn = root.querySelector('[data-calc-close]');
         if (closeBtn) closeBtn.addEventListener('click', closeClientCalcModal);
@@ -10808,6 +11096,38 @@
             syncAllCalcWidgets(root);
           });
         });
+
+        root.querySelectorAll('[data-trip-mode]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            st.tripMode = btn.dataset.tripMode;
+            renderCostEstimatorBody(root, isModal);
+            syncAllCalcWidgets(root);
+          });
+        });
+
+        const delivToggle = root.querySelector('[data-calc-deliv-toggle]');
+        if (delivToggle) {
+          delivToggle.addEventListener('change', (e) => {
+            st.deliveryEnabled = e.target.checked;
+            renderCostEstimatorBody(root, isModal);
+            syncAllCalcWidgets(root);
+          });
+        }
+
+        const bindLiveDelivInput = (selector, propName) => {
+          const inp = root.querySelector(selector);
+          if (!inp) return;
+          inp.addEventListener('input', () => {
+            st[propName] = inp.value;
+            updateEstimateSummaryInPlace(root, st, computeClientEstimate(st, getLiveCalcCatalog()));
+          });
+          inp.addEventListener('change', () => syncAllCalcWidgets(root));
+        };
+        bindLiveDelivInput('[data-deliv-km]', 'distanceKm');
+        bindLiveDelivInput('[data-deliv-addr]', 'unloadPoint');
+        bindLiveDelivInput('[data-deliv-kn]', 'cadastralNo');
+        bindLiveDelivInput('[data-deliv-note]', 'foremanNote');
+
         root.querySelectorAll('[data-act="item"]').forEach(sel => {
           sel.addEventListener('change', () => {
             const row = st.rows.find(x => String(x.id) === sel.dataset.id);
@@ -10815,7 +11135,7 @@
               row.key = sel.value;
               const nextItem = catalog.find(c => c.key === row.key) || catalog[0];
               const pf = getPieceFactorInfo(nextItem);
-              row.pcs = pf.factor > 0 ? Math.round((Number(row.vol) || 0) / pf.factor) : 0;
+              row.pcs = pf.factor > 0 ? Math.round(round3(row.vol) / pf.factor) : 0;
             }
             renderCostEstimatorBody(root, isModal);
             syncAllCalcWidgets(root);
@@ -10831,8 +11151,8 @@
             const pcsVal = Math.max(0, Math.round(Number(inp.value) || 0));
             row.pcs = pcsVal;
             if (pf.factor > 0) {
-              row.vol = Number((pcsVal * pf.factor).toFixed(3));
-              const volInp = root.querySelector(`[data-calc-row="${row.id}"] input[data-act="vol"]`);
+              row.vol = round3(pcsVal * pf.factor);
+              const volInp = root.querySelector('[data-calc-row="' + row.id + '"] input[data-act="vol"]');
               if (volInp) volInp.value = String(row.vol);
             }
             updateEstimateSummaryInPlace(root, st, computeClientEstimate(st, liveCat));
@@ -10846,11 +11166,11 @@
             const liveCat = getLiveCalcCatalog();
             const item = liveCat.find(c => c.key === row.key) || liveCat[0];
             const pf = getPieceFactorInfo(item);
-            const volVal = Math.max(0, Number(inp.value) || 0);
+            const volVal = round3(Math.max(0, Number(inp.value) || 0));
             row.vol = volVal;
             if (pf.factor > 0) {
               row.pcs = Math.round(volVal / pf.factor);
-              const pcsInp = root.querySelector(`[data-calc-row="${row.id}"] input[data-act="pcs"]`);
+              const pcsInp = root.querySelector('[data-calc-row="' + row.id + '"] input[data-act="pcs"]');
               if (pcsInp) pcsInp.value = String(row.pcs);
             }
             updateEstimateSummaryInPlace(root, st, computeClientEstimate(st, liveCat));
@@ -10898,7 +11218,7 @@
           }, 3500);
         };
         root.querySelector('[data-calc-copy]').addEventListener('click', () => {
-          copyAndNotify('✓ Расчёт скопирован — можно вставить в Telegram, MAX или письмо.');
+          copyAndNotify('✓ Расчёт (материалы + доставка + координаты) скопирован — можно вставить в Telegram, MAX или письмо.');
         });
         const tgBtn = root.querySelector('[data-calc-tg]');
         if (tgBtn) tgBtn.addEventListener('click', () => copyTextSafe(root.dataset.shareText || shareText));
@@ -10912,7 +11232,6 @@
         document.documentElement.classList.remove('modal-open');
       }
 
-      window.ezmOpenPublicCalc = openClientCalcModal;
       function openClientCalcModal() {
         let modal = document.getElementById('ezmClientCalcModal');
         if (!modal) {
@@ -10935,6 +11254,8 @@
         modal.classList.remove('hidden');
         document.documentElement.classList.add('modal-open');
       }
+      window.ezmOpenPublicCalc = openClientCalcModal;
+  
 
       function mountClientCostEstimator(app, specCard) {
         if (document.getElementById('ezmClientCostEstimator')) return;
@@ -12681,7 +13002,7 @@
        * Если ссылка tel: уже есть в шапке — подсвечивает её на месте;
        * если нет — добавляет аккуратную плашку телефона внутрь шапки.
        */
-      function enhanceTopPhone() { return;
+      function enhanceTopPhone() { return; return;
         const headers = Array.from(document.querySelectorAll('header'));
         if (!headers.length) return;
 
@@ -12784,7 +13105,7 @@
        * Аккуратно размещает плашку «Фотогалерея» на главной странице
        * прямо под блоком кнопок открытых прайс-листов.
        */
-      function injectHomeGalleryBanner() {
+      function injectHomeGalleryBanner() { const __onLand = Boolean(document.getElementById("innForm")) && !(typeof state !== "undefined" && state && (state.isAdmin || state.clientOrder)); if (!__onLand) { const __oldGal = document.getElementById("ezmHomeGalleryBanner"); if (__oldGal) __oldGal.remove(); return; }
         if (document.getElementById('ezmHomeGalleryBanner')) return;
 
         // 1. Приоритет — ищем кнопки открытых прайсов на главной странице
@@ -12912,7 +13233,7 @@
         return { ref: ref, source: source, hasUrlRef: Boolean(urlRef) };
       }
       function isSelfIgnored() { try { return localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) { return false; } }
-      function isStaffScreenVisible() {
+      function isStaffScreenVisible() { if (typeof state !== "undefined" && state && state.isAdmin) return true;
         if (directorState.active) return true;
         if ((new URLSearchParams(window.location.search || '')).get('staff') === '1') return true;
         return Array.from(document.querySelectorAll('#staffView, #staffPanel, #staffDash, #staffCabinet')).some(el => el && el.offsetParent !== null && !el.classList.contains('hidden'));
@@ -13042,7 +13363,7 @@
         }));
         return box;
       }
-      function injectCodewordBanner() {
+      function injectCodewordBanner() { const __onLand = Boolean(document.getElementById("innForm")) && !(typeof state !== "undefined" && state && (state.isAdmin || state.clientOrder)); if (!__onLand) { const __oldCw = document.getElementById("ezmCodewordBanner"); if (__oldCw) __oldCw.remove(); return; }
         if (document.getElementById('ezmCodewordBanner')) return;
         const galleryBanner = document.getElementById('ezmHomeGalleryBanner');
         if (galleryBanner && galleryBanner.parentElement && !isInsideProtectedArea(galleryBanner)) { galleryBanner.insertAdjacentElement('afterend', buildCodewordBanner()); return; }
@@ -13250,7 +13571,7 @@
       let videoEl = null, bgWrap = null, srcIdx = 0, isReady = false, hasEverPlayed = false;
       let obs = null, checkTimer = null, stallTimer = null, lastObservedTime = 0;
 
-      function shouldShowForestBg() {
+      function shouldShowForestBg() { if (!document.getElementById("innForm")) return false; if (typeof state !== "undefined" && state && (state.isAdmin || state.clientOrder)) return false;
         if (!isReady || document.hidden) return false;
         const modal = document.getElementById('priceModal');
         if (modal && modal.offsetParent !== null && !modal.classList.contains('hidden')) return false;
@@ -13602,5 +13923,256 @@
     })();
   </script>
 
-  </body>
+  
+  <script id="ezm-v1148-cabinet-mobile-js">
+
+    /* ezm-v1148-cabinet-mobile-ux */
+    (function () {
+      if (window.__ezmV1148CabinetMobileInit) return;
+      window.__ezmV1148CabinetMobileInit = true;
+
+      let busy = false;
+      let obs = null;
+      let timer = null;
+
+      function esc(v) {
+        return String(v == null ? '' : v)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function fmtRub(val) {
+        return Math.round(Number(val) || 0).toLocaleString('ru-RU') + ' ₽';
+      }
+
+      function fmtDate(iso) {
+        if (!iso) return '—';
+        const p = String(iso).split('-');
+        return p.length === 3 ? (p[2] + '.' + p[1] + '.' + p[0]) : String(iso);
+      }
+
+      function isOnLanding() {
+        const hasInnForm = Boolean(document.getElementById('innForm'));
+        const isLoggedIn = Boolean(typeof state !== 'undefined' && state && (state.isAdmin || state.clientOrder));
+        return hasInnForm && !isLoggedIn;
+      }
+
+      function purgeLandingPromosInCabinets() {
+        if (isOnLanding()) return;
+        const cw = document.getElementById('ezmCodewordBanner');
+        if (cw) cw.remove();
+        const gal = document.getElementById('ezmHomeGalleryBanner');
+        if (gal) gal.remove();
+      }
+
+      function syncBodyCabinetClasses() {
+        if (!document.body) return;
+        const onLand = isOnLanding();
+        const isAdmin = Boolean(typeof state !== 'undefined' && state && state.isAdmin);
+        const isClient = Boolean(typeof state !== 'undefined' && state && !state.isAdmin && state.clientOrder);
+        document.body.classList.toggle('ezm-on-landing', onLand);
+        document.body.classList.toggle('ezm-in-cabinet', !onLand);
+        document.body.classList.toggle('ezm-in-staff-cabinet', isAdmin);
+        document.body.classList.toggle('ezm-in-client-cabinet', isClient);
+        if (!onLand) {
+          document.body.classList.remove('ezm-v1133-bg-visible');
+        }
+      }
+
+      function renderMobileClientSummaryBar(app) {
+        const isClient = Boolean(typeof state !== 'undefined' && state && !state.isAdmin && state.clientOrder);
+        const oldBar = document.getElementById('ezmMobileClientSummaryBar');
+        if (!isClient) {
+          if (oldBar) oldBar.remove();
+          return;
+        }
+        const order = state.clientOrder;
+        const main = app.querySelector('main');
+        if (!main || !order) return;
+
+        let totalSum = 0;
+        try {
+          if (typeof calcOrderEcon === 'function') totalSum = calcOrderEcon(order).totalSum;
+        } catch (e) {}
+        const paid = Number(order.paidAmount) || 0;
+        const debt = Math.max(0, totalSum - paid);
+
+        const stages = Array.isArray(order.stages) ? order.stages : [];
+        const activeSt = stages.find(s => s.status === 'in_progress')
+          || stages.find(s => s.status === 'planned')
+          || stages[stages.length - 1];
+        const stageText = activeSt ? ((activeSt.id ? (activeSt.id + '. ') : '') + activeSt.name) : 'В обработке';
+        const stageStatus = activeSt ? activeSt.status : 'planned';
+        const stBadgeLabel = stageStatus === 'done' ? 'Готово' : (stageStatus === 'in_progress' ? 'В работе' : 'По графику');
+
+        let planReady = '';
+        try {
+          if (typeof addWorkDays === 'function' && order.startDate) {
+            planReady = addWorkDays(order.startDate, order.workDays || 14);
+          }
+        } catch (e) {}
+
+        const sig = [order.id, stageText, planReady, debt, paid, totalSum].join('|');
+        if (oldBar && oldBar.dataset.sig === sig) return;
+        if (oldBar) oldBar.remove();
+
+        const bar = document.createElement('section');
+        bar.id = 'ezmMobileClientSummaryBar';
+        bar.dataset.sig = sig;
+        bar.innerHTML =
+          '<div class="ezm-mcs-top">' +
+            '<span class="ezm-mcs-code">' + esc(order.code || 'Заказ') + '</span>' +
+            '<span class="ezm-mcs-pill is-' + esc(stageStatus) + '">' + esc(stBadgeLabel) + '</span>' +
+          '</div>' +
+          '<div class="ezm-mcs-stage">' + esc(stageText) + '</div>' +
+          '<div class="ezm-mcs-grid">' +
+            '<div class="ezm-mcs-cell">' +
+              '<div class="ezm-mcs-lbl">План готовности</div>' +
+              '<div class="ezm-mcs-val">' + esc(planReady ? fmtDate(planReady) : 'По графику') + '</div>' +
+            '</div>' +
+            '<div class="ezm-mcs-cell">' +
+              '<div class="ezm-mcs-lbl">Остаток к доплате</div>' +
+              '<div class="ezm-mcs-val ' + (debt > 0 ? 'is-debt' : 'is-paid') + '">' + (debt > 0 ? esc(fmtRub(debt)) : 'Оплачено 100%') + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="ezm-mcs-actions">' +
+            '<button type="button" data-mcs-invoice="1" class="ezm-mcs-btn is-dark">🧾 Счёт PDF</button>' +
+            '<button type="button" data-mcs-calc="1" class="ezm-mcs-btn is-copper">🧮 Калькулятор + доставка</button>' +
+          '</div>';
+
+        main.insertBefore(bar, main.firstChild);
+
+        const invBtn = bar.querySelector('[data-mcs-invoice]');
+        if (invBtn) {
+          invBtn.addEventListener('click', function () {
+            if (typeof openDocPrint === 'function') openDocPrint('invoice');
+          });
+        }
+        const calcBtn = bar.querySelector('[data-mcs-calc]');
+        if (calcBtn) {
+          calcBtn.addEventListener('click', function () {
+            if (typeof window.ezmOpenPublicCalc === 'function') window.ezmOpenPublicCalc();
+          });
+        }
+      }
+
+      function tagCabinetElementsForMobile(app) {
+        if (isOnLanding()) return;
+
+        // 1. Шапка кабинета: помечаем верхнюю строку и ленту вкладок штата
+        const header = app.querySelector('header');
+        if (header) {
+          header.classList.add('ezm-cab-header');
+          const tabBtns = Array.from(header.querySelectorAll('button[data-tab]'));
+          if (tabBtns.length > 0 && tabBtns[0].parentElement) {
+            tabBtns[0].parentElement.classList.add('ezm-staff-tabs-strip');
+            if (tabBtns[0].parentElement.parentElement) {
+              tabBtns[0].parentElement.parentElement.classList.add('ezm-staff-subbar');
+            }
+          }
+          const logoutBtn = document.getElementById('btnLogout');
+          if (logoutBtn && logoutBtn.parentElement) {
+            logoutBtn.parentElement.classList.add('ezm-cab-top-controls');
+          }
+        }
+
+        // 2. Помечаем 3-колоночную сетку калькулятора сроков (чтобы на телефоне не сжималась в 3 узкие полоски)
+        app.querySelectorAll('div.grid.grid-cols-3').forEach(function (grid) {
+          const t = grid.textContent || '';
+          if (t.includes('Дата старта') || t.includes('Расчётная готовность')) {
+            grid.classList.add('ezm-term-calc-grid');
+          }
+        });
+
+        // 3. Помечаем строки редактирования этапов маршрутной карты (для менеджера/руководителя)
+        app.querySelectorAll('[data-stage-field="start"]').forEach(function (inp) {
+          const row = inp.closest('.rounded-2xl');
+          if (row) row.classList.add('ezm-stage-edit-row');
+          if (inp.parentElement) inp.parentElement.classList.add('ezm-stage-edit-controls');
+        });
+
+        // 4. Помечаем блок «Быстрые действия клиента» для ровной 2×2 сетки
+        const quickInvBtn = document.getElementById('btnClientOpenInvoice');
+        if (quickInvBtn && quickInvBtn.parentElement) {
+          quickInvBtn.parentElement.classList.add('ezm-client-quick-grid');
+        }
+
+        // 5. Помечаем блок KPI в карточке заказа («Сумма счёта» + «Оплачено»)
+        app.querySelectorAll('.rounded-2xl').forEach(function (box) {
+          const t = box.textContent || '';
+          if (t.includes('Сумма счёта') && t.length < 70 && box.parentElement) {
+            box.parentElement.classList.add('ezm-order-kpi-pair');
+          }
+        });
+
+        // 6. На телефоне делаем кнопку-переключатель для нижнего встроенного калькулятора (чтобы не дублировал 2 экрана прокрутки)
+        const inlineCalc = document.getElementById('ezmClientCostEstimator');
+        if (inlineCalc && !inlineCalc.dataset.ezmMobCollapseInit) {
+          inlineCalc.dataset.ezmMobCollapseInit = '1';
+          if (window.innerWidth <= 768) {
+            inlineCalc.classList.add('ezm-mob-calc-collapsed');
+            const toggleBar = document.createElement('button');
+            toggleBar.type = 'button';
+            toggleBar.className = 'ezm-mob-calc-expand-btn';
+            toggleBar.textContent = '🧮 Открыть калькулятор нового заказа и доставки ▼';
+            toggleBar.addEventListener('click', function () {
+              if (typeof window.ezmOpenPublicCalc === 'function') {
+                window.ezmOpenPublicCalc();
+              } else {
+                inlineCalc.classList.remove('ezm-mob-calc-collapsed');
+                toggleBar.remove();
+              }
+            });
+            inlineCalc.parentElement.insertBefore(toggleBar, inlineCalc);
+          }
+        }
+
+        // 7. В карточках сотрудников (вкладка 6 «Доступы менеджеров») помечаем блоки полей для чистого мобильного вида
+        app.querySelectorAll('[data-staff-name]').forEach(function (inp) {
+          const card = inp.closest('.rounded-2xl');
+          if (card) card.classList.add('ezm-staff-member-card');
+        });
+      }
+
+      function applyCabinetMobileFixes() {
+        if (busy || !document.body) return;
+        const app = document.getElementById('app');
+        if (!app) return;
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          syncBodyCabinetClasses();
+          purgeLandingPromosInCabinets();
+          tagCabinetElementsForMobile(app);
+          renderMobileClientSummaryBar(app);
+        } catch (err) {
+          console.error('[ezm-v1148]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      function scheduleApply(ms) {
+        clearTimeout(timer);
+        timer = setTimeout(applyCabinetMobileFixes, ms == null ? 60 : ms);
+      }
+
+      function boot() {
+        applyCabinetMobileFixes();
+        setTimeout(applyCabinetMobileFixes, 250);
+        setTimeout(applyCabinetMobileFixes, 700);
+        window.addEventListener('resize', function () { scheduleApply(120); });
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(function () { scheduleApply(70); });
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+      else boot();
+    })();
+  
+  </script>
+</body>
 </html>
