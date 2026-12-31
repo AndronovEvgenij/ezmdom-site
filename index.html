@@ -2336,360 +2336,6 @@
     }
   </style>
   <!-- ezm-v1139-audit-q1 -->
-
-  
-  <style id="ezm-v1148-minimal-mobile-css">
-    /* ЕЗМДОМ v11.48 — Чистая главная шапка + калькулятор доставки + мобильный UX всех кабинетов */
-    #snowLayer, .garland-strip, #ezmHeaderDownArrow,
-    .ezm-v1127-mob-only-phone-wrap, .ezm-v1127-top-phone-row {
-      display: none !important;
-    }
-    /* Жёсткий CSS-запрет кодового слова и фотогалереи в любых кабинетах */
-    body.ezm-in-cabinet #ezmCodewordBanner,
-    body.ezm-in-cabinet #ezmHomeGalleryBanner,
-    body.ezm-in-cabinet #ezmForestVideoBg {
-      display: none !important;
-    }
-    body.ezm-in-cabinet {
-      background: linear-gradient(160deg, #1E1C1A 0%, #2C2724 55%, #4A2B1D 100%) !important;
-      background-attachment: fixed !important;
-    }
-    html body header.ezm-mh-header,
-    html body.ezm-v1133-bg-visible header.ezm-mh-header {
-      width: 100% !important;
-      background: transparent !important;
-      background-color: transparent !important;
-      background-image: none !important;
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
-      border: none !important;
-      border-bottom: none !important;
-      box-shadow: none !important;
-      border-radius: 0 !important;
-      padding: 22px 20px 10px !important;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .ezm-mh-inner {
-      max-width: 1152px !important;
-      margin: 0 auto !important;
-      width: 100% !important;
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: flex-start !important;
-      justify-content: space-between !important;
-      gap: 16px 28px !important;
-      flex-wrap: wrap !important;
-    }
-    .ezm-mh-left {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: flex-start !important;
-      gap: 12px !important;
-      min-width: 0 !important;
-      max-width: 720px !important;
-      flex: 1 1 auto !important;
-    }
-    #app #brandLogoTrigger, header #brandLogoTrigger, .ezm-mh-brand-trigger {
-      background: transparent !important;
-      background-color: transparent !important;
-      border: none !important;
-      box-shadow: none !important;
-      border-radius: 0 !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      display: inline-flex !important;
-      align-items: flex-start !important;
-      justify-content: flex-start !important;
-      gap: 12px !important;
-      text-align: left !important;
-      cursor: pointer !important;
-      user-select: none !important;
-      max-width: 100% !important;
-      overflow: visible !important;
-    }
-    #app #brandLogoTrigger svg.ezm-min-house-svg,
-    header #brandLogoTrigger svg.ezm-min-house-svg {
-      width: 56px !important; height: 56px !important;
-      min-width: 56px !important; min-height: 56px !important;
-      max-width: 56px !important; max-height: 56px !important;
-      flex-shrink: 0 !important; display: block !important;
-      background: transparent !important; border: none !important; box-shadow: none !important;
-      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.62)) !important;
-    }
-    #app #brandLogoTrigger svg.ezm-min-house-sm,
-    header #brandLogoTrigger svg.ezm-min-house-sm {
-      width: 36px !important; height: 36px !important;
-      min-width: 36px !important; min-height: 36px !important;
-      max-width: 36px !important; max-height: 36px !important;
-    }
-    .ezm-mh-brand-texts {
-      display: flex !important; flex-direction: column !important;
-      align-items: flex-start !important; gap: 2px !important; min-width: 0 !important;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85) !important;
-    }
-    .ezm-mh-title-line {
-      display: flex !important; align-items: baseline !important;
-      flex-wrap: wrap !important; gap: 4px 10px !important; line-height: 1.08 !important;
-    }
-    .ezm-mh-word {
-      font-size: 28px !important; font-weight: 900 !important; letter-spacing: 0.06em !important;
-      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;
-    }
-    .ezm-mh-brand-compact .ezm-mh-word { font-size: 18px !important; }
-    .ezm-mh-slogan {
-      font-size: 14px !important; font-weight: 700 !important;
-      color: #F0B084 !important; -webkit-text-fill-color: #F0B084 !important;
-    }
-    .ezm-mh-brand-compact .ezm-mh-slogan { font-size: 11px !important; }
-    .ezm-mh-tagline {
-      font-size: 13px !important; font-weight: 500 !important;
-      color: #F3F6F4 !important; -webkit-text-fill-color: #F3F6F4 !important;
-      line-height: 1.42 !important; margin-top: 4px !important;
-    }
-    .ezm-mh-contacts {
-      display: flex !important; flex-wrap: wrap !important; align-items: center !important;
-      gap: 8px 16px !important; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.88) !important;
-    }
-    #app header.ezm-mh-header a.ezm-mh-contact {
-      display: inline-flex !important; align-items: center !important; gap: 6px !important;
-      padding: 4px 0 !important; border-radius: 0 !important; background: transparent !important;
-      border: none !important; color: #F1F4F2 !important; -webkit-text-fill-color: #F1F4F2 !important;
-      text-decoration: none !important; font-size: 12.5px !important; font-weight: 600 !important;
-      line-height: 1.25 !important; white-space: nowrap !important; animation: none !important; box-shadow: none !important;
-    }
-    #app header.ezm-mh-header a.ezm-mh-contact-phone {
-      color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; font-weight: 800 !important;
-    }
-    #app header.ezm-mh-header a.ezm-mh-contact svg {
-      width: 14px !important; height: 14px !important; min-width: 14px !important; min-height: 14px !important; flex-shrink: 0 !important;
-    }
-    #app header.ezm-mh-header button.ezm-mh-calc-btn {
-      display: inline-flex !important; align-items: center !important; gap: 6px !important;
-      padding: 5px 12px !important; border-radius: 9999px !important;
-      background: rgba(196, 113, 63, 0.30) !important; border: 1px solid rgba(240, 176, 132, 0.68) !important;
-      color: #FFF5EE !important; -webkit-text-fill-color: #FFF5EE !important;
-      font-size: 12px !important; font-weight: 700 !important; cursor: pointer !important; white-space: nowrap !important;
-    }
-    #app .ezm-partner-badge.ezm-mh-partner {
-      display: inline-flex !important; align-items: center !important; gap: 10px !important;
-      padding: 4px 0 !important; border-radius: 0 !important; background: transparent !important;
-      border: none !important; box-shadow: none !important; text-align: left !important; flex-shrink: 0 !important;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85) !important;
-    }
-    #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock,
-    #app .ezm-partner-badge.ezm-mh-partner .ezm-logo-lock svg,
-    #app .ezm-partner-badge.ezm-mh-partner img {
-      width: 28px !important; height: 28px !important; min-width: 28px !important; min-height: 28px !important;
-      max-width: 28px !important; max-height: 28px !important; border-radius: 9999px !important;
-      background: transparent !important; padding: 0 !important; box-shadow: none !important; flex-shrink: 0 !important;
-    }
-    .ezm-mh-partner-kicker {
-      font-size: 9px !important; font-weight: 700 !important; letter-spacing: 0.11em !important;
-      text-transform: uppercase !important; color: #CBD3CE !important; -webkit-text-fill-color: #CBD3CE !important;
-    }
-    .ezm-mh-partner-name {
-      font-size: 13px !important; font-weight: 800 !important; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; margin-top: 1px !important;
-    }
-    .ezm-mh-partner-gold { color: #F2C062 !important; -webkit-text-fill-color: #F2C062 !important; }
-    .ezm-mh-cabinet-brands { display: flex !important; align-items: center !important; flex-wrap: wrap !important; gap: 12px 18px !important; }
-    .ezm-v1127-phone-blink, .ezm-v1127-phone-ico, .ezm-v1127-phone-dot { animation: none !important; }
-
-    /* Блок доставки в калькуляторе */
-    .ezm-deliv-card { background: #FAF7F2 !important; border: 1.5px solid #DFD3C1 !important; border-radius: 16px !important; padding: 13px 14px !important; display: flex !important; flex-direction: column !important; gap: 10px !important; }
-    .ezm-deliv-head { display: flex !important; flex-wrap: wrap !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; }
-    .ezm-deliv-min-pill { padding: 4px 10px !important; border-radius: 9999px !important; background: #1F1D1A !important; color: #FCE29C !important; -webkit-text-fill-color: #FCE29C !important; font-size: 11px !important; font-weight: 800 !important; white-space: nowrap !important; }
-    .ezm-deliv-body { display: flex !important; flex-direction: column !important; gap: 10px !important; padding-top: 8px !important; border-top: 1px solid #E8DFD2 !important; }
-    .ezm-deliv-sec-lbl { font-size: 11px !important; font-weight: 800 !important; color: #4A453F !important; margin-bottom: 6px !important; }
-    .ezm-deliv-modes-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 8px !important; }
-    .ezm-deliv-mode-btn { text-align: left !important; padding: 8px 10px !important; border-radius: 12px !important; background: #FFFFFF !important; border: 1.5px solid #D8CBB8 !important; color: #1F1D1A !important; cursor: pointer !important; display: flex !important; flex-direction: column !important; gap: 2px !important; }
-    .ezm-deliv-mode-btn.is-active { background: #1F1D1A !important; border-color: #9A4E2E !important; color: #FFFFFF !important; }
-    .ezm-deliv-mode-btn .ezm-dm-title { font-size: 12px !important; font-weight: 800 !important; line-height: 1.2 !important; }
-    .ezm-deliv-mode-btn .ezm-dm-sub { font-size: 10px !important; font-weight: 600 !important; color: #6B655E !important; line-height: 1.25 !important; }
-    .ezm-deliv-mode-btn.is-active .ezm-dm-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
-    .ezm-deliv-mode-btn.is-active .ezm-dm-sub { color: #E5D4C1 !important; -webkit-text-fill-color: #E5D4C1 !important; }
-    .ezm-deliv-km-grid, .ezm-deliv-geo-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
-    .ezm-deliv-field { display: flex !important; flex-direction: column !important; gap: 4px !important; min-width: 0 !important; }
-    .ezm-deliv-field > span { font-size: 11px !important; font-weight: 800 !important; color: #4A453F !important; }
-    .ezm-deliv-field input[type="text"], .ezm-deliv-field input[type="number"] { width: 100% !important; background: #FFFFFF !important; color: #1F1D1A !important; -webkit-text-fill-color: #1F1D1A !important; border: 1.5px solid #D1C2AC !important; border-radius: 10px !important; padding: 8px 10px !important; font-size: 12.5px !important; font-weight: 600 !important; outline: none !important; box-sizing: border-box !important; }
-    .ezm-ymaps-btn { display: inline-flex !important; align-items: center !important; justify-content: center !important; padding: 8px 12px !important; border-radius: 10px !important; background: #FFFFFF !important; border: 1.5px solid #9A4E2E !important; color: #9A4E2E !important; -webkit-text-fill-color: #9A4E2E !important; font-size: 12px !important; font-weight: 800 !important; text-decoration: none !important; min-height: 37px !important; box-sizing: border-box !important; }
-    .ezm-deliv-formula { padding: 8px 11px !important; border-radius: 10px !important; background: #FFFFFF !important; border: 1px dashed #CEBCA2 !important; font-size: 11.5px !important; font-weight: 700 !important; color: #2E2924 !important; line-height: 1.35 !important; }
-    .ezm-deliv-warn-amber { margin-top: 7px !important; padding: 8px 10px !important; border-radius: 10px !important; background: #FEF3C7 !important; border: 1px solid #F59E0B !important; color: #78350F !important; -webkit-text-fill-color: #78350F !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.35 !important; }
-    .ezm-deliv-warn-red { padding: 8px 10px !important; border-radius: 10px !important; background: #FEE2E2 !important; border: 1px solid #F87171 !important; color: #991B1B !important; -webkit-text-fill-color: #991B1B !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1.35 !important; }
-    .ezm-deliv-rules { padding: 9px 11px !important; border-radius: 10px !important; background: #F3ECE0 !important; border: 1px solid #DFD2BE !important; font-size: 10.5px !important; color: #4A453F !important; line-height: 1.42 !important; display: flex !important; flex-direction: column !important; gap: 4px !important; }
-
-    /* На ПК верхняя мобильная сводка клиента и мобильный спойлер калькулятора скрыты */
-    @media (min-width: 769px) {
-      #ezmMobileClientSummaryBar, .ezm-mob-calc-expand-btn { display: none !important; }
-    }
-
-    /* =====================================================================
-       МОБИЛЬНАЯ ВЕРСИЯ (<= 768px): ЧИСТЫЕ КАБИНЕТЫ КЛИЕНТА, МЕНЕДЖЕРА И РУКОВОДИТЕЛЯ
-       ===================================================================== */
-    @media (max-width: 768px) {
-      .ezm-deliv-modes-grid, .ezm-deliv-km-grid, .ezm-deliv-geo-grid { grid-template-columns: 1fr !important; }
-
-      /* Главная шапка на телефоне */
-      html body header.ezm-mh-header, html body.ezm-v1133-bg-visible header.ezm-mh-header { padding: 16px 14px 8px !important; }
-      .ezm-mh-inner { flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
-      .ezm-mh-left { width: 100% !important; max-width: 100% !important; flex: none !important; gap: 10px !important; }
-      #app #brandLogoTrigger svg.ezm-min-house-svg, header #brandLogoTrigger svg.ezm-min-house-svg {
-        width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important; max-width: 44px !important; max-height: 44px !important;
-      }
-      .ezm-mh-word { font-size: 21px !important; }
-      .ezm-mh-slogan { font-size: 12px !important; }
-      .ezm-mh-tagline { font-size: 12px !important; }
-      .ezm-mh-contacts { gap: 6px 12px !important; }
-      #app header.ezm-mh-header a.ezm-mh-contact { font-size: 11.5px !important; }
-      #app header.ezm-mh-header button.ezm-mh-calc-btn { font-size: 11.5px !important; padding: 6px 11px !important; }
-
-      /* === 1. КОМПАКТНАЯ ШАПКА КАБИНЕТОВ (КЛИЕНТ / МЕНЕДЖЕР / РУКОВОДИТЕЛЬ) === */
-      body.ezm-in-cabinet header.ezm-cab-header {
-        padding: 10px 12px !important;
-        background: #181614 !important;
-        border-bottom: 1px solid rgba(255,255,255,0.12) !important;
-      }
-      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-partner { display: none !important; }
-      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-slogan { display: none !important; }
-      body.ezm-in-cabinet header.ezm-cab-header #brandLogoTrigger svg.ezm-min-house-sm {
-        width: 28px !important; height: 28px !important; min-width: 28px !important; min-height: 28px !important;
-      }
-      body.ezm-in-cabinet header.ezm-cab-header .ezm-mh-word { font-size: 16px !important; }
-      body.ezm-in-cabinet header.ezm-cab-header > div:first-child {
-        display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; flex-wrap: nowrap !important;
-      }
-      body.ezm-in-cabinet .ezm-cab-top-controls {
-        display: flex !important; align-items: center !important; justify-content: flex-end !important; gap: 6px !important; flex-wrap: wrap !important;
-      }
-      /* Скрываем в верхней полосе дубли номера договора/кода — они есть крупно в карточке заказа ниже */
-      body.ezm-in-cabinet .ezm-cab-top-controls > span:not(#cloudSyncBadge) { display: none !important; }
-      body.ezm-in-cabinet #cloudSyncBadge { font-size: 10px !important; padding: 3px 8px !important; }
-      body.ezm-in-cabinet #btnRefreshCloud, body.ezm-in-cabinet #btnLogout {
-        padding: 5px 10px !important; font-size: 11px !important; border-radius: 10px !important;
-      }
-
-      /* === 2. ВКЛАДКИ МЕНЕДЖЕРА / РУКОВОДИТЕЛЯ — ОДНА СВАЙП-ЛЕНТА ВМЕСТО 6 ЭТАЖЕЙ === */
-      body.ezm-in-staff-cabinet .ezm-staff-subbar {
-        margin-top: 8px !important; display: flex !important; flex-direction: column !important; gap: 8px !important; width: 100% !important;
-      }
-      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip {
-        display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important;
-        -webkit-overflow-scrolling: touch !important; gap: 6px !important; width: 100% !important;
-        padding: 2px 0 4px 0 !important; scrollbar-width: none !important;
-      }
-      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip::-webkit-scrollbar { display: none !important; }
-      body.ezm-in-staff-cabinet .ezm-staff-tabs-strip > button[data-tab] {
-        flex: 0 0 auto !important; white-space: nowrap !important; padding: 7px 12px !important;
-        font-size: 11.5px !important; border-radius: 10px !important;
-      }
-
-      /* === 3. КОМПАКТНАЯ ПАНЕЛЬ «ДОГОВОР → ЗАКАЗЫ» У МЕНЕДЖЕРА И РУКОВОДИТЕЛЯ === */
-      body.ezm-in-staff-cabinet #ezmStaffHierarchyBar {
-        padding: 9px 10px !important; gap: 8px !important; border-radius: 14px !important;
-      }
-      body.ezm-in-staff-cabinet .ezm-hier-group { flex: 1 1 100% !important; gap: 4px !important; }
-      body.ezm-in-staff-cabinet .ezm-hier-row {
-        display: grid !important; grid-template-columns: minmax(0, 1fr) auto !important; gap: 6px !important; align-items: center !important;
-      }
-      body.ezm-in-staff-cabinet #ezmStaffHierarchyBar select {
-        height: 36px !important; font-size: 12px !important; padding: 0 8px !important;
-      }
-      body.ezm-in-staff-cabinet .ezm-btn-new-contract,
-      body.ezm-in-staff-cabinet .ezm-btn-add-to-contract {
-        width: auto !important; height: 36px !important; padding: 0 10px !important; font-size: 11px !important;
-      }
-
-      /* === 4. ОБЩИЕ ОТСТУПЫ КОНТЕНТА КАБИНЕТОВ === */
-      body.ezm-in-cabinet main {
-        padding: 10px 10px 28px 10px !important; gap: 12px !important;
-      }
-      body.ezm-in-cabinet main .rounded-3xl {
-        border-radius: 18px !important; padding: 14px 12px !important;
-      }
-
-      /* === 5. МОБИЛЬНАЯ СВОДКА В САМОМ ВЕРХУ КАБИНЕТА КЛИЕНТА === */
-      #ezmMobileClientSummaryBar {
-        background: linear-gradient(145deg, #1E1B18 0%, #2C241E 100%) !important;
-        border: 1.5px solid rgba(242, 190, 84, 0.50) !important;
-        border-radius: 18px !important; padding: 13px 14px !important;
-        color: #FFFFFF !important; display: flex !important; flex-direction: column !important; gap: 9px !important;
-        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28) !important;
-      }
-      .ezm-mcs-top { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; }
-      .ezm-mcs-code { font-size: 11px !important; font-weight: 900 !important; letter-spacing: 0.05em !important; color: #F2BE54 !important; text-transform: uppercase !important; }
-      .ezm-mcs-pill { padding: 2px 9px !important; border-radius: 9999px !important; font-size: 10px !important; font-weight: 800 !important; background: rgba(245,158,11,0.22) !important; color: #FDE68A !important; border: 1px solid rgba(245,158,11,0.45) !important; }
-      .ezm-mcs-pill.is-done { background: rgba(34,197,94,0.22) !important; color: #BBF7D0 !important; border-color: rgba(74,222,128,0.5) !important; }
-      .ezm-mcs-stage { font-size: 14px !important; font-weight: 800 !important; color: #FFFFFF !important; line-height: 1.3 !important; }
-      .ezm-mcs-grid { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
-      .ezm-mcs-cell { background: rgba(255,255,255,0.06) !important; border: 1px solid rgba(255,255,255,0.10) !important; border-radius: 12px !important; padding: 8px 10px !important; }
-      .ezm-mcs-lbl { font-size: 9.5px !important; font-weight: 700 !important; text-transform: uppercase !important; color: #BFB6AC !important; }
-      .ezm-mcs-val { font-size: 14px !important; font-weight: 900 !important; color: #FFFFFF !important; margin-top: 2px !important; font-variant-numeric: tabular-nums !important; }
-      .ezm-mcs-val.is-debt { color: #F7A072 !important; }
-      .ezm-mcs-val.is-paid { color: #4ADE80 !important; }
-      .ezm-mcs-actions { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
-      .ezm-mcs-btn { border: none !important; border-radius: 11px !important; padding: 9px 10px !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important; text-align: center !important; }
-      .ezm-mcs-btn.is-dark { background: #FFFFFF !important; color: #181614 !important; }
-      .ezm-mcs-btn.is-copper { background: #B35327 !important; color: #FFFFFF !important; }
-
-      /* Карточка заказа и KPI 2 колонки */
-      body.ezm-in-cabinet .ezm-order-kpi-pair {
-        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; width: 100% !important;
-      }
-      body.ezm-in-cabinet .ezm-order-kpi-pair > div {
-        padding: 10px 12px !important; text-align: left !important; min-width: 0 !important;
-      }
-      body.ezm-in-cabinet .ezm-order-kpi-pair .text-xl { font-size: 16px !important; }
-
-      /* Быстрые действия клиента — ровная сетка 2×2 */
-      body.ezm-in-client-cabinet .ezm-client-quick-grid {
-        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important;
-      }
-      body.ezm-in-client-cabinet .ezm-client-quick-grid > button {
-        padding: 10px 8px !important; font-size: 11.5px !important; border-radius: 13px !important;
-        white-space: normal !important; line-height: 1.25 !important; text-align: center !important;
-      }
-      body.ezm-in-client-cabinet #ezmBtnQuickJumpCalc { grid-column: 1 / -1 !important; justify-content: center !important; }
-
-      /* Нижний встроенный калькулятор на телефоне — компактная кнопка открытия модалки */
-      #ezmClientCostEstimator.ezm-mob-calc-collapsed { display: none !important; }
-      .ezm-mob-calc-expand-btn {
-        width: 100% !important; margin-top: 12px !important; padding: 13px 16px !important;
-        border-radius: 16px !important; border: 1.5px solid #D9825B !important;
-        background: linear-gradient(135deg, #241F1C 0%, #3A251B 100%) !important;
-        color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;
-        font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
-        box-shadow: 0 8px 20px rgba(0,0,0,0.22) !important;
-      }
-
-      /* === 6. ФИКС 3-КОЛОНОЧНОГО КАЛЬКУЛЯТОРА СРОКОВ И РЕДАКТОРА ЭТАПОВ === */
-      body.ezm-in-cabinet .ezm-term-calc-grid {
-        grid-template-columns: 1fr 1fr !important; gap: 8px !important;
-      }
-      body.ezm-in-cabinet .ezm-term-calc-grid > div:nth-child(3) {
-        grid-column: 1 / -1 !important; display: flex !important; align-items: center !important;
-        justify-content: space-between !important; gap: 8px !important; background: #FBF4E4 !important; border-color: #E2C278 !important;
-      }
-      body.ezm-in-cabinet .ezm-stage-edit-row { padding: 11px !important; gap: 8px !important; }
-      body.ezm-in-cabinet .ezm-stage-edit-controls {
-        display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 6px !important; width: 100% !important;
-      }
-      body.ezm-in-cabinet .ezm-stage-edit-controls > span { display: none !important; }
-      body.ezm-in-cabinet .ezm-stage-edit-controls input[type="date"] {
-        width: 100% !important; min-width: 0 !important; height: 34px !important; font-size: 11.5px !important;
-      }
-      body.ezm-in-cabinet .ezm-stage-edit-controls select {
-        grid-column: 1 / -1 !important; width: 100% !important; height: 36px !important; font-size: 12px !important;
-      }
-      body.ezm-in-cabinet .ezm-stage-edit-controls input[type="text"] {
-        grid-column: 1 / -1 !important; width: 100% !important; height: 36px !important; font-size: 12px !important;
-      }
-
-      /* === 7. КАРТОЧКИ СОТРУДНИКОВ (ВКЛАДКА 6) И ПОЛЯ ОПЛАТ === */
-      body.ezm-in-staff-cabinet .ezm-staff-member-card { padding: 12px !important; }
-      body.ezm-in-staff-cabinet .ezm-staff-member-card input[data-staff-name] { width: 100% !important; min-width: 0 !important; }
-      body.ezm-in-cabinet #ezmMobileStaffEntryWrap { display: none !important; }
-    }
-  </style>
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -3059,13 +2705,9 @@
       `;
     }
 
-    function renderFestiveGarland() { return "";
-      return '';
-    }
+    function renderFestiveGarland() { return ''; }
 
-    function initSnowfall() { return;
-      return;
-    }
+    function initSnowfall() {}
 
     const ICON_PHONE = `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
     const ICON_MAIL = `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`;
@@ -3074,21 +2716,19 @@
 
     function renderBrandLogos() {
       return `
-        <div class="ezm-mh-cabinet-brands">
-          <div id="brandLogoTrigger" class="ezm-mh-brand-trigger ezm-mh-brand-compact" title="Служебный вход (5 кликов)">
-            ${renderEzmLogoSvg(38, 'ezm-min-house-svg ezm-min-house-sm')}
-            <div class="ezm-mh-brand-texts">
-              <div class="ezm-mh-title-line">
-                <span class="ezm-mh-word">ЕЗМДОМ</span>
-                <span class="ezm-mh-slogan">Говорим на деревянном</span>
-              </div>
+        <div class="flex items-center gap-3 flex-wrap">
+          <div id="brandLogoTrigger" class="ezm-clean-brand-trigger flex items-center gap-2.5 cursor-pointer select-none" title="Служебный вход (5 кликов)">
+            <svg viewBox="0 0 100 100" class="w-9 h-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип ЕЗМДОМ"><path d="M84 44 L50 12 L16 44 V86 H84 M16 56 H84" stroke="#C4713F" stroke-width="8.5" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            <div class="leading-tight">
+              <div class="text-base font-black tracking-wider text-white">ЕЗМДОМ</div>
+              <div class="text-[10.5px] text-[#F0B084] font-semibold">Говорим на деревянном</div>
             </div>
           </div>
-          <div class="ezm-partner-badge ezm-mh-partner">
+          <div class="ezm-partner-badge flex items-center gap-2 select-none">
             <span class="ezm-logo-lock">${renderTsarLogo('w-7 h-7')}</span>
             <div class="leading-tight">
-              <div class="ezm-mh-partner-kicker">Производственный партнёр</div>
-              <div class="ezm-mh-partner-name"><span class="ezm-mh-partner-gold">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
+              <div class="text-[8.5px] uppercase tracking-wider text-[#B8C0BA] font-bold">Производственный партнёр</div>
+              <div class="text-xs font-extrabold text-white"><span style="color:#F2C062;">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
             </div>
           </div>
         </div>
@@ -3736,8 +3376,8 @@
         `
       },
       stairs: {
-        shortTitle: 'Лестницы и клееные',
-        fullTitle: 'Прайс: Лестничные элементы и клееная продукция',
+        shortTitle: 'Клееные лестничные элементы, брус и балки',
+        fullTitle: 'Прайс: Клееные лестничные элементы, брус и балки',
         updatedAt: PRICE_ACTUAL_DATE,
         subtitle: 'Бессучковая северная сосна сорт А («SI») • ГОСТ 20850-2014 / EN 14080 • Akzo Nobel EN 301',
         col1Label: 'Сорт А / АВ (Нал)',
@@ -3868,7 +3508,7 @@
             <span class="px-2 py-0.5 rounded-md text-[10px] font-black ${priceModalType === 'timber' ? 'bg-black/20 text-[#FFE4B5]' : 'bg-[#EDE6DB] text-[#7A3F26]'}">от ${timberDate}</span>
           </button>
           <button type="button" data-switch-price="stairs" class="py-2.5 px-4 rounded-2xl text-xs font-extrabold transition cursor-pointer flex items-center justify-center gap-2 flex-wrap ${priceModalType === 'stairs' ? 'bg-[#1F3A26] text-[#F4E3B2] shadow-sm' : 'bg-[#FAF7F2] border border-[#D8CFC2] text-[#3A3530] hover:bg-[#EDE6DB]'}">
-            <span>🪜 Прайс: Лестницы и клееные</span>
+            <span>🪜 Клееные лестничные элементы · брус и балки</span>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-black ${priceModalType === 'stairs' ? 'bg-black/25 text-[#F8D27A]' : 'bg-[#EDE6DB] text-[#1F3A26]'}">от ${stairsDate}</span>
           </button>
         `;
@@ -4479,48 +4119,32 @@
 
     function renderLanding() {
       return `
-        <header class="ezm-mh-header relative z-20">
+        <header id="ezmMinimalHeader" class="ezm-mh-header">
           <div class="ezm-mh-inner">
             <div class="ezm-mh-left">
-              <div id="brandLogoTrigger" class="ezm-mh-brand-trigger" title="Служебный вход (5 кликов)">
-                ${renderEzmLogoSvg(56, 'ezm-min-house-svg')}
+              <div id="brandLogoTrigger" class="ezm-mh-brand" title="Служебный вход (5 кликов)">
+                <svg viewBox="0 0 100 100" class="ezm-mh-mark" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип ЕЗМДОМ"><path d="M84 44 L50 12 L16 44 V86 H84 M16 56 H84" stroke="#C4713F" stroke-width="8.5" stroke-linecap="square" stroke-linejoin="miter"/></svg>
                 <div class="ezm-mh-brand-texts">
                   <div class="ezm-mh-title-line">
                     <span class="ezm-mh-word">ЕЗМДОМ</span>
                     <span class="ezm-mh-slogan">Говорим на деревянном</span>
                   </div>
-                  <div class="ezm-mh-tagline">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки с доставкой без входа в кабинет</div>
+                  <div class="ezm-mh-note">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки с доставкой без входа в кабинет</div>
                 </div>
               </div>
-
-              <nav class="ezm-mh-contacts" aria-label="Контакты и калькулятор">
-                <a href="tel:+79200699111" class="ezm-mh-contact ezm-mh-contact-phone">
-                  ${ICON_PHONE}
-                  <span>+7 (920) 069-91-11</span>
-                </a>
-                <a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="ezm-mh-contact">
-                  ${ICON_MAX}
-                  <span>MAX</span>
-                </a>
-                <a href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" class="ezm-mh-contact">
-                  ${ICON_TELEGRAM}
-                  <span>@EZMDOM</span>
-                </a>
-                <a href="mailto:pro@evgenij-andronov.ru" class="ezm-mh-contact">
-                  ${ICON_MAIL}
-                  <span>pro@evgenij-andronov.ru</span>
-                </a>
-                <button type="button" onclick="window.ezmOpenPublicCalc && window.ezmOpenPublicCalc()" class="ezm-mh-calc-btn">
-                  <span>🧮 Калькулятор заявки и доставки</span>
-                </button>
-              </nav>
+              <div class="ezm-mh-contacts">
+                <a href="tel:+79200699111" class="ezm-mh-c is-phone">${ICON_PHONE}<span>+7 (920) 069-91-11</span></a>
+                <a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="ezm-mh-c">${ICON_MAX}<span>MAX</span></a>
+                <a href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" class="ezm-mh-c">${ICON_TELEGRAM}<span>@EZMDOM</span></a>
+                <a href="mailto:pro@evgenij-andronov.ru" class="ezm-mh-c">${ICON_MAIL}<span>pro@evgenij-andronov.ru</span></a>
+                <button id="ezmPublicCalcBtn" type="button" class="ezm-mh-calc-btn">🧮 Калькулятор заявки и доставки</button>
+              </div>
             </div>
-
-            <div class="ezm-partner-badge ezm-mh-partner">
-              <span class="ezm-logo-lock">${renderTsarLogo('w-7 h-7')}</span>
-              <div class="leading-tight">
+            <div class="ezm-mh-partner ezm-partner-badge">
+              <span class="ezm-logo-lock">${renderTsarLogo('w-8 h-8')}</span>
+              <div class="ezm-mh-partner-texts">
                 <div class="ezm-mh-partner-kicker">Производственный партнёр</div>
-                <div class="ezm-mh-partner-name"><span class="ezm-mh-partner-gold">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
+                <div class="ezm-mh-partner-name"><span style="color:#F2C062;">ЦАРЬ</span>-ДЕРЕВО • г. Шарья</div>
               </div>
             </div>
           </div>
@@ -4584,8 +4208,8 @@
                 <span id="landingTimberDateBadge" class="mt-2 px-2.5 py-0.5 rounded-full bg-black/25 border border-white/25 text-[11px] font-extrabold text-[#FFE4B5]">📅 Актуален на ${escapeHtml(PRICE_LISTS.timber.updatedAt || PRICE_ACTUAL_DATE)}</span>
               </button>
               <button id="openPriceStairsBtn" type="button" class="md:col-span-5 py-4 px-5 rounded-2xl bg-[#1F3A26] hover:bg-[#172C1D] text-[#F4E3B2] border border-[#A87E34]/60 text-base font-extrabold shadow-sm transition cursor-pointer flex flex-col items-center justify-center leading-tight">
-                <span>🪜 Прайс: Лестницы и клееные</span>
-                <span class="text-xs font-medium text-[#E6D19C]/90 mt-1">Ступени, тетива, подступенники, брус</span>
+                <span>🪜 Клееные лестничные элементы · брус и балки</span>
+                <span class="text-xs font-medium text-[#E6D19C]/90 mt-1">Ступени, тетива, подступенники (сорт А, −10%/−15%) • клееный брус и балки до 13,5 м</span>
                 <span id="landingStairsDateBadge" class="mt-2 px-2.5 py-0.5 rounded-full bg-black/30 border border-[#D99B52]/60 text-[11px] font-extrabold text-[#F8D27A]">📅 Актуален на ${escapeHtml(PRICE_LISTS.stairs.updatedAt || PRICE_ACTUAL_DATE)}</span>
               </button>
               <button id="openGuideBtn" type="button" class="md:col-span-2 py-3.5 px-4 rounded-2xl bg-white/85 hover:bg-white border border-[#D8CFC2] text-[#1F1D1A] text-sm font-bold transition cursor-pointer flex items-center justify-center text-center leading-tight">
@@ -5881,7 +5505,7 @@
               <span>📋 Прайс: Пиломатериалы</span>
             </button>
             <button id="btnClientPriceStairs" type="button" class="py-3 px-4 rounded-2xl bg-[#1F3A26] hover:bg-[#172C1D] text-[#F4E3B2] border border-[#A87E34]/60 text-xs font-extrabold transition cursor-pointer flex items-center justify-center gap-2 shadow-sm">
-              <span>🪜 Прайс: Лестницы и клееные</span>
+              <span>🪜 Клееные лестничные элементы · брус и балки</span>
             </button>
             <button id="btnClientGuide" type="button" class="py-3 px-4 rounded-2xl bg-white hover:bg-[#FAF7F2] border border-[#D8CFC2] text-[#1F1D1A] text-xs font-bold transition cursor-pointer flex items-center justify-center gap-2">
               <span>📘 Инструкция покупателя</span>
@@ -7283,7 +6907,270 @@
       const safeFileBase = title.replace(/[^a-zA-Zа-яА-Я0-9_-]+/g, '_');
 
       const fallbackHtmlDownload = () => {
-        const docHtml = `<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><title>${escapeHtml(title)}</title><style>body{max-width:920px;margin:20px auto;padding:0 16px;font-family:Inter,Arial,sans-serif;color:#1F1D1A;}</style></head><body>${content}</body></html>`;
+        const docHtml = `<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><title>${escapeHtml(title)}</title><style>body{max-width:920px;margin:20px auto;padding:0 16px;font-family:Inter,Arial,sans-serif;color:#1F1D1A;}</style>
+  <style id="ezm-v1150-minimal-mobile-css">
+    /* ЕЗМДОМ v11.50 — Прозрачная шапка поверх видео леса + доставка + новый тёмный мобильный ЛК (01–05) + мобильный ЛК штата */
+    #snowLayer, .garland-strip { display: none !important; }
+
+    /* Прозрачная главная шапка прямо поверх живого видео леса */
+    #ezmMinimalHeader.ezm-mh-header {
+      background: transparent !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 20px 18px 8px !important;
+      position: relative !important;
+      z-index: 20 !important;
+    }
+    body.ezm-v1133-bg-visible #ezmMinimalHeader.ezm-mh-header {
+      background: transparent !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: none !important;
+    }
+    .ezm-mh-inner {
+      max-width: 1152px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px 24px;
+      flex-wrap: wrap;
+    }
+    .ezm-mh-left { display: flex; flex-direction: column; gap: 11px; min-width: 0; max-width: 720px; }
+    .ezm-mh-brand {
+      display: inline-flex !important;
+      align-items: flex-start !important;
+      gap: 13px !important;
+      background: transparent !important;
+      border: none !important;
+      padding: 0 !important;
+      border-radius: 0 !important;
+      cursor: pointer;
+      user-select: none;
+      text-align: left !important;
+    }
+    .ezm-mh-mark { width: 48px !important; height: 48px !important; flex-shrink: 0 !important; display: block !important; filter: drop-shadow(0 2px 10px rgba(0,0,0,0.65)); }
+    .ezm-mh-brand-texts { display: flex; flex-direction: column; gap: 3px; text-shadow: 0 2px 12px rgba(0,0,0,0.82); }
+    .ezm-mh-title-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; line-height: 1.08; }
+    .ezm-mh-word { font-size: 26px; font-weight: 900; letter-spacing: 0.06em; color: #FFFFFF; }
+    .ezm-mh-slogan { font-size: 14px; font-weight: 700; color: #F0B084; }
+    .ezm-mh-note { font-size: 13px; font-weight: 500; color: #F3F6F4; line-height: 1.42; margin-top: 2px; max-width: 640px; }
+    .ezm-mh-contacts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; text-shadow: 0 2px 8px rgba(0,0,0,0.85); }
+    .ezm-mh-c { display: inline-flex; align-items: center; gap: 6px; color: #F3F6F4 !important; font-size: 12.5px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: opacity 0.15s ease; }
+    .ezm-mh-c:hover { opacity: 0.85; }
+    .ezm-mh-c.is-phone { color: #FFFFFF !important; font-weight: 800; }
+    .ezm-mh-calc-btn {
+      appearance: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 9999px;
+      background: rgba(196, 113, 63, 0.34); border: 1px solid rgba(240, 176, 132, 0.72);
+      color: #FFF5EE; font-size: 12px; font-weight: 800; font-family: inherit;
+      backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+      transition: filter 0.15s ease, transform 0.12s ease;
+    }
+    .ezm-mh-calc-btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
+    #ezmMinimalHeader .ezm-mh-partner {
+      display: inline-flex !important; align-items: center !important; gap: 10px !important;
+      background: transparent !important; border: none !important; padding: 4px 0 !important;
+      box-shadow: none !important; text-shadow: 0 2px 10px rgba(0,0,0,0.85);
+    }
+    .ezm-mh-partner-kicker { font-size: 9px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #CBD3CE; }
+    .ezm-mh-partner-name { font-size: 13px; font-weight: 800; color: #FFFFFF; margin-top: 1px; }
+    header #brandLogoTrigger.ezm-clean-brand-trigger { background: transparent !important; border: none !important; padding: 2px 0 !important; }
+    header .ezm-partner-badge { background: rgba(255,255,255,0.05) !important; border: 1px solid rgba(255,255,255,0.14) !important; padding: 5px 11px !important; }
+    #ezmMinimalHeader .ezm-partner-badge { background: transparent !important; border: none !important; padding: 4px 0 !important; }
+
+    /* Блок расчёта доставки еврофурой в калькуляторе */
+    .ezm-deliv-card { background: #F8F4EC; border: 1.5px solid #D9C7AB; border-radius: 16px; padding: 13px 14px; display: flex; flex-direction: column; gap: 11px; }
+    .ezm-deliv-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .ezm-deliv-min-pill { padding: 4px 10px; border-radius: 9999px; background: #1F1D1A; color: #FCE29C; font-size: 11px; font-weight: 800; white-space: nowrap; }
+    .ezm-deliv-body { display: flex; flex-direction: column; gap: 10px; padding-top: 8px; border-top: 1px solid #E5D9C5; }
+    .ezm-deliv-sec-lbl { font-size: 11px; font-weight: 800; color: #5A4B3C; margin-bottom: 6px; }
+    .ezm-deliv-modes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+    .ezm-deliv-mode-btn { text-align: left; padding: 8px 10px; border-radius: 11px; background: #FFFFFF; border: 1.5px solid #D8C9B2; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font-family: inherit; }
+    .ezm-deliv-mode-btn.is-active { background: #1F1D1A; border-color: #C46030; box-shadow: 0 4px 12px rgba(31,29,26,0.2); }
+    .ezm-dm-title { font-size: 11.5px; font-weight: 800; color: #1F1D1A; }
+    .ezm-dm-sub { font-size: 10px; font-weight: 600; color: #6B655E; line-height: 1.25; }
+    .ezm-deliv-mode-btn.is-active .ezm-dm-title { color: #FCE29C; }
+    .ezm-deliv-mode-btn.is-active .ezm-dm-sub { color: #D5CCC2; }
+    .ezm-deliv-km-grid, .ezm-deliv-geo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .ezm-deliv-field { display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 800; color: #4A453F; }
+    .ezm-deliv-field input { width: 100%; background: #FFFFFF !important; color: #1F1D1A !important; border: 1.5px solid #CEBFA8 !important; border-radius: 10px; padding: 8px 10px; font-size: 12.5px; font-weight: 700; outline: none; }
+    .ezm-ymaps-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 12px; border-radius: 10px; background: #1F1D1A; color: #FFFFFF !important; font-size: 11.5px; font-weight: 800; text-decoration: none; min-height: 38px; }
+    .ezm-deliv-formula { padding: 8px 11px; border-radius: 10px; background: #EFE7D8; border: 1px solid #DFD0B7; font-size: 11.5px; font-weight: 700; color: #3A3229; }
+    .ezm-deliv-warn-amber { margin-top: 7px; padding: 8px 11px; border-radius: 10px; background: #FEF3C7; border: 1px solid #F59E0B; color: #78350F; font-size: 11px; font-weight: 700; line-height: 1.38; }
+    .ezm-deliv-warn-red { padding: 8px 11px; border-radius: 10px; background: #FEE2E2; border: 1px solid #EF4444; color: #7F1D1D; font-size: 11px; font-weight: 700; line-height: 1.38; }
+    .ezm-deliv-rules { font-size: 10.5px; color: #5A544D; line-height: 1.42; display: flex; flex-direction: column; gap: 4px; padding-top: 4px; border-top: 1px dashed #DFD0B7; }
+
+    /* ==================== ТОЛЬКО ТЕЛЕФОН (<= 768px) ==================== */
+    @media (max-width: 768px) {
+      #ezmMinimalHeader.ezm-mh-header { padding: 14px 14px 6px !important; }
+      .ezm-mh-mark { width: 40px !important; height: 40px !important; }
+      .ezm-mh-word { font-size: 21px; }
+      .ezm-mh-slogan { font-size: 12.5px; }
+      .ezm-mh-note { font-size: 12px; }
+      .ezm-mh-contacts { gap: 7px 11px; }
+      .ezm-mh-c { font-size: 12px; }
+      .ezm-mh-calc-btn { width: 100%; justify-content: center; padding: 9px 12px; }
+      .ezm-deliv-modes-grid, .ezm-deliv-km-grid, .ezm-deliv-geo-grid { grid-template-columns: 1fr !important; }
+
+      /* 1. НОВЫЙ ТЁМНЫЙ МИНИМАЛИСТИЧНЫЙ МОБИЛЬНЫЙ КАБИНЕТ ПОКУПАТЕЛЯ (01–05) */
+      body.ezm-mobile-client-active {
+        background: #0B0E0C !important;
+        color: #F2F4F3 !important;
+      }
+      body.ezm-mobile-client-active #app { display: none !important; }
+      #ezmMobileClientApp, #ezmMobileClientApp * {
+        forced-color-adjust: none !important;
+        color-scheme: dark !important;
+        box-sizing: border-box !important;
+      }
+      #ezmMobileClientApp {
+        min-height: 100vh;
+        background: radial-gradient(circle at 80% 0%, #17271D 0%, #0B0E0C 48%, #080A09 100%);
+        color: #F2F4F3;
+        padding: 12px 12px 28px;
+        font-family: Inter, system-ui, -apple-system, sans-serif;
+      }
+      .mca-shell { max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 11px; }
+      .mca-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 4px 2px 10px; border-bottom: 1px solid rgba(255,255,255,0.09); }
+      .mca-top-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+      .mca-top-titles { min-width: 0; }
+      .mca-brand { font-size: 14px; font-weight: 900; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; letter-spacing: 0.03em; line-height: 1.15; }
+      .mca-brand span { font-weight: 600; color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+      .mca-client { font-size: 11px; font-weight: 600; color: #B8C0BA; -webkit-text-fill-color: #B8C0BA; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .mca-logout { flex-shrink: 0; padding: 7px 12px; border-radius: 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); color: #E2E7E4; -webkit-text-fill-color: #E2E7E4; font-size: 11.5px; font-weight: 700; cursor: pointer; }
+
+      .mca-contract-switch { background: #141816; border: 1px solid rgba(240,176,132,0.32); border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; }
+      .mca-cs-lbl { font-size: 10.5px; font-weight: 700; color: #F0B084; -webkit-text-fill-color: #F0B084; }
+      .mca-cs-row { display: flex; flex-wrap: wrap; gap: 6px; }
+      .mca-cs-pill { padding: 6px 10px; border-radius: 9px; background: #1E2220; border: 1px solid rgba(255,255,255,0.12); color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; font-size: 11.5px; font-weight: 800; cursor: pointer; }
+      .mca-cs-pill.is-active { background: #C46030; border-color: #F0B084; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+
+      .mca-status-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 10px 12px; border-radius: 13px; background: rgba(22, 163, 74, 0.16); border: 1px solid rgba(74, 222, 128, 0.38); font-size: 12px; font-weight: 700; color: #86EFAC; -webkit-text-fill-color: #86EFAC; }
+      .mca-status-bar b { color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; font-variant-numeric: tabular-nums; }
+
+      .mca-card { background: #141816; border: 1px solid rgba(255,255,255,0.09); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 10px 24px rgba(0,0,0,0.32); }
+      .mca-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .mca-card-head h2 { margin: 0; font-size: 14px; font-weight: 800; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; display: flex; align-items: center; gap: 7px; }
+      .mca-card-head h2 span { color: #D9825B; -webkit-text-fill-color: #D9825B; font-variant-numeric: tabular-nums; font-weight: 900; }
+      .mca-card-meta { font-size: 11px; font-weight: 700; color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+      .mca-card-meta.is-copper { color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-card-meta.is-green { color: #4ADE80; -webkit-text-fill-color: #4ADE80; }
+
+      /* 01. Степпер и календарь */
+      .mca-stepper { display: grid; gap: 6px; padding: 4px 0 2px; }
+      .mca-step { display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; }
+      .mca-step-dot { width: 28px; height: 28px; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900; }
+      .mca-step-dot.is-done { background: #C4713F; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+      .mca-step-dot.is-active { background: rgba(196,113,63,0.24); border: 2px solid #F0A576; color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-step-dot.is-plan { background: #1D221F; border: 1px solid rgba(255,255,255,0.16); color: #7C857F; -webkit-text-fill-color: #7C857F; }
+      .mca-step-lbl { font-size: 10.5px; font-weight: 700; color: #CBD3CE; -webkit-text-fill-color: #CBD3CE; line-height: 1.15; }
+      .mca-expand-btn { width: 100%; padding: 9px 10px; border-radius: 11px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); color: #CBD3CE; -webkit-text-fill-color: #CBD3CE; font-size: 11.5px; font-weight: 700; cursor: pointer; text-align: center; }
+      .mca-expand-body { display: flex; flex-direction: column; gap: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.08); }
+      .mca-route-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; font-size: 11px; background: #1B1F1D; border-radius: 11px; padding: 8px 10px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+      .mca-route-meta b { display: block; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; font-size: 12px; margin-top: 2px; }
+      .mca-route-meta b.is-copper { color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-logistics-line { font-size: 11.5px; color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; background: #1B1F1D; border-radius: 10px; padding: 8px 10px; }
+      .mca-stages-list { display: flex; flex-direction: column; gap: 6px; }
+      .mca-stage-row { background: #1B1F1D; border-radius: 11px; padding: 8px 10px; border-left: 3px solid #4B5563; }
+      .mca-stage-row.is-done { border-left-color: #4ADE80; }
+      .mca-stage-row.is-in_progress { border-left-color: #F0A576; }
+      .mca-stage-row.is-planned { border-left-color: #38BDF8; }
+      .mca-stage-top { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+      .mca-stage-tag { flex-shrink: 0; font-size: 10px; font-weight: 800; color: #B8C0BA; -webkit-text-fill-color: #B8C0BA; }
+      .mca-stage-sub { font-size: 11px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; margin-top: 3px; }
+      .mca-cal-wrap { background: #101311; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 10px; }
+      .mca-cal-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+      .mca-cal-btn { width: 30px; height: 30px; border-radius: 8px; background: #1D221F; border: 1px solid rgba(255,255,255,0.12); color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; font-weight: 800; cursor: pointer; }
+      .mca-cal-month { font-size: 12px; font-weight: 800; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+      .mca-cal-wd, .mca-cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+      .mca-cal-wd span { text-align: center; font-size: 9.5px; font-weight: 800; color: #7C857F; -webkit-text-fill-color: #7C857F; padding-bottom: 3px; }
+      .mca-cal-cell { min-height: 36px; border-radius: 7px; background: #181C1A; border: 1px solid rgba(255,255,255,0.06); padding: 3px; display: flex; flex-direction: column; justify-content: space-between; }
+      .mca-cal-cell.is-empty { background: transparent; border-color: transparent; }
+      .mca-cal-cell.is-done { background: rgba(22,163,74,0.22); border-color: rgba(74,222,128,0.45); }
+      .mca-cal-cell.is-in_progress { background: rgba(196,113,63,0.28); border-color: rgba(240,176,132,0.55); }
+      .mca-cal-cell.is-planned { background: rgba(2,132,199,0.22); border-color: rgba(56,189,248,0.45); }
+      .mca-cal-d { font-size: 10px; font-weight: 700; color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; }
+      .mca-cal-id { font-size: 9px; font-weight: 900; color: #FCE29C; -webkit-text-fill-color: #FCE29C; align-self: flex-end; }
+
+      /* 02. Финансы, спецификация и оплаты */
+      .mca-fin-rows { display: flex; flex-direction: column; gap: 6px; }
+      .mca-fin-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; color: #B8C0BA; -webkit-text-fill-color: #B8C0BA; }
+      .mca-fin-row b { font-size: 14.5px; font-weight: 900; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; font-variant-numeric: tabular-nums; }
+      .mca-fin-row b.is-green { color: #4ADE80; -webkit-text-fill-color: #4ADE80; }
+      .mca-fin-row b.is-copper { color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-freeze { font-size: 11px; line-height: 1.35; padding: 8px 10px; border-radius: 10px; background: rgba(242,190,84,0.10); border: 1px solid rgba(242,190,84,0.30); color: #FCE29C; -webkit-text-fill-color: #FCE29C; font-weight: 600; }
+      .mca-freeze.is-locked { background: rgba(22,163,74,0.14); border-color: rgba(74,222,128,0.34); color: #86EFAC; -webkit-text-fill-color: #86EFAC; }
+      .mca-btn-pair { display: grid; grid-template-columns: 1.35fr 1fr; gap: 8px; }
+      .mca-btn { appearance: none; border-radius: 12px; padding: 11px 12px; font-size: 12.5px; font-weight: 800; background: #222724; border: 1px solid rgba(255,255,255,0.14); color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; cursor: pointer; text-align: center; }
+      .mca-btn.is-subtle { background: #1B1F1D; color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; }
+      .mca-sub-heading { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #F0B084; -webkit-text-fill-color: #F0B084; }
+      .mca-spec-list { display: flex; flex-direction: column; gap: 6px; }
+      .mca-spec-item { background: #1B1F1D; border-radius: 11px; padding: 9px 10px; display: flex; flex-direction: column; gap: 4px; }
+      .mca-spec-name { font-size: 12px; font-weight: 700; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; line-height: 1.3; }
+      .mca-spec-nums { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 11px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+      .mca-spec-nums b { font-size: 13px; font-weight: 900; color: #F0A576; -webkit-text-fill-color: #F0A576; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .mca-tax-box { background: #101311; border: 1px solid rgba(255,255,255,0.08); border-radius: 11px; padding: 9px 10px; display: flex; flex-direction: column; gap: 4px; font-size: 11.5px; color: #B8C0BA; -webkit-text-fill-color: #B8C0BA; }
+      .mca-tax-box > div { display: flex; justify-content: space-between; gap: 8px; }
+      .mca-tax-box b { color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; font-variant-numeric: tabular-nums; }
+      .mca-tax-box b.is-copper { color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-pay-list { display: flex; flex-direction: column; gap: 5px; }
+      .mca-pay-row { display: flex; justify-content: space-between; gap: 8px; font-size: 11.5px; background: #1B1F1D; border-radius: 9px; padding: 7px 10px; color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; }
+      .mca-pay-row b.is-green { color: #4ADE80; -webkit-text-fill-color: #4ADE80; white-space: nowrap; }
+      .mca-empty-note { font-size: 11.5px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+
+      /* 03. Фото ОТК */
+      .mca-otk-link { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 11px; border-radius: 12px; background: #1B1F1D; border: 1px solid rgba(255,255,255,0.08); font-size: 12px; font-weight: 700; color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; text-decoration: none; }
+      .mca-otk-link.is-ready { background: rgba(22,163,74,0.16); border-color: rgba(74,222,128,0.42); color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+      .mca-otk-link b { color: #4ADE80; -webkit-text-fill-color: #4ADE80; white-space: nowrap; }
+      .mca-otk-link small { color: #9CA69F; -webkit-text-fill-color: #9CA69F; white-space: nowrap; font-size: 10.5px; }
+      .mca-otk-rule { font-size: 10.5px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; line-height: 1.38; }
+
+      /* 04. Документы 2×2 */
+      .mca-docs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .mca-doc-chip { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 10px 11px; border-radius: 12px; background: #1B1F1D; border: 1px solid rgba(255,255,255,0.11); text-decoration: none; text-align: left; cursor: pointer; }
+      .mca-doc-chip span { font-size: 12px; font-weight: 700; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; line-height: 1.25; }
+      .mca-doc-chip small { font-size: 10px; font-weight: 700; color: #F0A576; -webkit-text-fill-color: #F0A576; }
+      .mca-doc-chip.is-muted { opacity: 0.78; cursor: default; }
+      .mca-doc-chip.is-muted small { color: #9CA69F; -webkit-text-fill-color: #9CA69F; }
+      .mca-role-note { font-size: 10.5px; color: #9CA69F; -webkit-text-fill-color: #9CA69F; line-height: 1.38; }
+
+      /* 05. Прайсы по 3 направлениям и калькулятор следующей заявки */
+      .mca-branches-list { display: flex; flex-direction: column; gap: 8px; }
+      .mca-branch-btn { width: 100%; text-align: left; border-radius: 14px; padding: 11px 12px; background: #1B1F1D; border: 1px solid rgba(255,255,255,0.11); cursor: pointer; display: flex; flex-direction: column; gap: 5px; }
+      .mca-branch-btn.is-flagship { background: linear-gradient(135deg, rgba(196, 113, 63, 0.22) 0%, #1B1E1C 72%); border: 1.5px solid rgba(240, 176, 132, 0.56); box-shadow: 0 6px 18px rgba(150, 62, 23, 0.18); }
+      .mca-branch-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+      .mca-branch-title { font-size: 13px; font-weight: 800; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; line-height: 1.2; }
+      .mca-branch-tag { flex-shrink: 0; padding: 2px 7px; border-radius: 9999px; font-size: 10px; font-weight: 800; background: rgba(255,255,255,0.08); color: #DCE3DE; -webkit-text-fill-color: #DCE3DE; white-space: nowrap; }
+      .mca-branch-tag.is-opt { background: rgba(22, 163, 74, 0.22); border: 1px solid rgba(74, 222, 128, 0.42); color: #86EFAC; -webkit-text-fill-color: #86EFAC; }
+      .mca-branch-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; width: 100%; }
+      .mca-branch-sub { font-size: 11px; font-weight: 500; color: #A6B0A9; -webkit-text-fill-color: #A6B0A9; line-height: 1.32; }
+      .mca-branch-arr { flex-shrink: 0; font-size: 14px; font-weight: 900; color: #F0A576; -webkit-text-fill-color: #F0A576; line-height: 1; }
+      .mca-btn.is-copper-full { width: 100%; background: linear-gradient(135deg, #C46030 0%, #963E17 100%); border-color: rgba(240,176,132,0.5); color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 12px 14px; }
+      .mca-btn.is-copper-full small { font-size: 10.5px; font-weight: 500; color: #FDE6D2; -webkit-text-fill-color: #FDE6D2; }
+
+      /* Футер контактов */
+      .mca-footer { display: flex; flex-direction: column; gap: 10px; padding-top: 4px; }
+      .mca-contact-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
+      .mca-c-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 10px 8px; border-radius: 11px; background: #141816; border: 1px solid rgba(255,255,255,0.10); color: #E2E7E4; -webkit-text-fill-color: #E2E7E4; font-size: 12px; font-weight: 700; text-decoration: none; cursor: pointer; }
+      .mca-partner-line { text-align: center; font-size: 11px; color: #8D9690; -webkit-text-fill-color: #8D9690; }
+      .mca-partner-line b { color: #F2C062; -webkit-text-fill-color: #F2C062; }
+
+      /* 2. МОБИЛЬНЫЙ КАБИНЕТ МЕНЕДЖЕРА / РУКОВОДИТЕЛЯ (аккуратная лента вкладок и ровные поля) */
+      body.ezm-mobile-staff-active header .flex.flex-wrap.gap-2 {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        padding-bottom: 4px !important;
+        max-width: 100% !important;
+      }
+      body.ezm-mobile-staff-active header [data-tab] { white-space: nowrap !important; flex-shrink: 0 !important; }
+      body.ezm-mobile-staff-active .grid.grid-cols-3.gap-2\.5 { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</head><body>${content}</body></html>`;
         const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
@@ -9792,31 +9679,7 @@
       }
 
       /* ---------- ШАПКА, НОВОГОДНИЙ БАННЕР, ГЛАВНАЯ И НИЗ ---------- */
-      function patchHeaderCentered(app) { return; return;
-        const trigger = app.querySelector('#brandLogoTrigger');
-        const tsarLink = app.querySelector('header .ezm-partner-badge') || app.querySelector('header a[href*="tsarderevo.com"]') || app.querySelector('.ezm-partner-badge') || app.querySelector('a[href*="tsarderevo.com"]');
-        if (!trigger || !tsarLink) return;
-        let common = trigger.parentElement;
-        while (common && common !== app && !common.contains(tsarLink)) {
-          common = common.parentElement;
-        }
-        if (!common || common === app) return;
-        common.classList.add('ezm-header-stack');
-        if (common.parentElement && common.parentElement !== app) {
-          common.parentElement.classList.add('ezm-header-outer-center');
-        }
-        Array.from(common.children).forEach(ch => {
-          if (ch.tagName === 'SPAN' && (ch.textContent || '').trim() === '×') {
-            ch.style.display = 'none';
-          }
-        });
-        if (!document.getElementById('ezmHeaderDownArrow')) {
-          const arrow = document.createElement('div');
-          arrow.id = 'ezmHeaderDownArrow';
-          arrow.textContent = '↓';
-          common.insertBefore(arrow, tsarLink);
-        }
-      }
+      function patchHeaderCentered(app) { return; }
 
       function styleNewYearBanner(app, mainCard) {
         const scope = mainCard || app;
@@ -10558,7 +10421,8 @@
       }
 
       
-      const EZM_DELIV_CFG = {"ratePerKm":120,"minTripCost":29000,"returnCoeff":1.35,"freeUnloadHours":4,"downtimePerHour":1500};
+      /* EZM_V1150_CALC_START */
+      const EZM_DELIV_CFG = {"ratePerKm":120,"minTripCost":25000,"returnCoeff":1.35,"freeUnloadHours":4,"downtimePerHour":1500};
 
       function round3(val) {
         return Math.round((Number(val) || 0) * 1000) / 1000;
@@ -11255,7 +11119,7 @@
         document.documentElement.classList.add('modal-open');
       }
       window.ezmOpenPublicCalc = openClientCalcModal;
-  
+      /* EZM_V1150_CALC_END */
 
       function mountClientCostEstimator(app, specCard) {
         if (document.getElementById('ezmClientCostEstimator')) return;
@@ -13161,7 +13025,7 @@
         busy = true;
         if (obs) obs.disconnect();
         try {
-          enhanceTopPhone();
+          /* blinking phone disabled in v11.50 */
           injectHomeGalleryBanner();
         } catch (err) {
           console.error('[ezm-v1127]', err);
@@ -13923,13 +13787,25 @@
     })();
   </script>
 
-  
-  <script id="ezm-v1148-cabinet-mobile-js">
+  <script id="ezm-v1150-cabinet-mobile-js">
 
-    /* ezm-v1148-cabinet-mobile-ux */
+    /* ezm-v1150-mobile-client-app-and-staff-ux */
     (function () {
-      if (window.__ezmV1148CabinetMobileInit) return;
-      window.__ezmV1148CabinetMobileInit = true;
+      if (window.__ezmV1150Init) return;
+      window.__ezmV1150Init = true;
+
+      const MONTH_NAMES_LOC = [
+        'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь',
+        'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'
+      ];
+
+      const uiState = {
+        scheduleOpen: false,
+        specOpen: false,
+        calYear: null,
+        calMonth: null,
+        lastOrderId: null
+      };
 
       let busy = false;
       let obs = null;
@@ -13951,220 +13827,572 @@
         return p.length === 3 ? (p[2] + '.' + p[1] + '.' + p[0]) : String(iso);
       }
 
+      function copyTxt(text, toastMsg) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(function () {});
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.cssText = 'position:fixed;left:-9999px;top:0;';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+          }
+        } catch (e) {}
+        if (typeof showToast === 'function' && toastMsg) {
+          showToast(toastMsg);
+        }
+      }
+
       function isOnLanding() {
         const hasInnForm = Boolean(document.getElementById('innForm'));
         const isLoggedIn = Boolean(typeof state !== 'undefined' && state && (state.isAdmin || state.clientOrder));
         return hasInnForm && !isLoggedIn;
       }
 
-      function purgeLandingPromosInCabinets() {
-        if (isOnLanding()) return;
-        const cw = document.getElementById('ezmCodewordBanner');
-        if (cw) cw.remove();
-        const gal = document.getElementById('ezmHomeGalleryBanner');
-        if (gal) gal.remove();
+      function isClientMode() {
+        return Boolean(typeof state !== 'undefined' && state && !state.isAdmin && state.clientOrder);
       }
 
-      function syncBodyCabinetClasses() {
-        if (!document.body) return;
-        const onLand = isOnLanding();
-        const isAdmin = Boolean(typeof state !== 'undefined' && state && state.isAdmin);
-        const isClient = Boolean(typeof state !== 'undefined' && state && !state.isAdmin && state.clientOrder);
-        document.body.classList.toggle('ezm-on-landing', onLand);
-        document.body.classList.toggle('ezm-in-cabinet', !onLand);
-        document.body.classList.toggle('ezm-in-staff-cabinet', isAdmin);
-        document.body.classList.toggle('ezm-in-client-cabinet', isClient);
-        if (!onLand) {
-          document.body.classList.remove('ezm-v1133-bg-visible');
-        }
+      function isStaffMode() {
+        return Boolean(typeof state !== 'undefined' && state && state.isAdmin);
       }
 
-      function renderMobileClientSummaryBar(app) {
-        const isClient = Boolean(typeof state !== 'undefined' && state && !state.isAdmin && state.clientOrder);
-        const oldBar = document.getElementById('ezmMobileClientSummaryBar');
-        if (!isClient) {
-          if (oldBar) oldBar.remove();
-          return;
-        }
-        const order = state.clientOrder;
-        const main = app.querySelector('main');
-        if (!main || !order) return;
-
-        let totalSum = 0;
-        try {
-          if (typeof calcOrderEcon === 'function') totalSum = calcOrderEcon(order).totalSum;
-        } catch (e) {}
-        const paid = Number(order.paidAmount) || 0;
-        const debt = Math.max(0, totalSum - paid);
-
-        const stages = Array.isArray(order.stages) ? order.stages : [];
-        const activeSt = stages.find(s => s.status === 'in_progress')
-          || stages.find(s => s.status === 'planned')
-          || stages[stages.length - 1];
-        const stageText = activeSt ? ((activeSt.id ? (activeSt.id + '. ') : '') + activeSt.name) : 'В обработке';
-        const stageStatus = activeSt ? activeSt.status : 'planned';
-        const stBadgeLabel = stageStatus === 'done' ? 'Готово' : (stageStatus === 'in_progress' ? 'В работе' : 'По графику');
-
-        let planReady = '';
-        try {
-          if (typeof addWorkDays === 'function' && order.startDate) {
-            planReady = addWorkDays(order.startDate, order.workDays || 14);
-          }
-        } catch (e) {}
-
-        const sig = [order.id, stageText, planReady, debt, paid, totalSum].join('|');
-        if (oldBar && oldBar.dataset.sig === sig) return;
-        if (oldBar) oldBar.remove();
-
-        const bar = document.createElement('section');
-        bar.id = 'ezmMobileClientSummaryBar';
-        bar.dataset.sig = sig;
-        bar.innerHTML =
-          '<div class="ezm-mcs-top">' +
-            '<span class="ezm-mcs-code">' + esc(order.code || 'Заказ') + '</span>' +
-            '<span class="ezm-mcs-pill is-' + esc(stageStatus) + '">' + esc(stBadgeLabel) + '</span>' +
-          '</div>' +
-          '<div class="ezm-mcs-stage">' + esc(stageText) + '</div>' +
-          '<div class="ezm-mcs-grid">' +
-            '<div class="ezm-mcs-cell">' +
-              '<div class="ezm-mcs-lbl">План готовности</div>' +
-              '<div class="ezm-mcs-val">' + esc(planReady ? fmtDate(planReady) : 'По графику') + '</div>' +
-            '</div>' +
-            '<div class="ezm-mcs-cell">' +
-              '<div class="ezm-mcs-lbl">Остаток к доплате</div>' +
-              '<div class="ezm-mcs-val ' + (debt > 0 ? 'is-debt' : 'is-paid') + '">' + (debt > 0 ? esc(fmtRub(debt)) : 'Оплачено 100%') + '</div>' +
-            '</div>' +
-          '</div>' +
-          '<div class="ezm-mcs-actions">' +
-            '<button type="button" data-mcs-invoice="1" class="ezm-mcs-btn is-dark">🧾 Счёт PDF</button>' +
-            '<button type="button" data-mcs-calc="1" class="ezm-mcs-btn is-copper">🧮 Калькулятор + доставка</button>' +
-          '</div>';
-
-        main.insertBefore(bar, main.firstChild);
-
-        const invBtn = bar.querySelector('[data-mcs-invoice]');
-        if (invBtn) {
-          invBtn.addEventListener('click', function () {
-            if (typeof openDocPrint === 'function') openDocPrint('invoice');
-          });
-        }
-        const calcBtn = bar.querySelector('[data-mcs-calc]');
-        if (calcBtn) {
-          calcBtn.addEventListener('click', function () {
-            if (typeof window.ezmOpenPublicCalc === 'function') window.ezmOpenPublicCalc();
-          });
-        }
-      }
-
-      function tagCabinetElementsForMobile(app) {
-        if (isOnLanding()) return;
-
-        // 1. Шапка кабинета: помечаем верхнюю строку и ленту вкладок штата
-        const header = app.querySelector('header');
-        if (header) {
-          header.classList.add('ezm-cab-header');
-          const tabBtns = Array.from(header.querySelectorAll('button[data-tab]'));
-          if (tabBtns.length > 0 && tabBtns[0].parentElement) {
-            tabBtns[0].parentElement.classList.add('ezm-staff-tabs-strip');
-            if (tabBtns[0].parentElement.parentElement) {
-              tabBtns[0].parentElement.parentElement.classList.add('ezm-staff-subbar');
+      /* Открывает нужный прайс и сразу переключает вкладку на конкретную ветвь */
+      function openPriceBranch(type, groupKeyword) {
+        if (typeof openPriceModal !== 'function') return;
+        openPriceModal(type);
+        if (!groupKeyword) return;
+        const kw = String(groupKeyword).toLowerCase();
+        const trySelectGroup = function () {
+          const tabs = document.querySelectorAll('#priceGroupTabs button[data-price-group]');
+          for (let i = 0; i < tabs.length; i++) {
+            const g = String(tabs[i].getAttribute('data-price-group') || '').toLowerCase();
+            if (g.indexOf(kw) !== -1) {
+              tabs[i].click();
+              return true;
             }
           }
-          const logoutBtn = document.getElementById('btnLogout');
-          if (logoutBtn && logoutBtn.parentElement) {
-            logoutBtn.parentElement.classList.add('ezm-cab-top-controls');
+          return false;
+        };
+        setTimeout(trySelectGroup, 40);
+        setTimeout(trySelectGroup, 180);
+      }
+
+      function shortStageLabel(st) {
+        const nm = String(st && st.name ? st.name : '').toLowerCase();
+        if (nm.indexOf('аванс') !== -1 || nm.indexOf('согласован') !== -1) return 'Аванс';
+        if (nm.indexOf('сушк') !== -1) return 'Сушка';
+        if (nm.indexOf('строжк') !== -1 || nm.indexOf('калибровк') !== -1) return 'Строжка';
+        if (nm.indexOf('антисепт') !== -1) return 'Антисепт';
+        if (nm.indexOf('отк') !== -1 || nm.indexOf('погрузк') !== -1 || nm.indexOf('отгруз') !== -1) return 'ОТК/Фура';
+        return 'Этап ' + String(st && st.id ? st.id : '');
+      }
+
+      function getClientContractOrdersSafe(activeOrder) {
+        try {
+          if (Array.isArray(window.__ezmClientContractOrders) && window.__ezmClientContractOrders.length > 1) {
+            return window.__ezmClientContractOrders;
+          }
+          const raw = sessionStorage.getItem('ezm_client_contract_orders_v1');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length > 1) return parsed;
+          }
+        } catch (e) {}
+        return activeOrder ? [activeOrder] : [];
+      }
+
+      function buildMiniCalendarHtml(order) {
+        const now = new Date();
+        let y = uiState.calYear != null ? uiState.calYear : now.getFullYear();
+        let m = uiState.calMonth != null ? uiState.calMonth : now.getMonth();
+        const firstDay = new Date(y, m, 1);
+        const startDow = (firstDay.getDay() + 6) % 7;
+        const daysInMonth = new Date(y, m + 1, 0).getDate();
+
+        let cells = '';
+        for (let i = 0; i < startDow; i++) {
+          cells += '<div class="mca-cal-cell is-empty"></div>';
+        }
+        for (let day = 1; day <= daysInMonth; day++) {
+          const iso = y + '-' + String(m + 1).padStart(2, '0') + '-' + String(day).padStart(2, '0');
+          const stages = Array.isArray(order.stages) ? order.stages : [];
+          const hit = stages.filter(function (st) {
+            return st.status !== 'not_needed' && st.start && st.end && iso >= st.start && iso <= st.end;
+          });
+          let cls = 'mca-cal-cell';
+          let badge = '';
+          if (hit.length) {
+            const st0 = hit[0];
+            cls += ' is-' + (st0.status || 'planned');
+            badge = '<span class="mca-cal-id">' + esc(st0.id) + '</span>';
+          }
+          cells += '<div class="' + cls + '"><span class="mca-cal-d">' + day + '</span>' + badge + '</div>';
+        }
+
+        return (
+          '<div class="mca-cal-wrap">' +
+            '<div class="mca-cal-nav">' +
+              '<button type="button" data-mca-action="cal-prev" class="mca-cal-btn">←</button>' +
+              '<span class="mca-cal-month">' + MONTH_NAMES_LOC[m] + ' ' + y + '</span>' +
+              '<button type="button" data-mca-action="cal-next" class="mca-cal-btn">→</button>' +
+            '</div>' +
+            '<div class="mca-cal-wd"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span></div>' +
+            '<div class="mca-cal-grid">' + cells + '</div>' +
+          '</div>'
+        );
+      }
+
+      function renderMobileClientApp() {
+        const isMob = window.innerWidth <= 768;
+        const clientActive = isClientMode();
+        const staffActive = isStaffMode();
+
+        document.body.classList.toggle('ezm-mobile-client-active', Boolean(isMob && clientActive));
+        document.body.classList.toggle('ezm-mobile-staff-active', Boolean(isMob && staffActive));
+
+        // Вне главной страницы всегда убираем промо-блоки и паузим видеофон
+        if (!isOnLanding()) {
+          const cw = document.getElementById('ezmCodewordBanner');
+          if (cw) cw.remove();
+          const gal = document.getElementById('ezmHomeGalleryBanner');
+          if (gal) gal.remove();
+          document.body.classList.remove('ezm-v1133-bg-visible');
+          const vid = document.getElementById('ezmForestVideoEl');
+          if (vid && !vid.paused) { try { vid.pause(); } catch (e) {} }
+        }
+
+        const existingApp = document.getElementById('ezmMobileClientApp');
+        if (!isMob || !clientActive) {
+          if (existingApp) existingApp.remove();
+          return;
+        }
+
+        const order = state.clientOrder;
+        if (!order) return;
+
+        // Сброс месяца календаря при смене заказа
+        if (uiState.lastOrderId !== order.id) {
+          uiState.lastOrderId = order.id;
+          const focusIso = (typeof getOrderFocusDate === 'function' ? getOrderFocusDate(order) : '') || order.startDate || '';
+          const fp = String(focusIso).split('-');
+          if (fp.length === 3 && !isNaN(Number(fp[0])) && !isNaN(Number(fp[1]))) {
+            uiState.calYear = Number(fp[0]);
+            uiState.calMonth = Number(fp[1]) - 1;
+          } else {
+            const d0 = new Date();
+            uiState.calYear = d0.getFullYear();
+            uiState.calMonth = d0.getMonth();
           }
         }
 
-        // 2. Помечаем 3-колоночную сетку калькулятора сроков (чтобы на телефоне не сжималась в 3 узкие полоски)
-        app.querySelectorAll('div.grid.grid-cols-3').forEach(function (grid) {
-          const t = grid.textContent || '';
-          if (t.includes('Дата старта') || t.includes('Расчётная готовность')) {
-            grid.classList.add('ezm-term-calc-grid');
-          }
+        const econ = typeof calcOrderEcon === 'function' ? calcOrderEcon(order) : {
+          totalM3: 0, totalLinearM: 0, goodsSum: 0, deliverySum: 0, totalSum: 0, vat5: 0, isCash: false
+        };
+        const paid = Number(order.paidAmount) || 0;
+        const debt = Math.max(0, econ.totalSum - paid);
+        const paidPct = econ.totalSum > 0 ? Math.min(100, Math.round((paid / econ.totalSum) * 100)) : 0;
+        const planReady = typeof addWorkDays === 'function' ? addWorkDays(order.startDate, order.workDays || 14) : '';
+
+        const stagesAll = Array.isArray(order.stages) ? order.stages : [];
+        const stagesReq = stagesAll.filter(function (s) { return s.status !== 'not_needed'; });
+        const doneCount = stagesReq.filter(function (s) { return s.status === 'done'; }).length;
+        const progPct = stagesReq.length ? Math.round((doneCount / stagesReq.length) * 100) : 0;
+        const activeStage = stagesReq.find(function (s) { return s.status === 'in_progress'; })
+          || stagesReq.find(function (s) { return s.status === 'planned'; })
+          || stagesReq[stagesReq.length - 1]
+          || { id: '01', name: 'В обработке', status: 'in_progress' };
+
+        const statusBadgeLabel = activeStage.status === 'done'
+          ? 'Готов к отгрузке'
+          : (activeStage.status === 'in_progress' ? 'В работе' : 'Запланировано');
+
+        // Переключатель нескольких заказов по 1 договору
+        const contractOrders = getClientContractOrdersSafe(order);
+        const contractSwitcherHtml = contractOrders.length > 1
+          ? '<div class="mca-contract-switch">' +
+              '<div class="mca-cs-lbl">Заказы по договору ' + esc(order.contract) + ':</div>' +
+              '<div class="mca-cs-row">' +
+                contractOrders.map(function (co) {
+                  const isAct = String(co.id) === String(order.id);
+                  return '<button type="button" data-mca-switch-order="' + esc(co.id) + '" class="mca-cs-pill' + (isAct ? ' is-active' : '') + '">' + esc(co.code || co.id) + '</button>';
+                }).join('') +
+              '</div>' +
+            '</div>'
+          : '';
+
+        // 01 · Степпер
+        const stepperHtml = stagesReq.map(function (st, idx) {
+          const dotCls = st.status === 'done' ? 'is-done' : (st.status === 'in_progress' ? 'is-active' : 'is-plan');
+          const icon = st.status === 'done' ? '✓' : (st.status === 'in_progress' ? '●' : String(idx + 1));
+          return (
+            '<div class="mca-step">' +
+              '<div class="mca-step-dot ' + dotCls + '">' + icon + '</div>' +
+              '<div class="mca-step-lbl">' + esc(shortStageLabel(st)) + '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        // 01 · Раскрытая маршрутная карта + календарь
+        const routeDetailsHtml = uiState.scheduleOpen
+          ? '<div class="mca-expand-body">' +
+              '<div class="mca-route-meta">' +
+                '<div><span>Старт:</span> <b>' + esc(fmtDate(order.startDate)) + '</b></div>' +
+                '<div><span>Срок:</span> <b>' + esc(order.workDays || 14) + ' раб. дн.</b></div>' +
+                '<div><span>План:</span> <b class="is-copper">' + esc(fmtDate(planReady)) + '</b></div>' +
+              '</div>' +
+              '<div class="mca-logistics-line">🚛 ' + esc(order.logistics || 'Еврофура 20 т (г. Шарья → объект)') + '</div>' +
+              '<div class="mca-stages-list">' +
+                stagesAll.map(function (st) {
+                  const stTxt = st.status === 'done' ? 'Выполнено' : (st.status === 'in_progress' ? 'В работе' : (st.status === 'not_needed' ? 'Не требуется' : 'Запланировано'));
+                  const dates = st.start ? (st.end && st.end !== st.start ? (fmtDate(st.start) + ' — ' + fmtDate(st.end)) : fmtDate(st.start)) : 'По графику';
+                  return (
+                    '<div class="mca-stage-row is-' + esc(st.status || 'planned') + '">' +
+                      '<div class="mca-stage-top"><b>' + esc(st.id) + '. ' + esc(st.name) + '</b><span class="mca-stage-tag">' + stTxt + '</span></div>' +
+                      '<div class="mca-stage-sub">📅 ' + esc(dates) + (st.note ? (' · ' + esc(st.note)) : '') + '</div>' +
+                    '</div>'
+                  );
+                }).join('') +
+              '</div>' +
+              buildMiniCalendarHtml(order) +
+            '</div>'
+          : '';
+
+        // 02 · Раскрытая спецификация (карточки без обрезки колонок) и история оплат
+        const itemsList = Array.isArray(order.items) ? order.items : [];
+        const paymentsList = Array.isArray(order.payments) ? order.payments : [];
+        const specDetailsHtml = uiState.specOpen
+          ? '<div class="mca-expand-body">' +
+              '<div class="mca-sub-heading">Состав спецификации (' + itemsList.length + ' поз. · ' + econ.totalM3.toFixed(3) + ' м³)</div>' +
+              '<div class="mca-spec-list">' +
+                (itemsList.length ? itemsList.map(function (it, idx) {
+                  const unit = it.unit || (it.isDelivery ? 'рейс' : 'м³');
+                  const vol = Number(it.vol) || 0;
+                  const price = Number(it.price) || 0;
+                  const rowSum = Math.round(vol * price);
+                  const qtyStr = (it.isDelivery || unit === 'рейс')
+                    ? (vol + ' рейс')
+                    : (unit === 'м³' ? (vol.toFixed(3) + ' м³') : (vol.toFixed(unit === 'пог. м' ? 2 : 0) + ' ' + unit));
+                  const pcsPart = Number(it.pcs) > 0 ? (Number(it.pcs) + ' шт. · ') : '';
+                  return (
+                    '<div class="mca-spec-item">' +
+                      '<div class="mca-spec-name">' + (idx + 1) + '. ' + esc(it.name) + '</div>' +
+                      '<div class="mca-spec-nums">' +
+                        '<span>' + esc(pcsPart + qtyStr) + ' × ' + esc(fmtRub(price)) + '</span>' +
+                        '<b>' + esc(fmtRub(rowSum)) + '</b>' +
+                      '</div>' +
+                    '</div>'
+                  );
+                }).join('') : '<div class="mca-empty-note">Спецификация формируется менеджером.</div>') +
+              '</div>' +
+              '<div class="mca-tax-box">' +
+                '<div><span>Материалы и услуги:</span><b>' + esc(fmtRub(econ.goodsSum)) + '</b></div>' +
+                (econ.deliverySum > 0 ? ('<div><span>Доставка (нал):</span><b>' + esc(fmtRub(econ.deliverySum)) + '</b></div>') : '') +
+                (econ.isCash
+                  ? '<div><span>Налогообложение:</span><b>Без НДС (нал)</b></div>'
+                  : '<div><span>В т.ч. НДС 5% (по материалу):</span><b class="is-copper">' + esc(fmtRub(econ.vat5)) + '</b></div>') +
+              '</div>' +
+              '<div class="mca-sub-heading" style="margin-top:8px;">Поступившие оплаты</div>' +
+              '<div class="mca-pay-list">' +
+                (paymentsList.length ? paymentsList.map(function (p) {
+                  return '<div class="mca-pay-row"><span><b>' + esc(p.date) + '</b> · ' + esc(p.desc) + '</span><b class="is-green">+' + esc(fmtRub(p.amount)) + '</b></div>';
+                }).join('') : '<div class="mca-empty-note">Ожидается поступление аванса.</div>') +
+              '</div>' +
+            '</div>'
+          : '';
+
+        // 03 · Фотоотчёты ОТК
+        const docsAll = Array.isArray(order.documents) ? order.documents : [];
+        const photoDocs = docsAll.filter(function (d) {
+          const k = typeof inferDocKind === 'function' ? inferDocKind(d) : (d.kind || '');
+          return k === 'photo';
         });
-
-        // 3. Помечаем строки редактирования этапов маршрутной карты (для менеджера/руководителя)
-        app.querySelectorAll('[data-stage-field="start"]').forEach(function (inp) {
-          const row = inp.closest('.rounded-2xl');
-          if (row) row.classList.add('ezm-stage-edit-row');
-          if (inp.parentElement) inp.parentElement.classList.add('ezm-stage-edit-controls');
-        });
-
-        // 4. Помечаем блок «Быстрые действия клиента» для ровной 2×2 сетки
-        const quickInvBtn = document.getElementById('btnClientOpenInvoice');
-        if (quickInvBtn && quickInvBtn.parentElement) {
-          quickInvBtn.parentElement.classList.add('ezm-client-quick-grid');
-        }
-
-        // 5. Помечаем блок KPI в карточке заказа («Сумма счёта» + «Оплачено»)
-        app.querySelectorAll('.rounded-2xl').forEach(function (box) {
-          const t = box.textContent || '';
-          if (t.includes('Сумма счёта') && t.length < 70 && box.parentElement) {
-            box.parentElement.classList.add('ezm-order-kpi-pair');
-          }
-        });
-
-        // 6. На телефоне делаем кнопку-переключатель для нижнего встроенного калькулятора (чтобы не дублировал 2 экрана прокрутки)
-        const inlineCalc = document.getElementById('ezmClientCostEstimator');
-        if (inlineCalc && !inlineCalc.dataset.ezmMobCollapseInit) {
-          inlineCalc.dataset.ezmMobCollapseInit = '1';
-          if (window.innerWidth <= 768) {
-            inlineCalc.classList.add('ezm-mob-calc-collapsed');
-            const toggleBar = document.createElement('button');
-            toggleBar.type = 'button';
-            toggleBar.className = 'ezm-mob-calc-expand-btn';
-            toggleBar.textContent = '🧮 Открыть калькулятор нового заказа и доставки ▼';
-            toggleBar.addEventListener('click', function () {
-              if (typeof window.ezmOpenPublicCalc === 'function') {
-                window.ezmOpenPublicCalc();
-              } else {
-                inlineCalc.classList.remove('ezm-mob-calc-collapsed');
-                toggleBar.remove();
+        const photoBlockHtml = photoDocs.length
+          ? photoDocs.map(function (d) {
+              const url = typeof sanitizeExternalUrl === 'function' ? sanitizeExternalUrl(d.url || '') : (d.url || '');
+              if (url) {
+                return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" class="mca-otk-link is-ready"><span>📸 ' + esc(d.title) + '</span><b>Открыть ↗</b></a>';
               }
-            });
-            inlineCalc.parentElement.insertBefore(toggleBar, inlineCalc);
-          }
-        }
+              return '<div class="mca-otk-link"><span>📸 ' + esc(d.title) + '</span><small>По готовности</small></div>';
+            }).join('')
+          : '<div class="mca-otk-link"><span>📸 Фото партии и замеры влагомера появятся до закрытия тента фуры</span></div>';
 
-        // 7. В карточках сотрудников (вкладка 6 «Доступы менеджеров») помечаем блоки полей для чистого мобильного вида
-        app.querySelectorAll('[data-staff-name]').forEach(function (inp) {
-          const card = inp.closest('.rounded-2xl');
-          if (card) card.classList.add('ezm-staff-member-card');
+        // 04 · Документы (сетка 2×2 без сжатых слов)
+        const otherDocs = docsAll.filter(function (d) {
+          const k = typeof inferDocKind === 'function' ? inferDocKind(d) : (d.kind || '');
+          return k !== 'photo';
+        });
+        const docChipsHtml = otherDocs.map(function (d, dIdx) {
+          const k = typeof inferDocKind === 'function' ? inferDocKind(d) : (d.kind || 'file');
+          const url = typeof sanitizeExternalUrl === 'function' ? sanitizeExternalUrl(d.url || '') : (d.url || '');
+          const ico = k === 'invoice' ? '🧾' : (k === 'spec' ? '📋' : (k === 'contract' ? '📝' : '📄'));
+          let shortName = String(d.title || 'Документ');
+          if (shortName.length > 26) {
+            if (k === 'invoice') shortName = 'Счёт на оплату PDF';
+            else if (k === 'spec') shortName = 'Спецификация № 1';
+            else if (shortName.toLowerCase().indexOf('договор') !== -1) shortName = 'Договор ' + (order.contract || '').replace(/Договор поставки\s*/i, '');
+            else shortName = shortName.slice(0, 24) + '…';
+          }
+          if (url) {
+            return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" class="mca-doc-chip is-link"><span>' + ico + ' ' + esc(shortName) + '</span><small>Открыть ↗</small></a>';
+          }
+          if (k === 'invoice') {
+            return '<button type="button" data-mca-action="invoice" class="mca-doc-chip"><span>' + ico + ' ' + esc(shortName) + '</span><small>PDF</small></button>';
+          }
+          if (k === 'spec') {
+            return '<button type="button" data-mca-action="toggle-spec" class="mca-doc-chip"><span>' + ico + ' ' + esc(shortName) + '</span><small>Состав</small></button>';
+          }
+          return '<div class="mca-doc-chip is-muted"><span>' + ico + ' ' + esc(shortName) + '</span><small>' + esc(d.type || 'ЭДО') + '</small></div>';
+        }).join('');
+
+        const freezeHtml = paid > 0
+          ? '<div class="mca-freeze is-locked">🔒 Цены зафиксированы на дату аванса (' + esc(fmtDate(order.startDate)) + ')</div>'
+          : '<div class="mca-freeze">⏳ Фиксация цены в момент внесения аванса (счёт действителен 3 банк. дн.)</div>';
+
+        const html =
+          '<div class="mca-shell">' +
+            '<header class="mca-top">' +
+              '<div class="mca-top-left">' +
+                '<svg viewBox="0 0 100 100" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">' +
+                  '<path d="M84 44 L50 12 L16 44 V86 H84 M16 56 H84" stroke="#C4713F" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>' +
+                '</svg>' +
+                '<div class="mca-top-titles">' +
+                  '<div class="mca-brand">ЕЗМДОМ <span>· Личный кабинет</span></div>' +
+                  '<div class="mca-client">' + esc(order.clientName) + ' · ' + esc(order.code) + '</div>' +
+                '</div>' +
+              '</div>' +
+              '<button type="button" data-mca-action="logout" class="mca-logout">Выйти</button>' +
+            '</header>' +
+
+            contractSwitcherHtml +
+
+            '<div class="mca-status-bar">' +
+              '<span>Этап ' + esc(activeStage.id) + ': ' + esc(shortStageLabel(activeStage)) + ' (' + progPct + '%)</span>' +
+              '<b>План: ' + esc(fmtDate(planReady)) + '</b>' +
+            '</div>' +
+
+            '<!-- 01 · ГРАФИК ПРОИЗВОДСТВА -->' +
+            '<section class="mca-card">' +
+              '<div class="mca-card-head">' +
+                '<h2><span>01</span>График производства</h2>' +
+                '<span class="mca-card-meta is-copper">' + esc(statusBadgeLabel) + '</span>' +
+              '</div>' +
+              '<div class="mca-stepper" style="grid-template-columns:repeat(' + Math.max(1, stagesReq.length) + ', minmax(0, 1fr));">' + stepperHtml + '</div>' +
+              '<button type="button" data-mca-action="toggle-sched" class="mca-expand-btn">' +
+                (uiState.scheduleOpen ? '▲ Свернуть маршрутную карту и календарь' : '📅 Подробнее: маршрутная карта и календарь ▾') +
+              '</button>' +
+              routeDetailsHtml +
+            '</section>' +
+
+            '<!-- 02 · ФИНАНСЫ И ОПЛАТЫ -->' +
+            '<section class="mca-card">' +
+              '<div class="mca-card-head">' +
+                '<h2><span>02</span>Финансы и оплаты</h2>' +
+                '<span class="mca-card-meta is-green">Оплачено ' + paidPct + '%</span>' +
+              '</div>' +
+              '<div class="mca-fin-rows">' +
+                '<div class="mca-fin-row"><span>Сумма заказа:</span><b>' + esc(fmtRub(econ.totalSum)) + '</b></div>' +
+                '<div class="mca-fin-row"><span>Внесено (аванс):</span><b class="is-green">' + esc(fmtRub(paid)) + '</b></div>' +
+                '<div class="mca-fin-row"><span>Остаток к доплате:</span><b class="is-copper">' + (debt > 0 ? esc(fmtRub(debt)) : 'Оплачено 100%') + '</b></div>' +
+              '</div>' +
+              freezeHtml +
+              '<div class="mca-btn-pair">' +
+                '<button type="button" data-mca-action="invoice" class="mca-btn">🧾 Скачать счёт (PDF)</button>' +
+                '<button type="button" data-mca-action="copy-req" class="mca-btn is-subtle">📋 Реквизиты</button>' +
+              '</div>' +
+              '<button type="button" data-mca-action="toggle-spec" class="mca-expand-btn">' +
+                (uiState.specOpen ? '▲ Свернуть спецификацию и оплаты' : ('📦 Состав (' + itemsList.length + ' поз., ' + econ.totalM3.toFixed(2) + ' м³) и история оплат ▾')) +
+              '</button>' +
+              specDetailsHtml +
+            '</section>' +
+
+            '<!-- 03 · ФОТООТЧЁТЫ ОТК -->' +
+            '<section class="mca-card">' +
+              '<div class="mca-card-head">' +
+                '<h2><span>03</span>Фотоотчёты ОТК</h2>' +
+                '<span class="mca-card-meta">12–14% · ±1 мм</span>' +
+              '</div>' +
+              photoBlockHtml +
+              '<div class="mca-otk-rule">Проверка влажности и геометрии до закрытия тента еврофуры. Подтверждение партии заказчиком — в течение 24 часов после публикации фото.</div>' +
+            '</section>' +
+
+            '<!-- 04 · ДОКУМЕНТЫ И СПЕЦИФИКАЦИЯ -->' +
+            '<section class="mca-card">' +
+              '<div class="mca-card-head">' +
+                '<h2><span>04</span>Документы и спецификация</h2>' +
+                '<span class="mca-card-meta">' + esc(order.contract || '') + '</span>' +
+              '</div>' +
+              '<div class="mca-docs-grid">' + docChipsHtml + '</div>' +
+              '<div class="mca-role-note">Сопровождение и фото ОТК ведутся через портал ЕЗМДОМ. Поставка, УПД / ЭСД ФГИС ЛК и расчёты — напрямую с производителем по договору.</div>' +
+            '</section>' +
+
+            '<!-- 05 · ПРАЙСЫ ПО НАПРАВЛЕНИЯМ И НОВАЯ ЗАЯВКА -->' +
+            '<section class="mca-card">' +
+              '<div class="mca-card-head">' +
+                '<h2><span>05</span>Прайсы и новая заявка</h2>' +
+                '<span class="mca-card-meta">3 направления</span>' +
+              '</div>' +
+              '<div class="mca-branches-list">' +
+                '<button type="button" data-mca-action="price-stairs-elem" class="mca-branch-btn is-flagship">' +
+                  '<div class="mca-branch-top">' +
+                    '<span class="mca-branch-title">🪜 Клееные лестничные элементы</span>' +
+                    '<span class="mca-branch-tag is-opt">−10% / −15%</span>' +
+                  '</div>' +
+                  '<div class="mca-branch-bottom">' +
+                    '<span class="mca-branch-sub">Ступени, тетива, подступенники, подоконники · бессучковая сосна сорт А</span>' +
+                    '<span class="mca-branch-arr">→</span>' +
+                  '</div>' +
+                '</button>' +
+                '<button type="button" data-mca-action="price-glued-beams" class="mca-branch-btn">' +
+                  '<div class="mca-branch-top">' +
+                    '<span class="mca-branch-title">🪵 Клееный брус и балки</span>' +
+                    '<span class="mca-branch-tag">до 13,5 м · EN 301</span>' +
+                  '</div>' +
+                  '<div class="mca-branch-bottom">' +
+                    '<span class="mca-branch-sub">Конструкционный клееный брус и балки · клей Akzo Nobel</span>' +
+                    '<span class="mca-branch-arr">→</span>' +
+                  '</div>' +
+                '</button>' +
+                '<button type="button" data-mca-action="price-timber" class="mca-branch-btn">' +
+                  '<div class="mca-branch-top">' +
+                    '<span class="mca-branch-title">🌲 Пиломатериалы (ИЖС)</span>' +
+                    '<span class="mca-branch-tag">Сушка Nardi</span>' +
+                  '</div>' +
+                  '<div class="mca-branch-bottom">' +
+                    '<span class="mca-branch-sub">Сухая строганная гладь, брусок, имитация бруса, вагонка, антисептик</span>' +
+                    '<span class="mca-branch-arr">→</span>' +
+                  '</div>' +
+                '</button>' +
+              '</div>' +
+              '<button type="button" data-mca-action="open-calc" class="mca-btn is-copper-full">' +
+                '<span>🧮 Калькулятор заявки и доставки еврофурой</span>' +
+                '<small>Расчёт шт. ↔ м³ / пог. м · учёт обратного плеча и мин. чека</small>' +
+              '</button>' +
+            '</section>' +
+
+            '<!-- БЫСТРАЯ СВЯЗЬ И ПАРТНЁР -->' +
+            '<footer class="mca-footer">' +
+              '<div class="mca-contact-row">' +
+                '<a href="tel:+79200699111" class="mca-c-btn">📞 Позвонить</a>' +
+                '<a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="mca-c-btn">💬 MAX</a>' +
+                '<a href="https://t.me/EZMDOM" target="_blank" rel="noopener noreferrer" class="mca-c-btn">✈ @EZMDOM</a>' +
+                '<button type="button" data-mca-action="guide" class="mca-c-btn">📘 Памятка</button>' +
+              '</div>' +
+              '<div class="mca-partner-line">Производственный партнёр: <b>ООО «ЦАРЬ-ДЕРЕВО»</b> · г. Шарья</div>' +
+            '</footer>' +
+          '</div>';
+
+        let host = existingApp;
+        if (!host) {
+          host = document.createElement('div');
+          host.id = 'ezmMobileClientApp';
+          document.body.appendChild(host);
+        }
+        host.innerHTML = html;
+
+        // Привязываем клики внутри мобильного ЛК покупателя
+        host.querySelectorAll('[data-mca-action]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const act = btn.getAttribute('data-mca-action');
+            if (act === 'logout') {
+              const nativeOut = document.getElementById('btnLogout');
+              if (nativeOut) nativeOut.click();
+            } else if (act === 'toggle-sched') {
+              uiState.scheduleOpen = !uiState.scheduleOpen;
+              renderMobileClientApp();
+            } else if (act === 'toggle-spec') {
+              uiState.specOpen = !uiState.specOpen;
+              renderMobileClientApp();
+            } else if (act === 'cal-prev') {
+              uiState.calMonth--;
+              if (uiState.calMonth < 0) { uiState.calMonth = 11; uiState.calYear--; }
+              renderMobileClientApp();
+            } else if (act === 'cal-next') {
+              uiState.calMonth++;
+              if (uiState.calMonth > 11) { uiState.calMonth = 0; uiState.calYear++; }
+              renderMobileClientApp();
+            } else if (act === 'invoice') {
+              if (typeof openDocPrint === 'function') openDocPrint('invoice');
+            } else if (act === 'copy-req') {
+              const reqText = [
+                'Получатель: ООО "ЦАРЬ-ДЕРЕВО"',
+                'ИНН 4407013949 / КПП 440701001 / ОГРН 1184401000332',
+                'Банк: ЦЕНТРАЛЬНО-ЧЕРНОЗЕМНЫЙ БАНК ПАО СБЕРБАНК',
+                'БИК: 042007681 | К/с: 30101810600000000681',
+                'Р/с: 40702810129000001118',
+                'Назначение: Оплата по счёту за пиломатериалы (заказ ' + (order.code || '') + ', договор ' + (order.contract || '') + '). В т.ч. НДС 5% (по материалу): ' + fmtRub(econ.vat5) + '.',
+                'Остаток к оплате: ' + fmtRub(debt)
+              ].join('\n');
+              copyTxt(reqText, '✓ Реквизиты и назначение платежа скопированы');
+            } else if (act === 'open-calc') {
+              if (typeof window.ezmOpenPublicCalc === 'function') window.ezmOpenPublicCalc();
+            } else if (act === 'price-stairs-elem') {
+              openPriceBranch('stairs', 'лестниц');
+            } else if (act === 'price-glued-beams') {
+              openPriceBranch('stairs', 'клееный брус');
+            } else if (act === 'price-timber') {
+              openPriceBranch('timber', '');
+            } else if (act === 'guide') {
+              const gm = document.getElementById('guideModal');
+              if (gm) gm.classList.remove('hidden');
+            }
+          });
+        });
+
+        host.querySelectorAll('[data-mca-switch-order]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const targetId = btn.getAttribute('data-mca-switch-order');
+            const chosen = contractOrders.find(function (o) { return String(o.id) === String(targetId); });
+            if (!chosen || String(chosen.id) === String(order.id)) return;
+            try {
+              state.clientOrder = chosen;
+              state.clientViewOrderId = chosen.id;
+              if (typeof saveClientSession === 'function') saveClientSession(chosen);
+              if (typeof syncCalendarToOrder === 'function') syncCalendarToOrder(state, chosen);
+              if (typeof renderApp === 'function') renderApp();
+            } catch (e) {}
+          });
         });
       }
 
-      function applyCabinetMobileFixes() {
-        if (busy || !document.body) return;
-        const app = document.getElementById('app');
-        if (!app) return;
+      /* Делегированный клик по кнопке калькулятора в шапке главной страницы */
+      document.addEventListener('click', function (e) {
+        const hit = e.target && e.target.closest ? e.target.closest('#ezmPublicCalcBtn') : null;
+        if (!hit) return;
+        e.preventDefault();
+        if (typeof window.ezmOpenPublicCalc === 'function') {
+          window.ezmOpenPublicCalc();
+        }
+      });
+
+      function syncAll() {
+        if (busy) return;
         busy = true;
         if (obs) obs.disconnect();
         try {
-          syncBodyCabinetClasses();
-          purgeLandingPromosInCabinets();
-          tagCabinetElementsForMobile(app);
-          renderMobileClientSummaryBar(app);
+          renderMobileClientApp();
         } catch (err) {
-          console.error('[ezm-v1148]', err);
+          console.error('[ezm-v1150]', err);
         } finally {
           busy = false;
           if (obs && document.body) obs.observe(document.body, { childList: true, subtree: true });
         }
       }
 
-      function scheduleApply(ms) {
+      function scheduleSync(ms) {
         clearTimeout(timer);
-        timer = setTimeout(applyCabinetMobileFixes, ms == null ? 60 : ms);
+        timer = setTimeout(syncAll, ms == null ? 60 : ms);
       }
 
       function boot() {
-        applyCabinetMobileFixes();
-        setTimeout(applyCabinetMobileFixes, 250);
-        setTimeout(applyCabinetMobileFixes, 700);
-        window.addEventListener('resize', function () { scheduleApply(120); });
+        syncAll();
+        setTimeout(syncAll, 250);
+        window.addEventListener('resize', function () { scheduleSync(120); });
         if (typeof MutationObserver !== 'undefined' && document.body) {
-          obs = new MutationObserver(function () { scheduleApply(70); });
+          obs = new MutationObserver(function () { scheduleSync(70); });
           obs.observe(document.body, { childList: true, subtree: true });
         }
       }
