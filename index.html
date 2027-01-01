@@ -4061,6 +4061,455 @@
   
 </style>
 <!-- EZM_STAFF_STEP1_CSS_END -->
+
+<!-- EZM_FIXES_V1_CSS_START -->
+<style id="ezm-fixes-v1-css">
+
+    /* =====================================================================
+       МОДУЛЬ EZM_FIXES_V1: КОНТРАСТ ДОСТАВКИ, #guideModal И ПАНЕЛЬ АНАЛИТИКИ
+       Защита от автоинверсии тёмной темы iOS Safari и Яндекс Браузера.
+       ===================================================================== */
+
+    /* 1. Контраст блока доставки и строки подсказки «мин. чек рейса 25 000 ₽» */
+    .ezm-deliv-card,
+    .ezm-deliv-card * {
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+    }
+    .ezm-deliv-card {
+      background-color: #FAF6EE !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    .ezm-deliv-formula,
+    [data-calc-deliv-formula] {
+      background-color: #FFFFFF !important;
+      border: 1px dashed #CBBBA4 !important;
+      color: #4A453F !important;
+      -webkit-text-fill-color: #4A453F !important;
+      opacity: 1 !important;
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+    }
+    .ezm-deliv-sec-lbl,
+    .ezm-deliv-field,
+    .ezm-deliv-field > span,
+    .ezm-deliv-rules,
+    .ezm-deliv-rules div {
+      color: #4A453F !important;
+      -webkit-text-fill-color: #4A453F !important;
+      opacity: 1 !important;
+    }
+    .ezm-deliv-rules b {
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    .ezm-deliv-min-pill {
+      background-color: #1F1D1A !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+    }
+    .ezm-deliv-mode-btn {
+      background-color: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    .ezm-deliv-mode-btn * {
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    .ezm-deliv-mode-btn.is-active {
+      background-color: #1F1D1A !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    .ezm-deliv-mode-btn.is-active * {
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    .ezm-ymaps-btn {
+      background-color: #1F1D1A !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+    }
+
+    /* 2. Защита #guideModal от тёмной темы Safari и Яндекс Браузера */
+    #guideModal,
+    #guideModal * {
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+    }
+    #guideModal .ezm-guide-dialog {
+      background-color: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      border-color: #E5DDD0 !important;
+    }
+    #guideModal .ezm-guide-eyebrow {
+      color: #9A4E2E !important;
+      -webkit-text-fill-color: #9A4E2E !important;
+    }
+    #guideModal .ezm-guide-title,
+    #guideModal .ezm-guide-card-h {
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    #guideModal .ezm-guide-card {
+      background-color: #FAF7F2 !important;
+      border-color: #E5DDD0 !important;
+    }
+    #guideModal .ezm-guide-card-p {
+      color: #4A453F !important;
+      -webkit-text-fill-color: #4A453F !important;
+    }
+    #guideModal .ezm-guide-close {
+      background-color: #F4EFE8 !important;
+      color: #4A453F !important;
+      -webkit-text-fill-color: #4A453F !important;
+    }
+
+    /* 3. Восстановленная панель аналитики руководителя (#ezmDirectorAnalyticsPanel) */
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"],
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] * {
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+      box-sizing: border-box !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      margin: 18px 0 6px !important;
+      border-radius: 22px !important;
+      border: 1.5px solid #DED3C3 !important;
+      background-color: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      box-shadow: 0 12px 28px rgba(24, 22, 20, 0.10) !important;
+      overflow: hidden !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-head {
+      background: linear-gradient(135deg, #181614 0%, #2B2521 62%, #6E341A 100%) !important;
+      background-color: #1F1B18 !important;
+      padding: 14px 16px !important;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 10px 12px !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-head-left {
+      min-width: 0 !important;
+      flex: 1 1 220px !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-badge {
+      display: inline-block !important;
+      padding: 3px 9px !important;
+      border-radius: 999px !important;
+      background-color: rgba(242, 190, 84, 0.20) !important;
+      border: 1px solid rgba(242, 190, 84, 0.50) !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.05em !important;
+      text-transform: uppercase !important;
+      line-height: 1.2 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-title {
+      margin-top: 5px !important;
+      font-size: 15px !important;
+      font-weight: 900 !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      line-height: 1.25 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-mini-sum {
+      margin-top: 3px !important;
+      font-size: 11px !important;
+      font-weight: 700 !important;
+      color: #E2D5C5 !important;
+      -webkit-text-fill-color: #E2D5C5 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-head-actions {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      gap: 7px !important;
+      flex-shrink: 0 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-hbtn {
+      appearance: none !important;
+      -webkit-appearance: none !important;
+      padding: 7px 12px !important;
+      border-radius: 10px !important;
+      background-color: #322C27 !important;
+      border: 1px solid rgba(255, 255, 255, 0.28) !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      line-height: 1.2 !important;
+      cursor: pointer !important;
+      white-space: nowrap !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-body {
+      padding: 15px 16px !important;
+      background-color: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 13px !important;
+      width: 100% !important;
+      min-width: 0 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpis {
+      display: grid !important;
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      gap: 10px !important;
+      width: 100% !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi {
+      background-color: #FAF7F2 !important;
+      border: 1px solid #E5DDD0 !important;
+      border-radius: 14px !important;
+      padding: 11px 12px !important;
+      min-width: 0 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi-lbl {
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      color: #5A544D !important;
+      -webkit-text-fill-color: #5A544D !important;
+      line-height: 1.25 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi-val {
+      margin-top: 3px !important;
+      font-size: 20px !important;
+      font-weight: 900 !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      font-variant-numeric: tabular-nums !important;
+      line-height: 1.2 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi-val small {
+      font-size: 12.5px !important;
+      font-weight: 700 !important;
+      color: #6B655E !important;
+      -webkit-text-fill-color: #6B655E !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi-sub {
+      margin-top: 2px !important;
+      font-size: 10.5px !important;
+      font-weight: 700 !important;
+      color: #7A3F26 !important;
+      -webkit-text-fill-color: #7A3F26 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-linkgen {
+      background-color: #FBF4E4 !important;
+      border: 1.5px solid #E2C278 !important;
+      border-radius: 16px !important;
+      padding: 12px 14px !important;
+      width: 100% !important;
+      min-width: 0 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-lg-title {
+      font-size: 11.5px !important;
+      font-weight: 900 !important;
+      color: #5A3E1B !important;
+      -webkit-text-fill-color: #5A3E1B !important;
+      margin-bottom: 8px !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-gen-row {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) auto !important;
+      gap: 8px !important;
+      align-items: center !important;
+      width: 100% !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-inp,
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-sel {
+      width: 100% !important;
+      min-width: 0 !important;
+      background-color: #FFFFFF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      border: 1.5px solid #D4B475 !important;
+      border-radius: 10px !important;
+      padding: 8px 10px !important;
+      font-size: 12px !important;
+      font-weight: 700 !important;
+      outline: none !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-copy-btn {
+      appearance: none !important;
+      -webkit-appearance: none !important;
+      border: none !important;
+      border-radius: 10px !important;
+      background-color: #181614 !important;
+      color: #FCE29C !important;
+      -webkit-text-fill-color: #FCE29C !important;
+      padding: 9px 13px !important;
+      font-size: 12px !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+      white-space: nowrap !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-preview-url {
+      margin-top: 7px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      color: #7A3F26 !important;
+      -webkit-text-fill-color: #7A3F26 !important;
+      word-break: break-all !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-tabs {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
+      width: 100% !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-tab {
+      appearance: none !important;
+      -webkit-appearance: none !important;
+      border: 1.5px solid #DDD2C1 !important;
+      background-color: #FAF7F2 !important;
+      color: #3A3530 !important;
+      -webkit-text-fill-color: #3A3530 !important;
+      border-radius: 10px !important;
+      padding: 7px 11px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      cursor: pointer !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-tab.is-active {
+      background-color: #181614 !important;
+      border-color: #181614 !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-tbl-wrap {
+      width: 100% !important;
+      max-width: 100% !important;
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch !important;
+      border: 1px solid #E5DDD0 !important;
+      border-radius: 14px !important;
+      background-color: #FFFFFF !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+      font-size: 11.5px !important;
+      background-color: #FFFFFF !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] th {
+      background-color: #F4EFE8 !important;
+      color: #5A544D !important;
+      -webkit-text-fill-color: #5A544D !important;
+      text-align: left !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      padding: 8px 10px !important;
+      white-space: nowrap !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] td {
+      padding: 8px 10px !important;
+      border-top: 1px solid #EFE9DF !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+      vertical-align: top !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-bar-row {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 4px !important;
+      padding: 8px 10px !important;
+      border-radius: 12px !important;
+      background-color: #FAF7F2 !important;
+      border: 1px solid #EBE3D5 !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-bar-top {
+      display: flex !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      font-size: 12px !important;
+      font-weight: 800 !important;
+      color: #1F1D1A !important;
+      -webkit-text-fill-color: #1F1D1A !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-bar-track {
+      width: 100% !important;
+      height: 8px !important;
+      border-radius: 999px !important;
+      background-color: #E8DFD1 !important;
+      overflow: hidden !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-bar-fill {
+      height: 100% !important;
+      border-radius: 999px !important;
+      background: linear-gradient(90deg, #9A4E2E 0%, #D9825B 100%) !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-ignore-row {
+      padding-top: 10px !important;
+      border-top: 1px solid #EFE9DF !important;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 8px 12px !important;
+      font-size: 11.5px !important;
+      color: #4A453F !important;
+      -webkit-text-fill-color: #4A453F !important;
+    }
+    #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-note-box {
+      border: 1.5px solid #E2C278 !important;
+      background-color: #FBF4E4 !important;
+      border-radius: 14px !important;
+      padding: 12px 14px !important;
+      font-size: 12px !important;
+      line-height: 1.45 !important;
+      color: #2E261C !important;
+      -webkit-text-fill-color: #2E261C !important;
+    }
+
+    @media (max-width: 768px) {
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] {
+        border-radius: 18px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-head {
+        padding: 12px 13px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-title {
+        font-size: 14px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-body {
+        padding: 12px 12px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-kpi-val {
+        font-size: 17px !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-gen-row {
+        grid-template-columns: 1fr !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-copy-btn {
+        width: 100% !important;
+      }
+      #ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"] .ezm-fx-tbl-wrap table {
+        min-width: 460px !important;
+      }
+    }
+  
+</style>
+<!-- EZM_FIXES_V1_CSS_END -->
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -4168,30 +4617,38 @@
 
   <!-- Модальное окно инструкции покупателя -->
   <div id="guideModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-    <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full p-6 border border-[#E5DDD0] max-h-[90vh] overflow-y-auto">
-      <div class="flex items-start justify-between mb-4">
+    <div class="ezm-guide-dialog bg-white rounded-3xl shadow-2xl max-w-2xl w-full p-5 sm:p-6 border border-[#E5DDD0] max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 mb-4">
         <div>
-          <div class="text-[11px] font-bold uppercase tracking-wider text-[#9A4E2E]">Памятка заказчика</div>
-          <h3 class="text-xl font-extrabold text-[#1F1D1A]">Инструкция по работе с порталом</h3>
+          <div class="ezm-guide-eyebrow text-[11px] font-bold uppercase tracking-wider text-[#9A4E2E]">Памятка заказчика</div>
+          <h3 class="ezm-guide-title text-xl font-extrabold text-[#1F1D1A]">Инструкция по работе с порталом</h3>
         </div>
-        <button id="guideCloseBtn" type="button" class="w-9 h-9 rounded-full bg-[#F4EFE8] hover:bg-[#E5DDD0] flex items-center justify-center text-[#5A544D] font-bold transition cursor-pointer">✕</button>
+        <button id="guideCloseBtn" type="button" class="ezm-guide-close w-9 h-9 rounded-full bg-[#F4EFE8] hover:bg-[#E5DDD0] flex items-center justify-center text-[#5A544D] font-bold transition cursor-pointer shrink-0" aria-label="Закрыть">✕</button>
       </div>
       <div class="space-y-3 text-sm text-[#3A3530]">
-        <div class="p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
-          <div class="font-bold text-[#1F1D1A] mb-1">1. Защищённый вход по ИНН и договору / коду заказа</div>
-          <p class="text-xs text-[#5A544D]">Для защиты от просмотра чужих заказов введите ИНН вашей организации (10 цифр) или ИП (12 цифр), а также номер договора или код заказа из счёта — и нажмите «Открыть мой договор».</p>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">1. Прайсы и калькулятор без входа</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">Актуальные прайс-листы (Нал / Безнал +7%) и калькулятор заявки доступны прямо на главной странице. Можно пересчитать штуки в м³, оценить загрузку еврофуры (до 45 м³) и прикинуть ориентировочную стоимость доставки от г. Шарья.</p>
         </div>
-        <div class="p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
-          <div class="font-bold text-[#1F1D1A] mb-1">2. Календарь готовности заказа</div>
-          <p class="text-xs text-[#5A544D]">Отслеживайте этапы производства: согласование спецификации, камерную сушку Nardi, строжку Weinig, ОТК и отгрузку еврофуры.</p>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">2. Защищённый вход в личный кабинет</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">Для доступа к заказу введите ИНН (10 цифр для ООО или 12 для ИП) и номер договора или код заказа (например, 25/08-26 или ЗК-2026-105), либо откройте персональную ссылку от менеджера. Если по одному договору оформлено несколько заказов, между ними можно переключаться внутри кабинета.</p>
         </div>
-        <div class="p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
-          <div class="font-bold text-[#1F1D1A] mb-1">3. Документы и спецификация</div>
-          <p class="text-xs text-[#5A544D]">Просматривайте состав партии, объёмы в м³, количество штук, сумму счёта и оплаченный аванс.</p>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">3. Фиксация цены, счета и НДС</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">Счёт действителен 3 банковских дня. После внесения аванса цены в заказе фиксируются и не зависят от ежедневного обновления общего прайса. При безналичном расчёте НДС 5% начисляется только на пиломатериалы; доставка рассчитывается отдельно.</p>
         </div>
-        <div class="p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
-          <div class="font-bold text-[#1F1D1A] mb-1">4. Прямая связь с менеджером</div>
-          <p class="text-xs text-[#5A544D]">Тел. / MAX / Telegram: <b>+7 (920) 069-91-11</b> (@EZMDOM) • Почта: <b>pro@evgenij-andronov.ru</b></p>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">4. График производства и фото ОТК</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">В кабинете видны этапы выполнения (камерная сушка Nardi, строжка Weinig с допуском ±1 мм) и расчётная дата готовности. Перед закрытием тента публикуются фотоотчёты партии и замеров влагомера (12–14%).</p>
+        </div>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">5. Отгрузка еврофурой и документы</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">Поставка выполняется еврофурой до 20 т (открываются бок, верх и зад) с оформлением УПД и ЭСД в ФГИС ЛК — заранее проверьте подъезд длинномера к месту выгрузки. Сопровождение, расчёты и фотоконтроль ОТК ведутся через портал ЕЗМДОМ, а поставка и оплата — напрямую производителю, указанному в договоре и счёте.</p>
+        </div>
+        <div class="ezm-guide-card p-3.5 rounded-2xl bg-[#FAF7F2] border border-[#E5DDD0]">
+          <div class="ezm-guide-card-h font-bold text-[#1F1D1A] mb-1">6. Прямая связь с менеджером</div>
+          <p class="ezm-guide-card-p text-xs text-[#5A544D] leading-relaxed">Тел.: +7 (920) 069-91-11 • MAX • Telegram: @EZMDOM • Почта: pro@evgenij-andronov.ru</p>
         </div>
       </div>
     </div>
@@ -5934,7 +6391,7 @@
               </button>
               <button id="openPriceStairsBtn" type="button" class="md:col-span-5 py-4 px-5 rounded-2xl bg-[#1F3A26] hover:bg-[#172C1D] text-[#F4E3B2] border border-[#A87E34]/60 text-base font-extrabold shadow-sm transition cursor-pointer flex flex-col items-center justify-center leading-tight">
                 <span>🪜 Клееные лестничные элементы · брус и балки</span>
-                <span class="text-xs font-medium text-[#E6D19C]/90 mt-1">Ступени, тетива, подступенники (сорт А, −10%/−15%) • клееный брус и балки до 13,5 м</span>
+                <span class="text-xs font-medium text-[#E6D19C]/90 mt-1">Ступени, тетива, подступенники (сорт А, опт. скидка –10% / –15%) • клееный брус и балки до 13,5 м</span>
                 <span id="landingStairsDateBadge" class="mt-2 px-2.5 py-0.5 rounded-full bg-black/30 border border-[#D99B52]/60 text-[11px] font-extrabold text-[#F8D27A]">📅 Актуален на ${escapeHtml(PRICE_LISTS.stairs.updatedAt || PRICE_ACTUAL_DATE)}</span>
               </button>
               <button id="openGuideBtn" type="button" class="md:col-span-2 py-3.5 px-4 rounded-2xl bg-white/85 hover:bg-white border border-[#D8CFC2] text-[#1F1D1A] text-sm font-bold transition cursor-pointer flex items-center justify-center text-center leading-tight">
@@ -12013,8 +12470,17 @@
       }
 
       function buildYandexRouteUrl(unloadPoint) {
-        const dest = String(unloadPoint || '').trim();
-        return 'https://yandex.ru/maps/?rtext=58.3688,45.5122~' + encodeURIComponent(dest) + '&rtt=auto';
+        const ORIGIN = '58.370353,45.545601';
+        const raw = String(unloadPoint || '').trim();
+        const m = raw.match(/(-?\d{1,2}\.\d{3,})\s*[,;\s]+\s*(-?\d{1,3}\.\d{3,})/);
+        if (m) {
+          const lat = parseFloat(m[1]);
+          const lon = parseFloat(m[2]);
+          if (isFinite(lat) && isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180) {
+            return 'https://yandex.ru/maps/?rtext=' + ORIGIN + '~' + lat + ',' + lon + '&rtt=auto';
+          }
+        }
+        return 'https://yandex.ru/maps/?rtext=' + ORIGIN + '~&rtt=auto';
       }
 
       function buildEstimateShareText(st, res) {
@@ -15451,7 +15917,7 @@
           stairsBtn.id = 'openPriceStairsBtn';
           stairsBtn.type = 'button';
           stairsBtn.className = 'ezm-price-stairs-grey';
-          stairsBtn.innerHTML = '<span>🪜 Клееные лестничные элементы · брус и балки</span><span style="font-size:11.5px;opacity:.88;font-weight:600;">Ступени, тетива, подступенники сорт А (−10%/−15%) • балки до 13,5 м</span>';
+          stairsBtn.innerHTML = '<span>🪜 Клееные лестничные элементы · брус и балки</span><span style="font-size:11.5px;opacity:.88;font-weight:600;">Ступени, тетива, подступенники (сорт А, опт. скидка –10% / –15%) • балки до 13,5 м</span>';
           stairsBtn.addEventListener('click', function () {
             if (typeof openPriceModal === 'function') openPriceModal('stairs');
           });
@@ -16411,5 +16877,465 @@
   
 </script>
 <!-- EZM_STAFF_STEP1_JS_END -->
+
+<!-- EZM_FIXES_V1_JS_START -->
+<script id="ezm-fixes-v1-js">
+
+    /* EZM_FIXES_V1_RUNTIME */
+    (function () {
+      if (window.__ezmFixesV1Init) return;
+      window.__ezmFixesV1Init = true;
+
+      const ORIGIN_COORDS = '58.370353,45.545601';
+      const IGNORE_KEY = 'ezm_v1129_ignore_self';
+      const COLLAPSE_KEY = 'ezm_director_an_collapsed_v1';
+
+      const anState = {
+        stats: null,
+        loading: false,
+        loadedOnce: false,
+        errorText: '',
+        tab: 'refs',
+        collapsed: (function () {
+          try {
+            const saved = sessionStorage.getItem(COLLAPSE_KEY);
+            if (saved === '1') return true;
+            if (saved === '0') return false;
+          } catch (e) {}
+          return window.innerWidth <= 768;
+        })(),
+        genName: '',
+        genTarget: 'home'
+      };
+
+      let busy = false;
+      let obs = null;
+      let timer = null;
+
+      function esc(v) {
+        return String(v == null ? '' : v)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function copySafe(text, onDone) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;';
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand('copy');
+          ta.remove();
+          if (ok) {
+            if (onDone) onDone();
+            return;
+          }
+        } catch (e) {}
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(function () {
+            if (onDone) onDone();
+          }).catch(function () {});
+        }
+      }
+
+      function checkIsDirectorStrict() {
+        try {
+          if (typeof isDirector === 'function' && isDirector() === true) return true;
+        } catch (e) {}
+        try {
+          if (
+            typeof state !== 'undefined' && state
+            && state.isAdmin === true
+            && state.currentUserObj
+            && state.currentUserObj.role === 'director'
+          ) {
+            return true;
+          }
+        } catch (e) {}
+        return false;
+      }
+
+      /* 1. Подстраховка текста кнопки прайса лестниц на главной */
+      function fixStairsButtonCopy() {
+        const btn = document.getElementById('openPriceStairsBtn');
+        if (!btn) return;
+        const walker = document.createTreeWalker(btn, NodeFilter.SHOW_TEXT, null);
+        let node;
+        while ((node = walker.nextNode())) {
+          const val = node.nodeValue || '';
+          if (val.indexOf('опт. скидка') !== -1) continue;
+          const next = val
+            .replace(/\(сорт\s*А,\s*[-–−]10%\s*\/\s*[-–−]15%\)/gi, '(сорт А, опт. скидка –10% / –15%)')
+            .replace(/сорт\s*А\s*\([-–−]10%\s*\/\s*[-–−]15%\)/gi, '(сорт А, опт. скидка –10% / –15%)');
+          if (next !== val) node.nodeValue = next;
+        }
+      }
+
+      /* 2. Точная генерация ссылки Яндекс.Карт по числовым координатам */
+      function makeExactYandexRouteUrl(unloadPoint) {
+        const raw = String(unloadPoint || '').trim();
+        const m = raw.match(/(-?\d{1,2}\.\d{3,})\s*[,;\s]+\s*(-?\d{1,3}\.\d{3,})/);
+        if (m) {
+          const lat = parseFloat(m[1]);
+          const lon = parseFloat(m[2]);
+          if (isFinite(lat) && isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180) {
+            return 'https://yandex.ru/maps/?rtext=' + ORIGIN_COORDS + '~' + lat + ',' + lon + '&rtt=auto';
+          }
+        }
+        return 'https://yandex.ru/maps/?rtext=' + ORIGIN_COORDS + '~&rtt=auto';
+      }
+
+      function fixYandexMapLinks() {
+        const links = document.querySelectorAll('[data-calc-ymaps]');
+        if (!links.length) return;
+        links.forEach(function (a) {
+          const card = a.closest('#ezmClientCalcModalCard, #ezmClientCostEstimator') || document;
+          const addrInp = card.querySelector('[data-deliv-addr]');
+          const val = addrInp
+            ? addrInp.value
+            : ((window.__ezmClientCalcState && window.__ezmClientCalcState.unloadPoint) || '');
+          const desired = makeExactYandexRouteUrl(val);
+          if (a.getAttribute('href') !== desired) {
+            a.setAttribute('href', desired);
+          }
+        });
+      }
+
+      /* Мгновенное обновление ссылки Яндекс.Карт при вводе координат/адреса и при клике */
+      document.addEventListener('input', function (e) {
+        if (e.target && e.target.matches && e.target.matches('[data-deliv-addr]')) {
+          setTimeout(fixYandexMapLinks, 0);
+        }
+      }, true);
+      document.addEventListener('click', function (e) {
+        const link = e.target && e.target.closest ? e.target.closest('[data-calc-ymaps]') : null;
+        if (link) fixYandexMapLinks();
+      }, true);
+
+      /* 3. Перехват siteStats из ответов staffLogin / staffBootstrap */
+      if (typeof window.fetch === 'function' && !window.__ezmFixesV1FetchHooked) {
+        window.__ezmFixesV1FetchHooked = true;
+        const prevFetch = window.fetch;
+        window.fetch = function (resource, init) {
+          const p = prevFetch.apply(this, arguments);
+          try {
+            const urlStr = typeof resource === 'string' ? resource : (resource && resource.url ? resource.url : '');
+            if (urlStr && urlStr.indexOf('script.google.com/macros/s/') !== -1) {
+              p.then(function (resp) {
+                if (!resp || !resp.ok || typeof resp.clone !== 'function') return;
+                resp.clone().json().then(function (data) {
+                  if (!data || !data.ok) return;
+                  if (data.siteStats) {
+                    anState.stats = data.siteStats;
+                    anState.loadedOnce = true;
+                    anState.errorText = '';
+                    scheduleSync(60);
+                  }
+                }).catch(function () {});
+              }).catch(function () {});
+            }
+          } catch (e) {}
+          return p;
+        };
+      }
+
+      function slugifyRef(raw) {
+        const map = {
+          а:'a', б:'b', в:'v', г:'g', д:'d', е:'e', ё:'e', ж:'zh', з:'z', и:'i', й:'y',
+          к:'k', л:'l', м:'m', н:'n', о:'o', п:'p', р:'r', с:'s', т:'t', у:'u', ф:'f',
+          х:'h', ц:'ts', ч:'ch', ш:'sh', щ:'sch', ъ:'', ы:'y', ь:'', э:'e', ю:'yu', я:'ya'
+        };
+        return String(raw || '').trim().toLowerCase().split('').map(function (ch) {
+          return map[ch] !== undefined ? map[ch] : ch;
+        }).join('').replace(/[^a-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
+      }
+
+      function buildOutreachUrl(nameRaw, target) {
+        const slug = slugifyRef(nameRaw) || 'klient';
+        const base = 'https://езмдом.рф/';
+        if (target === 'timber') return base + '?price=timber&ref=' + slug;
+        if (target === 'stairs') return base + '?price=stairs&ref=' + slug;
+        return base + '?ref=' + slug;
+      }
+
+      function isSelfIgnored() {
+        try { return localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) { return false; }
+      }
+
+      function fetchDirectorStatsNow() {
+        if (!checkIsDirectorStrict() || anState.loading) return;
+        if (typeof apiCall !== 'function') return;
+        anState.loading = true;
+        anState.errorText = '';
+        renderDirectorPanelBody();
+
+        apiCall('getSiteStats', {}).then(function (data) {
+          anState.loadedOnce = true;
+          if (data && data.ok && data.siteStats) {
+            anState.stats = data.siteStats;
+            anState.errorText = '';
+          } else if (data && data.error) {
+            anState.errorText = String(data.error);
+          }
+        }).catch(function () {
+          anState.loadedOnce = true;
+          anState.errorText = 'Не удалось загрузить статистику SiteStats с сервера.';
+        }).finally(function () {
+          anState.loading = false;
+          renderDirectorPanelBody();
+        });
+      }
+
+      function renderDirectorPanelBody() {
+        const panel = document.querySelector('#ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"]');
+        if (!panel) return;
+
+        const st = anState.stats;
+        const ignored = isSelfIgnored();
+        const genUrl = buildOutreachUrl(anState.genName, anState.genTarget);
+
+        const miniSummary = st
+          ? ('Сегодня: ' + Number(st.todayVisits || 0) + ' виз. · ' + Number(st.todayClicks || 0) + ' кликов · Всего: ' + Number(st.totalVisits || 0) + ' виз.')
+          : (anState.loading ? 'Загружаем данные из Google Таблицы SiteStats...' : 'Нажмите «Развернуть» или «Обновить» для просмотра статистики');
+
+        let bodyHtml = '';
+        if (!anState.collapsed) {
+          if (!st) {
+            const msg = anState.loading
+              ? '⏳ Загружаем статистику посещаемости и рассылок из листа <b>SiteStats</b>...'
+              : (anState.errorText
+                  ? ('⚠ ' + esc(anState.errorText))
+                  : 'Данные <b>SiteStats</b> ещё не получены. Нажмите кнопку <b>«↻ Обновить»</b> выше или убедитесь, что в Google Apps Script развёрнута версия с поддержкой <code>getSiteStats</code>.');
+            bodyHtml =
+              '<div class="ezm-fx-body">' +
+                '<div class="ezm-fx-note-box">' + msg + '</div>' +
+                '<div class="ezm-fx-ignore-row">' +
+                  '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;">' +
+                    '<input type="checkbox" data-fx-ignore="1"' + (ignored ? ' checked' : '') + ' style="width:16px;height:16px;accent-color:#9A4E2E;cursor:pointer;" />' +
+                    '<span>Не считать мои собственные заходы и клики с этого устройства</span>' +
+                  '</label>' +
+                  '<span>Источник: Google Таблица → <b>SiteStats</b></span>' +
+                '</div>' +
+              '</div>';
+          } else {
+            let tabHtml = '';
+            if (anState.tab === 'refs') {
+              const rows = Array.isArray(st.byRef) ? st.byRef : [];
+              tabHtml = rows.length
+                ? '<div class="ezm-fx-tbl-wrap"><table><thead><tr><th>Метка (?ref)</th><th>Визиты</th><th>Уник.</th><th>Клики</th><th>Что смотрели</th><th>Последний визит (МСК)</th></tr></thead><tbody>' +
+                  rows.map(function (r) {
+                    return '<tr><td><b>' + esc(r.ref) + '</b></td><td>' + Number(r.visits || 0) + '</td><td>' + Number(r.unique || 0) + '</td><td><b>' + Number(r.clicks || 0) + '</b></td><td>' + esc(r.topActions || '—') + '</td><td style="white-space:nowrap;">' + esc(r.lastTime || '—') + '</td></tr>';
+                  }).join('') +
+                  '</tbody></table></div>'
+                : '<div style="font-size:12px;color:#5A544D;">Пока нет переходов. Проверьте ссылку <b>https://езмдом.рф/?ref=test</b> и нажмите «Обновить».</div>';
+            } else if (anState.tab === 'events') {
+              const evs = Array.isArray(st.byEvent) ? st.byEvent : [];
+              const maxCnt = evs.length ? Math.max(1, Number(evs[0].count) || 1) : 1;
+              tabHtml = evs.length
+                ? '<div style="display:flex;flex-direction:column;gap:7px;">' + evs.map(function (ev) {
+                    const pct = Math.max(6, Math.round(((Number(ev.count) || 0) / maxCnt) * 100));
+                    return '<div class="ezm-fx-bar-row"><div class="ezm-fx-bar-top"><span>' + esc(ev.name) + '</span><span>' + Number(ev.count || 0) + '</span></div><div class="ezm-fx-bar-track"><div class="ezm-fx-bar-fill" style="width:' + pct + '%;"></div></div></div>';
+                  }).join('') + '</div>'
+                : '<div style="font-size:12px;color:#5A544D;">Пока нет зафиксированных кликов по прайсам и кнопкам.</div>';
+            } else {
+              const rec = Array.isArray(st.recent) ? st.recent : [];
+              tabHtml = rec.length
+                ? '<div class="ezm-fx-tbl-wrap"><table><thead><tr><th>Время (МСК)</th><th>Метка</th><th>Устр.</th><th>Событие</th><th>Детали</th></tr></thead><tbody>' +
+                  rec.map(function (item) {
+                    return '<tr><td style="white-space:nowrap;">' + esc(item.time) + '</td><td><b>' + esc(item.ref) + '</b></td><td>' + esc(item.device) + '</td><td><b>' + esc(item.event) + '</b></td><td>' + esc(item.details || item.source || '—') + '</td></tr>';
+                  }).join('') +
+                  '</tbody></table></div>'
+                : '<div style="font-size:12px;color:#5A544D;">Журнал событий пока пуст.</div>';
+            }
+
+            bodyHtml =
+              '<div class="ezm-fx-body">' +
+                '<div class="ezm-fx-kpis">' +
+                  '<div class="ezm-fx-kpi"><div class="ezm-fx-kpi-lbl">Заходы на сайт</div><div class="ezm-fx-kpi-val">' + Number(st.todayVisits || 0) + ' <small>/ ' + Number(st.totalVisits || 0) + '</small></div><div class="ezm-fx-kpi-sub">Сегодня (' + esc(st.mskToday || '') + ') / Всего</div></div>' +
+                  '<div class="ezm-fx-kpi"><div class="ezm-fx-kpi-lbl">Уникальные гости</div><div class="ezm-fx-kpi-val">' + Number(st.todayUnique || 0) + ' <small>/ ' + Number(st.uniqueVisitors || 0) + '</small></div><div class="ezm-fx-kpi-sub">Сегодня / Всего</div></div>' +
+                  '<div class="ezm-fx-kpi"><div class="ezm-fx-kpi-lbl">Клики (прайсы / кнопки)</div><div class="ezm-fx-kpi-val">' + Number(st.todayClicks || 0) + ' <small>/ ' + Number(st.totalClicks || 0) + '</small></div><div class="ezm-fx-kpi-sub">Сегодня / Всего</div></div>' +
+                  '<div class="ezm-fx-kpi"><div class="ezm-fx-kpi-lbl">Код ЕЗМДОМ / Контакты</div><div class="ezm-fx-kpi-val">' + Number(st.codewordCopies || 0) + ' <small>/ ' + Number(st.contactClicks || 0) + '</small></div><div class="ezm-fx-kpi-sub">Копий кода / Кликов связи</div></div>' +
+                '</div>' +
+
+                '<div class="ezm-fx-linkgen">' +
+                  '<div class="ezm-fx-lg-title">🔗 Генератор именных ссылок для рассылки (?ref=...)</div>' +
+                  '<div class="ezm-fx-gen-row">' +
+                    '<input type="text" class="ezm-fx-inp" data-fx-gen-name="1" placeholder="Кому / канал (напр.: СтройДом, TG_каркас)" value="' + esc(anState.genName) + '" />' +
+                    '<select class="ezm-fx-sel" data-fx-gen-target="1">' +
+                      '<option value="home"' + (anState.genTarget === 'home' ? ' selected' : '') + '>Главная страница</option>' +
+                      '<option value="timber"' + (anState.genTarget === 'timber' ? ' selected' : '') + '>Прайс: Пиломатериалы</option>' +
+                      '<option value="stairs"' + (anState.genTarget === 'stairs' ? ' selected' : '') + '>Прайс: Лестницы и клееные</option>' +
+                    '</select>' +
+                    '<button type="button" class="ezm-fx-copy-btn" data-fx-copy-gen="1">📋 Скопировать ссылку</button>' +
+                  '</div>' +
+                  '<div class="ezm-fx-preview-url" data-fx-gen-preview="1">' + esc(genUrl) + '</div>' +
+                '</div>' +
+
+                '<div class="ezm-fx-tabs">' +
+                  '<button type="button" class="ezm-fx-tab' + (anState.tab === 'refs' ? ' is-active' : '') + '" data-fx-tab="refs">По рассылкам (?ref)</button>' +
+                  '<button type="button" class="ezm-fx-tab' + (anState.tab === 'events' ? ' is-active' : '') + '" data-fx-tab="events">Кликабельность кнопок</button>' +
+                  '<button type="button" class="ezm-fx-tab' + (anState.tab === 'recent' ? ' is-active' : '') + '" data-fx-tab="recent">Последние 40 событий</button>' +
+                '</div>' +
+
+                tabHtml +
+
+                '<div class="ezm-fx-ignore-row">' +
+                  '<label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:700;">' +
+                    '<input type="checkbox" data-fx-ignore="1"' + (ignored ? ' checked' : '') + ' style="width:16px;height:16px;accent-color:#9A4E2E;cursor:pointer;" />' +
+                    '<span>Не считать мои собственные заходы и клики с этого устройства</span>' +
+                  '</label>' +
+                  '<span>Архив: Google Таблица → <b>SiteStats</b></span>' +
+                '</div>' +
+              '</div>';
+          }
+        }
+
+        panel.innerHTML =
+          '<div class="ezm-fx-head">' +
+            '<div class="ezm-fx-head-left">' +
+              '<span class="ezm-fx-badge">Только для руководителя • SiteStats</span>' +
+              '<div class="ezm-fx-title">📊 Аналитика посещаемости и рассылок (езмдом.рф)</div>' +
+              '<div class="ezm-fx-mini-sum">' + esc(miniSummary) + '</div>' +
+            '</div>' +
+            '<div class="ezm-fx-head-actions">' +
+              '<button type="button" class="ezm-fx-hbtn" data-fx-refresh="1">' + (anState.loading ? '⏳ Загрузка...' : '↻ Обновить') + '</button>' +
+              '<button type="button" class="ezm-fx-hbtn" data-fx-toggle="1">' + (anState.collapsed ? 'Развернуть ▼' : 'Свернуть ▲') + '</button>' +
+            '</div>' +
+          '</div>' +
+          bodyHtml;
+
+        const btnRef = panel.querySelector('[data-fx-refresh]');
+        if (btnRef) btnRef.addEventListener('click', fetchDirectorStatsNow);
+
+        const btnTog = panel.querySelector('[data-fx-toggle]');
+        if (btnTog) {
+          btnTog.addEventListener('click', function () {
+            anState.collapsed = !anState.collapsed;
+            try { sessionStorage.setItem(COLLAPSE_KEY, anState.collapsed ? '1' : '0'); } catch (e) {}
+            renderDirectorPanelBody();
+            if (!anState.collapsed && !anState.stats && !anState.loading) {
+              fetchDirectorStatsNow();
+            }
+          });
+        }
+
+        panel.querySelectorAll('[data-fx-tab]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            anState.tab = btn.getAttribute('data-fx-tab') || 'refs';
+            renderDirectorPanelBody();
+          });
+        });
+
+        const nameInp = panel.querySelector('[data-fx-gen-name]');
+        const targSel = panel.querySelector('[data-fx-gen-target]');
+        const prevEl = panel.querySelector('[data-fx-gen-preview]');
+        const copyBtn = panel.querySelector('[data-fx-copy-gen]');
+        const syncGen = function () {
+          if (nameInp) anState.genName = nameInp.value;
+          if (targSel) anState.genTarget = targSel.value;
+          if (prevEl) prevEl.textContent = buildOutreachUrl(anState.genName, anState.genTarget);
+        };
+        if (nameInp) nameInp.addEventListener('input', syncGen);
+        if (targSel) targSel.addEventListener('change', syncGen);
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            const url = buildOutreachUrl(anState.genName, anState.genTarget);
+            copySafe(url, function () {
+              copyBtn.textContent = '✓ Ссылка скопирована!';
+              setTimeout(function () { copyBtn.textContent = '📋 Скопировать ссылку'; }, 2200);
+            });
+          });
+        }
+
+        const ignChk = panel.querySelector('[data-fx-ignore]');
+        if (ignChk) {
+          ignChk.addEventListener('change', function () {
+            try {
+              if (ignChk.checked) localStorage.setItem(IGNORE_KEY, '1');
+              else localStorage.removeItem(IGNORE_KEY);
+            } catch (e) {}
+          });
+        }
+      }
+
+      /* 4. Монтирование панели аналитики строго в Кабинете руководителя */
+      function ensureDirectorAnalyticsPanel() {
+        const isDir = checkIsDirectorStrict();
+        const allPanels = Array.from(document.querySelectorAll('#ezmDirectorAnalyticsPanel'));
+
+        if (!isDir) {
+          allPanels.forEach(function (el) { el.remove(); });
+          anState.loadedOnce = false;
+          return;
+        }
+
+        /* Убираем старую незащищённую копию из v1129, если она смонтировалась на вкладке 5 */
+        allPanels.forEach(function (el) {
+          if (el.getAttribute('data-ezm-fixes-v1') !== '1') {
+            el.remove();
+          }
+        });
+
+        const mainEl = document.querySelector('#app main');
+        if (!mainEl) return;
+
+        let panel = mainEl.querySelector('#ezmDirectorAnalyticsPanel[data-ezm-fixes-v1="1"]');
+        if (!panel) {
+          panel = document.createElement('section');
+          panel.id = 'ezmDirectorAnalyticsPanel';
+          panel.setAttribute('data-ezm-fixes-v1', '1');
+          mainEl.appendChild(panel);
+          renderDirectorPanelBody();
+        }
+
+        /* Автоподгрузка SiteStats при первом входе руководителя */
+        if (!anState.stats && !anState.loadedOnce && !anState.loading) {
+          fetchDirectorStatsNow();
+        }
+      }
+
+      function syncAll() {
+        if (busy || !document.body) return;
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          fixStairsButtonCopy();
+          fixYandexMapLinks();
+          ensureDirectorAnalyticsPanel();
+        } catch (err) {
+          console.error('[ezm-fixes-v1]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) {
+            obs.observe(document.body, { childList: true, subtree: true });
+          }
+        }
+      }
+
+      function scheduleSync(ms) {
+        clearTimeout(timer);
+        timer = setTimeout(syncAll, ms == null ? 70 : ms);
+      }
+
+      function boot() {
+        syncAll();
+        setTimeout(syncAll, 220);
+        setTimeout(syncAll, 800);
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(function () { scheduleSync(80); });
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+      else boot();
+    })();
+  
+</script>
+<!-- EZM_FIXES_V1_JS_END -->
 </body>
 </html>
