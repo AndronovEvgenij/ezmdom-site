@@ -3405,6 +3405,662 @@
     }
   </style>
 <!-- EZM_V1157_HEAD_END -->
+
+<!-- EZM_STAFF_STEP1_CSS_START -->
+<style id="ezm-staff-mob-step1-css">
+
+    /* =====================================================================
+       МОДУЛЬ STEP 1 (v1.1): МОБИЛЬНАЯ ОПТИМИЗАЦИЯ СЛУЖЕБНОГО КАБИНЕТА
+       Работает строго при state.isAdmin === true (body.ezm-sm-active).
+       Защита от автоинверсии тёмной темы iOS Safari и Яндекс Браузера.
+       ===================================================================== */
+
+    /* --- 1. ОБЩИЕ КОНТРАСТНЫЕ ТОКЕНЫ СЛУЖЕБНОГО КАБИНЕТА (ПК + МОБ) --- */
+    body.ezm-sm-active #app,
+    body.ezm-sm-active #app header,
+    body.ezm-sm-active #app main {
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+    }
+
+    /* Гарантированный контраст пилюли статуса облака и кнопки обновления */
+    body.ezm-sm-active #cloudSyncBadge {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 4px !important;
+      white-space: nowrap !important;
+      font-weight: 800 !important;
+      border-radius: 999px !important;
+      opacity: 1 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="ok"] {
+      background-color: #14532D !important;
+      border: 1px solid #4ADE80 !important;
+      color: #ECFDF5 !important;
+      -webkit-text-fill-color: #ECFDF5 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="ok"] * {
+      color: #ECFDF5 !important;
+      -webkit-text-fill-color: #ECFDF5 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="saving"] {
+      background-color: #78350F !important;
+      border: 1px solid #FBBF24 !important;
+      color: #FEF3C7 !important;
+      -webkit-text-fill-color: #FEF3C7 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="saving"] * {
+      color: #FEF3C7 !important;
+      -webkit-text-fill-color: #FEF3C7 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="error"] {
+      background-color: #7F1D1D !important;
+      border: 1px solid #F87171 !important;
+      color: #FEE2E2 !important;
+      -webkit-text-fill-color: #FEE2E2 !important;
+    }
+    body.ezm-sm-active #cloudSyncBadge[data-sm-sync="error"] * {
+      color: #FEE2E2 !important;
+      -webkit-text-fill-color: #FEE2E2 !important;
+    }
+    body.ezm-sm-active #btnRefreshCloud,
+    body.ezm-sm-active #btnLogout {
+      background-color: #2C2926 !important;
+      border: 1px solid rgba(255, 255, 255, 0.24) !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      white-space: nowrap !important;
+      opacity: 1 !important;
+    }
+    body.ezm-sm-active #btnRefreshCloud *,
+    body.ezm-sm-active #btnLogout * {
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+
+    /* Гарантированный контраст карточек документов (убираем белый текст на светлом фоне и дубли) */
+    body.ezm-sm-active .ezm-sm-doc-dup-hidden,
+    body.ezm-sm-active .ezm-sm-empty-wrap {
+      display: none !important;
+    }
+    body.ezm-sm-active .ezm-sm-doc-primary-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 5px !important;
+      padding: 7px 12px !important;
+      border-radius: 10px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      line-height: 1.2 !important;
+      text-decoration: none !important;
+      white-space: nowrap !important;
+      cursor: pointer !important;
+      border: 1px solid transparent !important;
+      background-color: #9A4E2E !important;
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+      opacity: 1 !important;
+    }
+    body.ezm-sm-active .ezm-sm-doc-primary-btn.is-tone-dark {
+      background-color: #1F1D1A !important;
+      border-color: #3F3B36 !important;
+    }
+    body.ezm-sm-active .ezm-sm-doc-primary-btn.is-tone-emerald {
+      background-color: #166534 !important;
+      border-color: #22C55E !important;
+    }
+    body.ezm-sm-active .ezm-sm-doc-primary-btn * {
+      color: #FFFFFF !important;
+      -webkit-text-fill-color: #FFFFFF !important;
+    }
+    body.ezm-sm-active .ezm-sm-doc-status-pill {
+      display: inline-flex !important;
+      align-items: center !important;
+      padding: 6px 10px !important;
+      border-radius: 10px !important;
+      background-color: #FFFFFF !important;
+      border: 1px solid #D8CFC2 !important;
+      color: #5A544D !important;
+      -webkit-text-fill-color: #5A544D !important;
+      font-size: 11px !important;
+      font-weight: 800 !important;
+      line-height: 1.2 !important;
+      white-space: nowrap !important;
+    }
+
+    /* --- 2. ТОЛЬКО ДЕСКТОП (>= 769px): ПОЛНОЕ СОХРАНЕНИЕ ОРИГИНАЛЬНОЙ СЕТКИ --- */
+    @media (min-width: 769px) {
+      #ezmStaffMobOrderBar,
+      .ezm-sm-tab-short,
+      .ezm-sm-short-txt,
+      .ezm-sm-doc-link-toggle {
+        display: none !important;
+      }
+      .ezm-sm-tab-full,
+      .ezm-sm-full-txt {
+        display: inline !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-url-row {
+        display: flex !important;
+      }
+    }
+
+    /* --- 3. ТОЛЬКО МОБИЛЬНЫЕ УСТРОЙСТВА (<= 768px) --- */
+    @media (max-width: 768px) {
+      /* 3.1. Строгий контроль ширины вьюпорта (375–390px) и нулевой overflow-x */
+      html,
+      body.ezm-sm-active {
+        width: 100% !important;
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+        overflow-x: clip !important;
+      }
+      body.ezm-sm-active #app {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: clip !important;
+      }
+      body.ezm-sm-active #app main {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 12px 12px 28px !important;
+        box-sizing: border-box !important;
+        overflow-x: clip !important;
+      }
+      body.ezm-sm-active #app main > *,
+      body.ezm-sm-active #app main .grid:not(.ezm-v1138-gcal-days):not(.ezm-v1138-gcal-weekdays),
+      body.ezm-sm-active #app main .grid:not(.ezm-v1138-gcal-days):not(.ezm-v1138-gcal-weekdays) > *,
+      body.ezm-sm-active #app main .flex,
+      body.ezm-sm-active #app main .flex > *,
+      body.ezm-sm-active #app main section,
+      body.ezm-sm-active #app main .rounded-3xl,
+      body.ezm-sm-active #app main .rounded-2xl {
+        min-width: 0 !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      body.ezm-sm-active #app main .rounded-3xl {
+        padding: 14px 12px !important;
+        border-radius: 20px !important;
+      }
+      body.ezm-sm-active #app main h1,
+      body.ezm-sm-active #app main h2,
+      body.ezm-sm-active #app main h3,
+      body.ezm-sm-active #app main p,
+      body.ezm-sm-active #app main div {
+        overflow-wrap: break-word !important;
+      }
+      /* 3-колоночная сетка калькулятора сроков на телефоне не должна распирать экран */
+      body.ezm-sm-active #app main .grid.grid-cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+      }
+      body.ezm-sm-active #app main .grid.grid-cols-3 > :first-child {
+        grid-column: 1 / -1 !important;
+      }
+
+      /* Защита календарной сетки заказа от выхода за 375px (без сжатия общей сетки цеха на вкладке 5) */
+      body.ezm-sm-active #app main .grid.grid-cols-7:not(.ezm-v1138-gcal-days):not(.ezm-v1138-gcal-weekdays) {
+        grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+        gap: 3px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      body.ezm-sm-active #app main .grid.grid-cols-7:not(.ezm-v1138-gcal-days):not(.ezm-v1138-gcal-weekdays) > * {
+        min-width: 0 !important;
+        padding: 3px 2px !important;
+        overflow: hidden !important;
+      }
+
+      /* 3.2. Компактная 2-строчная шапка рабочего кабинета + свайп-вкладки */
+      body.ezm-sm-active #app header.ezm-sm-header {
+        background-color: #181614 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+        padding: 10px 12px 10px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-row1 {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 6px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+      /* Скрываем плашку производственного партнёра и лишние бейджи в шапке служебного ЛК на мобильном */
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-partner-badge,
+      body.ezm-sm-active #app header.ezm-sm-header a[href*="tsarderevo.com"],
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-hide-mob {
+        display: none !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger {
+        background: transparent !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        gap: 7px !important;
+        flex-shrink: 1 !important;
+        min-width: 0 !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger svg,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger img {
+        width: 26px !important;
+        height: 26px !important;
+        min-width: 26px !important;
+        max-width: 26px !important;
+        min-height: 26px !important;
+        max-height: 26px !important;
+        flex-shrink: 0 !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger .ezm-mh-word,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger > div > div:first-child {
+        font-size: 13.5px !important;
+        font-weight: 900 !important;
+        letter-spacing: 0.04em !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+        line-height: 1.1 !important;
+        white-space: nowrap !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger .ezm-mh-slogan,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger .ezm-mh-sub,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger .ezm-mh-portal-note,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger > div > div:nth-child(2) {
+        display: none !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-actions-wrap {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        gap: 5px !important;
+        flex-shrink: 0 !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #cloudSyncBadge {
+        padding: 4px 7px !important;
+        font-size: 10.5px !important;
+        font-weight: 800 !important;
+        line-height: 1.15 !important;
+        border-radius: 999px !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #btnRefreshCloud {
+        padding: 5px 9px !important;
+        font-size: 12px !important;
+        font-weight: 900 !important;
+        line-height: 1.15 !important;
+        border-radius: 999px !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #btnLogout {
+        padding: 5px 9px !important;
+        font-size: 10.5px !important;
+        font-weight: 800 !important;
+        line-height: 1.15 !important;
+        border-radius: 999px !important;
+      }
+      body.ezm-sm-active .ezm-sm-full-txt {
+        display: none !important;
+      }
+      body.ezm-sm-active .ezm-sm-short-txt {
+        display: inline !important;
+      }
+
+      /* Строка 2: компактная плашка текущего заказа с раскрытием выбора договора/заказа */
+      body.ezm-sm-active #ezmStaffMobOrderBar {
+        appearance: none !important;
+        -webkit-appearance: none !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 8px !important;
+        width: 100% !important;
+        margin-top: 8px !important;
+        padding: 9px 11px !important;
+        border-radius: 13px !important;
+        background-color: #25221F !important;
+        border: 1px solid rgba(217, 130, 91, 0.55) !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+        text-align: left !important;
+        cursor: pointer !important;
+        box-sizing: border-box !important;
+      }
+      body.ezm-sm-active #ezmStaffMobOrderBar .ezm-sm-ob-main {
+        min-width: 0 !important;
+        flex: 1 1 auto !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        overflow: hidden !important;
+      }
+      body.ezm-sm-active #ezmStaffMobOrderBar .ezm-sm-ob-title {
+        font-size: 12.5px !important;
+        font-weight: 800 !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+      }
+      body.ezm-sm-active #ezmStaffMobOrderBar .ezm-sm-ob-code {
+        flex-shrink: 0 !important;
+        padding: 2px 7px !important;
+        border-radius: 7px !important;
+        background-color: #9A4E2E !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+        font-size: 10.5px !important;
+        font-weight: 800 !important;
+        white-space: nowrap !important;
+      }
+      body.ezm-sm-active #ezmStaffMobOrderBar .ezm-sm-ob-chev {
+        flex-shrink: 0 !important;
+        font-size: 11px !important;
+        font-weight: 800 !important;
+        color: #F2BE54 !important;
+        -webkit-text-fill-color: #F2BE54 !important;
+        white-space: nowrap !important;
+      }
+
+      /* Вторая зона шапки: скрываемый выбор заказа + свайп-вкладки */
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-row2-host {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        margin-top: 8px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+
+      /* Панель выбора «Договор → Заказ» скрыта по умолчанию, открывается по клику на строку 2 */
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-picker-drawer,
+      body.ezm-sm-active #app header.ezm-sm-header:not(.is-picker-open) #ezmStaffHierarchyBar {
+        display: none !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-picker-drawer {
+        order: 1 !important;
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header.is-picker-open .ezm-sm-picker-drawer {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header.is-picker-open > .ezm-sm-picker-drawer {
+        margin-top: 8px !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header.is-picker-open #ezmStaffHierarchyBar {
+        display: flex !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #ezmStaffHierarchyBar {
+        padding: 10px !important;
+        gap: 8px !important;
+        border-radius: 14px !important;
+      }
+
+      /* Горизонтально прокручиваемые вкладки разделов с градиентным индикатором */
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-tabs-wrap {
+        position: relative !important;
+        order: 2 !important;
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-tabs-wrap::after {
+        content: '' !important;
+        position: absolute !important;
+        top: 0 !important;
+        right: 0 !important;
+        bottom: 2px !important;
+        width: 26px !important;
+        pointer-events: none !important;
+        background: linear-gradient(90deg, rgba(24, 22, 20, 0) 0%, #181614 95%) !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-tabs-scroller {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 6px !important;
+        width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        scroll-snap-type: x proximity !important;
+        padding: 1px 24px 3px 0 !important;
+        scrollbar-width: none !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-tabs-scroller::-webkit-scrollbar {
+        display: none !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header .ezm-sm-tabs-scroller > button[data-tab] {
+        flex: 0 0 auto !important;
+        scroll-snap-align: start !important;
+        white-space: nowrap !important;
+        padding: 7px 12px !important;
+        border-radius: 999px !important;
+        font-size: 12px !important;
+        font-weight: 800 !important;
+        line-height: 1.2 !important;
+      }
+      body.ezm-sm-active .ezm-sm-tab-full {
+        display: none !important;
+      }
+      body.ezm-sm-active .ezm-sm-tab-short {
+        display: inline !important;
+      }
+
+      /* 3.3. Карточка заказа на мобильном: 2 равные KPI-плитки (1fr 1fr) */
+      body.ezm-sm-active .ezm-sm-order-card {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+        background-color: #FFFFFF !important;
+        color: #1F1D1A !important;
+      }
+      body.ezm-sm-active .ezm-sm-order-card h1 {
+        font-size: 18px !important;
+        line-height: 1.25 !important;
+        color: #1F1D1A !important;
+        -webkit-text-fill-color: #1F1D1A !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        width: 100% !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid > div {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 10px 11px !important;
+        border-radius: 14px !important;
+        text-align: left !important;
+        box-sizing: border-box !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid > div:first-child {
+        background-color: #FAF7F2 !important;
+        border: 1px solid #DFD3C1 !important;
+        color: #1F1D1A !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid > div:first-child * {
+        color: #1F1D1A !important;
+        -webkit-text-fill-color: #1F1D1A !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid > div:last-child {
+        background-color: #ECFDF5 !important;
+        border: 1px solid #86EFAC !important;
+        color: #166534 !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid > div:last-child * {
+        color: #166534 !important;
+        -webkit-text-fill-color: #166534 !important;
+      }
+      body.ezm-sm-active .ezm-sm-kpi-grid .text-xl {
+        font-size: 16px !important;
+        line-height: 1.2 !important;
+        margin-top: 2px !important;
+      }
+
+      /* 3.4. Карточки «Документы договора и фото ОТК» — строго вертикально, без сжатия */
+      body.ezm-sm-active .ezm-sm-doc-card {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        padding: 12px !important;
+        border-radius: 16px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        background-color: #FAF7F2 !important;
+        border: 1px solid #E2D5C1 !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-card.is-photo-ready {
+        background-color: #ECFDF5 !important;
+        border-color: #86EFAC !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-card.is-photo-empty {
+        background-color: #FBF4E4 !important;
+        border-color: #E2C278 !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-top {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: flex-start !important;
+        justify-content: space-between !important;
+        gap: 8px !important;
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-head-left {
+        display: flex !important;
+        align-items: flex-start !important;
+        gap: 8px !important;
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        width: 100% !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-head-left > div {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        width: 100% !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-head-left .font-bold {
+        font-size: 13px !important;
+        line-height: 1.35 !important;
+        color: #1F1D1A !important;
+        -webkit-text-fill-color: #1F1D1A !important;
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: break-word !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-head-left .text-\[10px\] {
+        font-size: 11px !important;
+        color: #5A544D !important;
+        -webkit-text-fill-color: #5A544D !important;
+        margin-top: 2px !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-del {
+        flex: 0 0 28px !important;
+        width: 28px !important;
+        height: 28px !important;
+        border-radius: 8px !important;
+        background-color: #FFFFFF !important;
+        border: 1px solid #FECACA !important;
+        color: #DC2626 !important;
+        -webkit-text-fill-color: #DC2626 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        font-size: 12px !important;
+        font-weight: 800 !important;
+        cursor: pointer !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-actions {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 6px !important;
+        width: 100% !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-link-toggle {
+        appearance: none !important;
+        -webkit-appearance: none !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        padding: 7px 11px !important;
+        border-radius: 10px !important;
+        background-color: #FFFFFF !important;
+        border: 1px solid #CBBBA4 !important;
+        color: #1F1D1A !important;
+        -webkit-text-fill-color: #1F1D1A !important;
+        font-size: 11.5px !important;
+        font-weight: 800 !important;
+        line-height: 1.2 !important;
+        cursor: pointer !important;
+        white-space: nowrap !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-link-toggle.is-otk-cta {
+        background-color: #166534 !important;
+        border-color: #22C55E !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-url-row {
+        display: none !important;
+        align-items: center !important;
+        gap: 6px !important;
+        width: 100% !important;
+        padding-top: 2px !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-card.is-url-open .ezm-sm-doc-url-row {
+        display: flex !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-url-row input {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        background-color: #FFFFFF !important;
+        color: #1F1D1A !important;
+        -webkit-text-fill-color: #1F1D1A !important;
+        border: 1px solid #CBBBA4 !important;
+        border-radius: 9px !important;
+        padding: 7px 9px !important;
+        font-size: 12px !important;
+      }
+      body.ezm-sm-active .ezm-sm-doc-url-row button {
+        flex: 0 0 auto !important;
+        background-color: #1F1D1A !important;
+        color: #FFFFFF !important;
+        -webkit-text-fill-color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 9px !important;
+        padding: 7px 11px !important;
+        font-size: 11.5px !important;
+        font-weight: 800 !important;
+      }
+    }
+
+    /* Ультра-компактная подстройка для iPhone SE / 360px */
+    @media (max-width: 374px) {
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger .ezm-mh-word,
+      body.ezm-sm-active #app header.ezm-sm-header #brandLogoTrigger > div > div:first-child {
+        font-size: 12px !important;
+      }
+      body.ezm-sm-active #app header.ezm-sm-header #cloudSyncBadge,
+      body.ezm-sm-active #app header.ezm-sm-header #btnRefreshCloud,
+      body.ezm-sm-active #app header.ezm-sm-header #btnLogout {
+        padding: 4px 6px !important;
+        font-size: 9.5px !important;
+      }
+    }
+  
+</style>
+<!-- EZM_STAFF_STEP1_CSS_END -->
 </head>
 <body class="antialiased">
   <!-- Слой лёгкого новогоднего снега (не мешает кликам) -->
@@ -15331,5 +15987,429 @@
     /* EZM_V1157_RUNTIME_END */
   
 </script>
+
+<!-- EZM_STAFF_STEP1_JS_START -->
+<script id="ezm-staff-mob-step1-js">
+
+    /* EZM_STAFF_STEP1_RUNTIME */
+    (function () {
+      if (window.__ezmStaffStep1Init) return;
+      window.__ezmStaffStep1Init = true;
+
+      const SHORT_TAB_MAP = {
+        calendar: 'Этапы',
+        spec: 'Счёт/Спец.',
+        earn: 'Заработок',
+        money: 'Деньги',
+        schedule: 'График',
+        access: 'Доступы'
+      };
+
+      let pickerOpen = false;
+      let lastCenteredKey = '';
+      const openDocUrlIndices = new Set();
+      let busy = false;
+      let obs = null;
+      let timer = null;
+
+      function escStr(v) {
+        return String(v == null ? '' : v)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function isStaffActive() {
+        return Boolean(typeof state !== 'undefined' && state && state.isAdmin);
+      }
+
+      function getCurrentStaffOrder() {
+        try {
+          if (typeof getActiveOrder === 'function') return getActiveOrder();
+        } catch (e) {}
+        return null;
+      }
+
+      /* 1. Компактная 2-строчная шапка + свайп-вкладки */
+      function enhanceStaffHeader(app) {
+        const hdr = app.querySelector('header');
+        if (!hdr) return;
+        hdr.classList.add('ezm-sm-header');
+        hdr.classList.toggle('is-picker-open', pickerOpen);
+
+        /* Строка 1: логотип + правые кнопки */
+        const row1 = hdr.firstElementChild;
+        if (row1 && row1.tagName === 'DIV') {
+          row1.classList.add('ezm-sm-row1');
+          const actionsWrap = hdr.querySelector('#btnLogout') ? hdr.querySelector('#btnLogout').parentElement : null;
+          if (actionsWrap) {
+            actionsWrap.classList.add('ezm-sm-actions-wrap');
+            Array.from(actionsWrap.children).forEach(function (el) {
+              if (el.id === 'cloudSyncBadge' || el.id === 'btnRefreshCloud' || el.id === 'btnLogout') {
+                el.classList.remove('ezm-sm-hide-mob');
+              } else {
+                el.classList.add('ezm-sm-hide-mob');
+              }
+            });
+          }
+        }
+
+        /* Явное состояние для бейджа облака и компактные подписи для <= 768px */
+        const syncBadge = hdr.querySelector('#cloudSyncBadge');
+        if (syncBadge) {
+          const stText = (syncBadge.textContent || '').toLowerCase();
+          const stVal = (typeof state !== 'undefined' && state && state.syncStatus) ? state.syncStatus : '';
+          let syncKey = 'ok';
+          if (stVal === 'saving' || stText.indexOf('сохран') !== -1 || stText.indexOf('⏳') !== -1) {
+            syncKey = 'saving';
+          } else if (stVal === 'error' || stText.indexOf('ошиб') !== -1 || stText.indexOf('⚠') !== -1) {
+            syncKey = 'error';
+          }
+          syncBadge.setAttribute('data-sm-sync', syncKey);
+          if (!syncBadge.querySelector('.ezm-sm-short-txt') || syncBadge.dataset.smSyncRendered !== syncKey) {
+            const fullMap = { ok: '☁ Облако: ОК', saving: '⏳ Сохранение...', error: '⚠ Ошибка связи' };
+            const shortMap = { ok: '☁ ОК', saving: '⏳', error: '⚠' };
+            syncBadge.dataset.smSyncRendered = syncKey;
+            syncBadge.innerHTML =
+              '<span class="ezm-sm-full-txt">' + escStr(fullMap[syncKey]) + '</span>' +
+              '<span class="ezm-sm-short-txt">' + escStr(shortMap[syncKey]) + '</span>';
+          }
+        }
+
+        /* Сокращаем кнопку «Обновить» до «↻» на мобильном, сохраняя полный текст на ПК */
+        const refreshBtn = hdr.querySelector('#btnRefreshCloud');
+        if (refreshBtn && !refreshBtn.querySelector('.ezm-sm-short-txt')) {
+          const fullRefreshTxt = (refreshBtn.textContent || '').trim() || '🔄 Обновить';
+          refreshBtn.setAttribute('aria-label', 'Обновить данные из облака');
+          refreshBtn.innerHTML =
+            '<span class="ezm-sm-full-txt">' + escStr(fullRefreshTxt) + '</span>' +
+            '<span class="ezm-sm-short-txt">↻</span>';
+        }
+
+        /* Строка 2: компактная плашка активного заказа с раскрытием выбора договора/заказа */
+        const ord = getCurrentStaffOrder();
+        const ordName = ord ? (ord.clientName || 'Заказ') : 'Выбор заказа';
+        const ordCode = ord ? (ord.code || '') : '';
+        let barBtn = hdr.querySelector('#ezmStaffMobOrderBar');
+        if (!barBtn && row1) {
+          barBtn = document.createElement('button');
+          barBtn.id = 'ezmStaffMobOrderBar';
+          barBtn.type = 'button';
+          barBtn.addEventListener('click', function () {
+            pickerOpen = !pickerOpen;
+            hdr.classList.toggle('is-picker-open', pickerOpen);
+            const chev = barBtn.querySelector('.ezm-sm-ob-chev');
+            if (chev) chev.textContent = pickerOpen ? 'Свернуть ▴' : 'Выбрать ▾';
+          });
+          row1.insertAdjacentElement('afterend', barBtn);
+        }
+        if (barBtn) {
+          const sig = ordName + '|' + ordCode + '|' + (pickerOpen ? '1' : '0');
+          if (barBtn.dataset.smSig !== sig) {
+            barBtn.dataset.smSig = sig;
+            barBtn.innerHTML =
+              '<span class="ezm-sm-ob-main">' +
+                '<span class="ezm-sm-ob-title">' + escStr(ordName) + '</span>' +
+                (ordCode ? '<span class="ezm-sm-ob-code">' + escStr(ordCode) + '</span>' : '') +
+              '</span>' +
+              '<span class="ezm-sm-ob-chev">' + (pickerOpen ? 'Свернуть ▴' : 'Выбрать ▾') + '</span>';
+          }
+        }
+
+        /* Панель вкладок с короткими подписями и горизонтальной прокруткой */
+        const firstTab = hdr.querySelector('button[data-tab]');
+        let row2Host = null;
+        if (firstTab) {
+          const scroller = firstTab.parentElement;
+          if (scroller) {
+            scroller.classList.add('ezm-sm-tabs-scroller');
+            let tabsWrap = scroller.parentElement;
+            if (tabsWrap && !tabsWrap.classList.contains('ezm-sm-tabs-wrap')) {
+              const wrapper = document.createElement('div');
+              wrapper.className = 'ezm-sm-tabs-wrap';
+              tabsWrap.insertBefore(wrapper, scroller);
+              wrapper.appendChild(scroller);
+              tabsWrap = wrapper;
+            }
+            if (tabsWrap && tabsWrap.parentElement && tabsWrap.parentElement !== hdr) {
+              row2Host = tabsWrap.parentElement;
+              row2Host.classList.add('ezm-sm-row2-host');
+            }
+
+            let activeBtn = null;
+            scroller.querySelectorAll('button[data-tab]').forEach(function (btn) {
+              const tabId = btn.getAttribute('data-tab') || '';
+              if (!btn.querySelector('.ezm-sm-tab-short')) {
+                const fullTxt = (btn.textContent || '').trim();
+                const shortTxt = SHORT_TAB_MAP[tabId] || fullTxt.replace(/^\d+\.\s*/, '');
+                btn.innerHTML =
+                  '<span class="ezm-sm-tab-full">' + escStr(fullTxt) + '</span>' +
+                  '<span class="ezm-sm-tab-short">' + escStr(shortTxt) + '</span>';
+              }
+              if (typeof state !== 'undefined' && state && state.activeTab === tabId) {
+                activeBtn = btn;
+              }
+            });
+
+            const centerKey = (typeof state !== 'undefined' && state ? state.activeTab : '') + ':' + (ord ? ord.id : '');
+            if (activeBtn && window.innerWidth <= 768 && lastCenteredKey !== centerKey) {
+              lastCenteredKey = centerKey;
+              requestAnimationFrame(function () {
+                try { activeBtn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+              });
+            }
+          }
+        }
+
+        /* Ищем #ezmStaffHierarchyBar по всему header (не только внутри row2Host) */
+        const hierBar = hdr.querySelector('#ezmStaffHierarchyBar');
+        const pickerAnchor = hierBar || hdr.querySelector('#headerOrderSelect, #btnOpenNewOrder');
+        if (pickerAnchor) {
+          let drawer = null;
+          if (row2Host && row2Host.contains(pickerAnchor)) {
+            const directInRow2 = pickerAnchor.closest('.ezm-sm-row2-host > div');
+            if (directInRow2 && !directInRow2.classList.contains('ezm-sm-tabs-scroller') && !directInRow2.querySelector('button[data-tab]')) {
+              drawer = directInRow2;
+            }
+          }
+          if (!drawer) {
+            const directInHdr = pickerAnchor.closest('header > div');
+            if (
+              directInHdr
+              && !directInHdr.classList.contains('ezm-sm-row1')
+              && !directInHdr.classList.contains('ezm-sm-row2-host')
+              && !directInHdr.querySelector('button[data-tab]')
+            ) {
+              drawer = directInHdr;
+            } else {
+              drawer = pickerAnchor;
+            }
+          }
+          if (drawer) drawer.classList.add('ezm-sm-picker-drawer');
+        }
+      }
+
+      /* 2. Карточка заказа: 2 равные KPI-плитки (Сумма счёта | Оплачено) */
+      function enhanceOrderKpiCard(app) {
+        const main = app.querySelector('main');
+        if (!main) return;
+        const copyBtn = main.querySelector('#btnCopyClientAccess');
+        const card = copyBtn ? copyBtn.closest('.rounded-3xl') : null;
+        if (!card) return;
+        card.classList.add('ezm-sm-order-card');
+
+        Array.from(card.children).forEach(function (ch) {
+          if (ch.tagName === 'DIV' && ch.children.length === 2) {
+            const txt = (ch.textContent || '');
+            if (txt.indexOf('Сумма счёта') !== -1 && txt.indexOf('Оплачено') !== -1) {
+              ch.classList.add('ezm-sm-kpi-grid');
+            }
+          }
+        });
+      }
+
+      /* 3. Карточки «Документы договора и фото ОТК» */
+      function enhanceDocumentsSection(app) {
+        const main = app.querySelector('main');
+        if (!main) return;
+
+        const heading = Array.from(main.querySelectorAll('h2, h3')).find(function (h) {
+          return (h.textContent || '').indexOf('Документы договора') !== -1;
+        });
+        if (!heading) return;
+        const sectionCard = heading.closest('.rounded-3xl') || heading.parentElement;
+        if (!sectionCard) return;
+
+        const docRows = Array.from(sectionCard.querySelectorAll('div.rounded-2xl')).filter(function (row) {
+          return Boolean(
+            row.querySelector('[data-doc-url-idx]')
+            || row.querySelector('[data-doc-del-idx]')
+            || row.querySelector('[data-client-open-invoice]')
+            || row.querySelector('[data-scroll-spec]')
+          );
+        });
+
+        docRows.forEach(function (row, idx) {
+          row.classList.add('ezm-sm-doc-card');
+          const urlInput = row.querySelector('[data-doc-url-idx]');
+          const docIdxKey = urlInput ? urlInput.getAttribute('data-doc-url-idx') : String(idx);
+          const hasSavedUrl = Boolean(urlInput && (urlInput.value || '').trim().length > 4);
+          const rowTextLow = (row.textContent || '').toLowerCase();
+          const isPhotoDoc = rowTextLow.indexOf('фото') !== -1 || rowTextLow.indexOf('влагомер') !== -1 || rowTextLow.indexOf('отк') !== -1;
+
+          row.classList.toggle('is-photo-ready', Boolean(isPhotoDoc && hasSavedUrl));
+          row.classList.toggle('is-photo-empty', Boolean(isPhotoDoc && !hasSavedUrl));
+          row.classList.toggle('is-url-open', openDocUrlIndices.has(docIdxKey));
+
+          /* Верхняя строка: иконка + название + кнопка удаления справа */
+          const topRow = row.firstElementChild;
+          if (!topRow) return;
+          topRow.classList.add('ezm-sm-doc-top');
+          topRow.classList.remove('ezm-v1138-doc-top');
+
+          const headLeft = topRow.firstElementChild;
+          if (headLeft) headLeft.classList.add('ezm-sm-doc-head-left');
+
+          const delBtn = row.querySelector('[data-doc-del-idx]');
+          if (delBtn) {
+            delBtn.classList.add('ezm-sm-doc-del');
+            if (delBtn.parentElement !== topRow) topRow.appendChild(delBtn);
+          }
+
+          /* Контейнер действий под названием */
+          let actionsRow = row.querySelector('.ezm-sm-doc-actions');
+          if (!actionsRow) {
+            actionsRow = document.createElement('div');
+            actionsRow.className = 'ezm-sm-doc-actions';
+            topRow.insertAdjacentElement('afterend', actionsRow);
+          }
+
+          const oldRightWrap = Array.from(topRow.children).find(function (ch) {
+            return ch !== headLeft && ch !== delBtn;
+          });
+          if (oldRightWrap) oldRightWrap.classList.remove('ezm-v1138-doc-btns');
+
+          /* Собираем все кнопки открытия/ссылки в карточке (включая добавленные модулями v13/v14) */
+          const urlRow = urlInput ? urlInput.parentElement : null;
+          const allActionBtns = Array.from(row.querySelectorAll('a, button')).filter(function (el) {
+            if (el === delBtn) return false;
+            if (el.classList.contains('ezm-sm-doc-link-toggle')) return false;
+            if (urlRow && urlRow.contains(el)) return false;
+            return true;
+          });
+
+          /* Выбираем строго одну главную кнопку открытия */
+          let primaryBtn = allActionBtns.find(function (el) { return el.tagName === 'A' && el.getAttribute('href'); })
+            || allActionBtns.find(function (el) { return el.hasAttribute('data-ezm-contract-open-btn'); })
+            || allActionBtns.find(function (el) { return el.hasAttribute('data-ezm-autodoc-btn'); })
+            || allActionBtns.find(function (el) { return el.hasAttribute('data-client-open-invoice'); })
+            || allActionBtns.find(function (el) { return el.hasAttribute('data-scroll-spec'); })
+            || allActionBtns[0]
+            || null;
+
+          allActionBtns.forEach(function (btn) {
+            if (btn === primaryBtn) {
+              btn.classList.remove('ezm-sm-doc-dup-hidden');
+              btn.classList.add('ezm-sm-doc-primary-btn');
+              btn.classList.remove('is-tone-dark', 'is-tone-emerald');
+              if (isPhotoDoc || btn.hasAttribute('data-ezm-contract-open-btn')) {
+                btn.classList.add('is-tone-emerald');
+              } else if (btn.hasAttribute('data-client-open-invoice') || btn.hasAttribute('data-scroll-spec')) {
+                btn.classList.add('is-tone-dark');
+              }
+              if (btn.parentElement !== actionsRow) {
+                actionsRow.insertBefore(btn, actionsRow.firstChild);
+              }
+            } else {
+              btn.classList.add('ezm-sm-doc-dup-hidden');
+            }
+          });
+
+          /* Убираем дублирующие статичные плашки только если найдена primaryBtn; без кнопки оставляем статус видимым */
+          const statusSpans = [];
+          if (oldRightWrap) {
+            Array.from(oldRightWrap.children).forEach(function (ch) {
+              if (ch.tagName === 'SPAN') statusSpans.push(ch);
+            });
+          }
+          actionsRow.querySelectorAll('.ezm-sm-doc-status-pill').forEach(function (sp) {
+            if (statusSpans.indexOf(sp) === -1) statusSpans.push(sp);
+          });
+
+          statusSpans.forEach(function (sp) {
+            sp.classList.add('ezm-sm-doc-status-pill');
+            if (primaryBtn) {
+              sp.classList.add('ezm-sm-doc-dup-hidden');
+            } else {
+              sp.classList.remove('ezm-sm-doc-dup-hidden');
+              if (sp.parentElement !== actionsRow) {
+                actionsRow.insertBefore(sp, actionsRow.firstChild);
+              }
+            }
+          });
+
+          if (oldRightWrap) {
+            const hasVisibleChild = Array.from(oldRightWrap.children).some(function (ch) {
+              return !ch.classList.contains('ezm-sm-doc-dup-hidden');
+            });
+            oldRightWrap.classList.toggle('ezm-sm-empty-wrap', !hasVisibleChild);
+          }
+
+          /* Скрываем поле редактирования ссылки за компактной кнопкой «Ссылка» */
+          if (urlRow) {
+            urlRow.classList.add('ezm-sm-doc-url-row');
+            let toggleBtn = actionsRow.querySelector('.ezm-sm-doc-link-toggle');
+            if (!toggleBtn) {
+              toggleBtn = document.createElement('button');
+              toggleBtn.type = 'button';
+              toggleBtn.className = 'ezm-sm-doc-link-toggle';
+              toggleBtn.addEventListener('click', function () {
+                const nowOpen = !openDocUrlIndices.has(docIdxKey);
+                if (nowOpen) openDocUrlIndices.add(docIdxKey);
+                else openDocUrlIndices.delete(docIdxKey);
+                row.classList.toggle('is-url-open', nowOpen);
+                if (nowOpen && urlInput) {
+                  setTimeout(function () { try { urlInput.focus(); } catch (e) {} }, 30);
+                }
+              });
+              actionsRow.appendChild(toggleBtn);
+            }
+            const wantOtkCta = Boolean(isPhotoDoc && !hasSavedUrl);
+            toggleBtn.classList.toggle('is-otk-cta', wantOtkCta);
+            toggleBtn.textContent = wantOtkCta
+              ? '📸 Прикрепить фото ОТК'
+              : (hasSavedUrl ? '📎 Изменить ссылку' : '🔗 Ссылка');
+          }
+        });
+      }
+
+      function applyStep1() {
+        if (busy || !document.body) return;
+        const staffOn = isStaffActive();
+        document.body.classList.toggle('ezm-sm-active', staffOn);
+        if (!staffOn) return;
+
+        const app = document.getElementById('app');
+        if (!app) return;
+
+        busy = true;
+        if (obs) obs.disconnect();
+        try {
+          enhanceStaffHeader(app);
+          enhanceOrderKpiCard(app);
+          enhanceDocumentsSection(app);
+        } catch (err) {
+          console.error('[ezm-staff-step1]', err);
+        } finally {
+          busy = false;
+          if (obs && document.body) {
+            obs.observe(document.body, { childList: true, subtree: true });
+          }
+        }
+      }
+
+      function scheduleApply(ms) {
+        clearTimeout(timer);
+        timer = setTimeout(applyStep1, ms == null ? 60 : ms);
+      }
+
+      function boot() {
+        applyStep1();
+        setTimeout(applyStep1, 200);
+        setTimeout(applyStep1, 700);
+        window.addEventListener('resize', function () { scheduleApply(120); });
+        if (typeof MutationObserver !== 'undefined' && document.body) {
+          obs = new MutationObserver(function () { scheduleApply(70); });
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+      else boot();
+    })();
+  
+</script>
+<!-- EZM_STAFF_STEP1_JS_END -->
 </body>
 </html>
