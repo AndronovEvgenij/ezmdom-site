@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ЕЗМДОМ × ЦАРЬ-ДЕРЕВО — Клиентский портал и кабинет</title>
+  <title>ЕЗМДОМ — Пиломатериалы ИЖС и клееные изделия (брус, балки, лестницы) | Прайс и кабинет</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="120x120" href="/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="/favicon.png?v=2" />
   <meta name="description" content="Клиентский портал и личный кабинет ЕЗМДОМ × ООО «ЦАРЬ-ДЕРЕВО»: отслеживание готовности заказа пиломатериалов ИЖС и лестничных элементов, актуальные прайс-листы, счета PDF и фотоотчёты ОТК." />
   <meta name="theme-color" content="#181614" />
   <link rel="canonical" href="https://езмдом.рф/" />
@@ -2338,9 +2341,6 @@
 
 
 <!-- EZM_V1157_HEAD_START -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
-  <link rel="icon" type="image/png" sizes="120x120" href="/favicon.png?v=2" />
-  <link rel="apple-touch-icon" href="/favicon.png?v=2" />
   <meta property="og:url" content="https://xn--d1abgubl.xn--p1ai/" />
   <meta property="og:image" content="https://xn--d1abgubl.xn--p1ai/favicon.png?v=2" />
   <meta name="twitter:card" content="summary" />
@@ -6311,7 +6311,7 @@
                     <span class="ezm-mh-word">ЕЗМДОМ</span>
                     <span class="ezm-mh-slogan">Говорим на деревянном</span>
                   </div>
-                  <div class="ezm-mh-note">Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки с доставкой без входа в кабинет</div>
+                  <div class="ezm-mh-note">Пиломатериалы ИЖС и клееная продукция с производства: актуальные прайсы и расчёт заявки с доставкой без входа в кабинет</div>
                 </div>
               </div>
               <div class="ezm-mh-contacts">
@@ -15719,7 +15719,7 @@
       if (window.__ezmV1157Init) return;
       window.__ezmV1157Init = true;
 
-      const CFG = {"sloganSub":"Удобный портал для закупщиков: актуальные прайсы и самостоятельный расчёт заявки с доставкой без входа в кабинет","partnerText":"ЦАРЬ-ДЕРЕВО • г. Шарья"};
+      const CFG = {"sloganSub":"Пиломатериалы ИЖС и клееная продукция с производства: актуальные прайсы и расчёт заявки с доставкой без входа в кабинет","partnerText":"ЦАРЬ-ДЕРЕВО • г. Шарья"};
       const MONTH_NAMES_LOC = [
         'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь',
         'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'
@@ -16887,6 +16887,7 @@
       window.__ezmFixesV1Init = true;
 
       const ORIGIN_COORDS = '58.370353,45.545601';
+      const NEW_HEADER_SUBTITLE = 'Пиломатериалы ИЖС и клееная продукция с производства: актуальные прайсы и расчёт заявки с доставкой без входа в кабинет';
       const IGNORE_KEY = 'ezm_v1129_ignore_self';
       const COLLAPSE_KEY = 'ezm_director_an_collapsed_v1';
 
@@ -16947,16 +16948,23 @@
           if (typeof isDirector === 'function' && isDirector() === true) return true;
         } catch (e) {}
         try {
-          if (
-            typeof state !== 'undefined' && state
-            && state.isAdmin === true
-            && state.currentUserObj
-            && state.currentUserObj.role === 'director'
-          ) {
+          if (typeof state !== 'undefined' && state && state.isAdmin && state.currentUserObj && state.currentUserObj.role === 'director') {
             return true;
           }
         } catch (e) {}
         return false;
+      }
+
+      /* 0. Подстраховка нового подзаголовка в шапке под логотипом ЕЗМДОМ (только главная, Step 1 не трогаем) */
+      function fixHeaderSubtitle() {
+        const hdr = document.getElementById('ezmMinimalHeader');
+        if (!hdr) return;
+        const targets = hdr.querySelectorAll('.ezm-mh-portal-note, .ezm-mh-note');
+        targets.forEach(function (el) {
+          if ((el.textContent || '').trim() !== NEW_HEADER_SUBTITLE) {
+            el.textContent = NEW_HEADER_SUBTITLE;
+          }
+        });
       }
 
       /* 1. Подстраховка текста кнопки прайса лестниц на главной */
@@ -17303,6 +17311,7 @@
         busy = true;
         if (obs) obs.disconnect();
         try {
+          fixHeaderSubtitle();
           fixStairsButtonCopy();
           fixYandexMapLinks();
           ensureDirectorAnalyticsPanel();
