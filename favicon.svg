@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="bg" cx="28%" cy="24%" r="92%" fx="28%" fy="24%">
+      <stop offset="0%" stop-color="#2C382F"/>
+      <stop offset="46%" stop-color="#131915"/>
+      <stop offset="100%" stop-color="#0A0E0C"/>
+    </radialGradient>
+    <clipPath id="rc"><rect width="120" height="120" rx="60.00" ry="60.00"/></clipPath>
+  </defs>
+  <g clip-path="url(#rc)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <g transform="translate(15.36,7.56) scale(0.8928)" fill="none" stroke="#C66233" stroke-width="8.8" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="10"><path d="M82 40 L50 12 L18 40 V86 H82"/><line x1="18" y1="63" x2="82" y2="63"/></g>
+    <text x="60" y="96.00" text-anchor="middle" dominant-baseline="central" fill="#D6855A" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="6.48" font-weight="400" letter-spacing="0.00">Говорим на деревянном</text>
+  </g>
+</svg>
